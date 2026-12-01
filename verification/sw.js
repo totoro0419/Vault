@@ -1,6 +1,6 @@
-const CACHE = '512fbeea0b1c3d46b847';
+const CACHE = 'bb09199a32bdfb2b09be';
 const PREFIX = 'vault:' + self.registration.scope + ':';
-const ASSETS = ["./","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./assets/512fbeea0b1c3d46b847/data/catalog.json","./assets/512fbeea0b1c3d46b847/data/lessons.json","./assets/512fbeea0b1c3d46b847/data/SOURCES.md","./assets/512fbeea0b1c3d46b847/catalog.js","./assets/512fbeea0b1c3d46b847/main.js","./assets/512fbeea0b1c3d46b847/store.js","./assets/512fbeea0b1c3d46b847/study.js","./assets/512fbeea0b1c3d46b847/styles.css","./assets/512fbeea0b1c3d46b847/views.js"];
+const ASSETS = ["./","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./assets/bb09199a32bdfb2b09be/data/catalog.json","./assets/bb09199a32bdfb2b09be/data/lessons.json","./assets/bb09199a32bdfb2b09be/data/SOURCES.md","./assets/bb09199a32bdfb2b09be/catalog.js","./assets/bb09199a32bdfb2b09be/main.js","./assets/bb09199a32bdfb2b09be/store.js","./assets/bb09199a32bdfb2b09be/study.js","./assets/bb09199a32bdfb2b09be/styles.css","./assets/bb09199a32bdfb2b09be/views.js"];
 const urls = new Set(ASSETS.map((asset) => new URL(asset, self.registration.scope).href));
 
 self.addEventListener('install', (event) => {
