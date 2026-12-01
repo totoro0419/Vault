@@ -37,7 +37,7 @@ self.addEventListener('fetch', (event) => {
   if (!isHome && !urls.has(url.href)) return;
   event.respondWith((async () => {
     const cache = await caches.open(PREFIX + CACHE);
-    const cached = await cache.match(isHome ? './index.html' : event.request);
+    const cached = await cache.match(isHome ? './' : event.request);
     return cached || fetch(event.request);
   })());
 });

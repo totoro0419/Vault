@@ -11,7 +11,11 @@ const mime = {
 };
 createServer(async (req, res) => {
   try {
-    const { pathname } = new URL(req.url, 'http://localhost');
+    const { pathname,search } = new URL(req.url, 'http://localhost');
+    if (pathname.endsWith('/index.html')) {
+      res.writeHead(308,{ Location:pathname.slice(0,-'index.html'.length) + search }).end();
+      return;
+    }
     const path = resolve(root, '.' + decodeURIComponent(pathname.endsWith('/') ? pathname + 'index.html' : pathname));
     if (!path.startsWith(root + sep)) throw new Error('Invalid path');
     const data = await readFile(path);

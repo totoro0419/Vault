@@ -46,7 +46,8 @@ hash.update(html).update(manifest).update(worker).update(String(fixture));
 for (const name of icons) hash.update(name).update(await readFile(file(`app/icons/${name}`)));
 const revision = hash.digest('hex').slice(0, 20);
 const directory = `assets/${revision}`;
-const paths = ['./index.html', './manifest.webmanifest', ...icons.map((name) => `./icons/${name}`)];
+// Static hosts may redirect index.html, so precache the canonical navigation URL.
+const paths = ['./', './manifest.webmanifest', ...icons.map((name) => `./icons/${name}`)];
 await rm(out, { recursive: true, force: true });
 await mkdir(new URL(`${directory}/data/`, out), { recursive: true });
 for (const [name, content] of Object.entries(assets)) {
