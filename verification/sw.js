@@ -1,6 +1,6 @@
-const CACHE = '__CACHE__';
+const CACHE = '512fbeea0b1c3d46b847';
 const PREFIX = 'vault:' + self.registration.scope + ':';
-const ASSETS = __PRECACHE__;
+const ASSETS = ["./","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./assets/512fbeea0b1c3d46b847/data/catalog.json","./assets/512fbeea0b1c3d46b847/data/lessons.json","./assets/512fbeea0b1c3d46b847/data/SOURCES.md","./assets/512fbeea0b1c3d46b847/catalog.js","./assets/512fbeea0b1c3d46b847/main.js","./assets/512fbeea0b1c3d46b847/store.js","./assets/512fbeea0b1c3d46b847/study.js","./assets/512fbeea0b1c3d46b847/styles.css","./assets/512fbeea0b1c3d46b847/views.js"];
 const urls = new Set(ASSETS.map((asset) => new URL(asset, self.registration.scope).href));
 
 self.addEventListener('install', (event) => {
