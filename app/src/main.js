@@ -2,12 +2,20 @@ import { adaptContent, books, makeSearchIndex, modes } from './catalog.js';
 import { defaults, emptyState, openStore, palettes, readBackup } from './store.js';
 import { advance, begin, nextRound, pickStudyWords, prompts, roundRecord } from './study.js';
 import {
-  bookmarks, bookPage, detailUrl, home, library, missing, records, resultView, review,
+  bookmarks, bookPage, bookRange, detailUrl, home, library, missing, records, resultView, review,
   searchView, sessionView, settings, studySetup, url, voiceSelect, word, wordList,
 } from './views.js';
 
 const main = document.querySelector('main');
 const status = document.querySelector('#status');
+const nav = document.querySelector('.global-nav');
+const root = document.documentElement;
+const measureBottom = () => {
+  const dock = main.querySelector('.bottom-controls') || nav;
+  const height = getComputedStyle(dock).position === 'fixed' ? dock.getBoundingClientRect().height : 0;
+  root.style.setProperty('--bottom-height',height + 'px');
+};
+const bottomObserver = new ResizeObserver(measureBottom);
 const isFixture = Boolean(document.body.dataset.fixture);
 const supportsSpeech = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 const broadcast = 'BroadcastChannel' in window ? new BroadcastChannel(`vault:${location.pathname.replace(/index\.html$/, '')}:${isFixture}`) : null;
@@ -106,6 +114,7 @@ function focusAfterPaint(target, preventScroll = true) {
 function render({ keep = false, focus = false } = {}) {
   const y = scrollY;
   const hadFocus = main.contains(document.activeElement) ? document.activeElement : null;
+  const savedSideScroll = keep ? main.querySelector('.detail-side')?.scrollTop : undefined;
   const closed = keep && current.name === 'word' ? [...main.querySelectorAll('.sense')].map((el) => !el.open) : [];
   const masks = keep && current.name === 'word' ? [...main.querySelectorAll('.mask')].map((el) => el.getAttribute('aria-pressed') === 'true') : [];
   const fn = Object.hasOwn(routes,current.name) ? routes[current.name] : () => missing();
@@ -113,6 +122,17 @@ function render({ keep = false, focus = false } = {}) {
   for (const [i,el] of [...main.querySelectorAll('.sense')].entries()) if (closed[i]) el.open = false;
   for (const [i,el] of [...main.querySelectorAll('.mask')].entries()) if (masks[i]) revealHighlight(el,true);
   main.removeAttribute('aria-busy');
+  const dock = main.querySelector('.bottom-controls');
+  document.body.classList.toggle('has-bottom-controls',Boolean(dock));
+  bottomObserver.disconnect();
+  bottomObserver.observe(dock || nav);
+  measureBottom();
+  const readingBook = byId.get(current.wordId || state.reading)?.book || 'main';
+  const book = Object.hasOwn(books,current.parts[0]) && ['book','words'].includes(current.name)
+    ? current.parts[0] : readingBook;
+  const last = byId.get(state.readByBook?.[book] || state.reading);
+  const range = bookRange(book,last?.book === book ? last.number : 1);
+  nav.querySelector('[data-nav=library]').href = url('words/' + book,range);
   const group = navGroup[current.name] || current.name;
   navTargets.forEach((item) => {
     if (item.dataset.nav === group) item.setAttribute('aria-current','page');
@@ -123,6 +143,8 @@ function render({ keep = false, focus = false } = {}) {
   applyAppearance();
   if (current.name === 'study') updateEligibility();
   if (keep) {
+    const side = main.querySelector('.detail-side');
+    if (side && savedSideScroll != null) side.scrollTop = savedSideScroll;
     scrollTo(0,y);
     if (hadFocus) restoreFocus(hadFocus);
     return;
@@ -136,6 +158,15 @@ function render({ keep = false, focus = false } = {}) {
       return;
     }
   }
+  if (current.name === 'words' && /^\d+$/.test(current.params.at || '')) {
+    const id = current.parts[0] + ':' + Number(current.params.at);
+    const row = [...main.querySelectorAll('[data-word-link]')].find((el) => el.dataset.wordLink === id);
+    if (row) {
+      row.scrollIntoView({ block:'center' });
+      focusAfterPaint(row);
+      return;
+    }
+  }
   if (current.name === 'search' || current.name === 'bookmarks') {
     focusAfterPaint(main.querySelector('input[type=search]'));
   } else if (focus) {
@@ -145,7 +176,7 @@ function render({ keep = false, focus = false } = {}) {
     scrollTo(0,state.positions[current.wordId] || 0);
     const side = main.querySelector('.detail-side');
     const active = side.querySelector('.current');
-    if (active) side.scrollTop = active.offsetTop - side.offsetTop - 120;
+    if (active) side.scrollTop = active.offsetTop - 130;
   } else {
     scrollTo(0,0);
   }
@@ -187,8 +218,16 @@ function handleRoute() {
   const same = previous?.name === next.name && previous?.parts.join('/') === next.parts.join('/');
   if (previous?.wordId && previous.wordId !== next.wordId) savePosition(previous.wordId,scrollY);
   current = next;
-  if (byId.has(next.wordId) && state.reading !== next.wordId) {
-    void change((draft) => { draft.reading = next.wordId; return draft; },{ render:false });
+  const entry = byId.get(next.wordId);
+  if (entry && (state.reading !== entry.id || state.readByBook?.[entry.book] !== entry.id)) {
+    void change((draft) => {
+      draft.readByBook ||= {};
+      const last = byId.get(draft.reading);
+      if (last) draft.readByBook[last.book] ||= last.id;
+      draft.readByBook[entry.book] = entry.id;
+      draft.reading = entry.id;
+      return draft;
+    },{ render:false });
   }
   const searchEdit = (next.name === 'search' || next.name === 'bookmarks') && same;
   if (searchEdit) {
@@ -198,7 +237,9 @@ function handleRoute() {
     render();
     if (active && caret[0] != null) main.querySelector('[type=search]')?.setSelectionRange(...caret);
   } else {
+    const filter = same && next.name === 'words' && document.activeElement.closest('[data-form=list]') ? document.activeElement : null;
     render({ focus:true });
+    if (filter) restoreFocus(filter);
   }
 }
 
@@ -254,10 +295,21 @@ async function submit(event) {
   }
   if (id === 'jump') {
     const target = byId.get(book + ':' + Number(values.number));
-    if (target) go(`word/${target.book}/${target.number}`,current.params);
+    if (target) {
+      const { page,at,...params } = current.params;
+      if (target.number < Number(params.from) || target.number > Number(params.to)) {
+        Object.assign(params,bookRange(book,target.number));
+      }
+      go(`word/${target.book}/${target.number}`,params);
+    }
     return;
   }
-  if (id === 'search' || id === 'list') return go(path,values);
+  if (id === 'search') return go(path,values);
+  if (id === 'list') {
+    const { range,...filters } = values;
+    const [from,to] = range.split(':');
+    return go(path,{ ...filters,from,to });
+  }
   if (id === 'review') return go(id,values);
   if (id === 'page') return go(path,{ ...current.params,...values });
   if (id !== 'study') return;
@@ -611,6 +663,25 @@ async function updateApp() {
 
 function attachEvents() {
   window.addEventListener('hashchange',handleRoute);
+  const viewport = window.visualViewport;
+  function updateViewport() {
+    if (!viewport) return;
+    const editing = document.activeElement?.matches('input:not([type=checkbox],[type=radio],[type=range]),textarea');
+    const keyboard = editing && innerHeight - viewport.height > 120 && viewport.scale < 1.1;
+    root.classList.toggle('keyboard-open',Boolean(keyboard));
+    measureBottom();
+  }
+  viewport?.addEventListener('resize',updateViewport);
+  document.addEventListener('focusin',(event) => {
+    updateViewport();
+    const target = event.target;
+    if (!main.contains(target) || target.closest('.bottom-controls') || !target.matches(':focus-visible')) return;
+    const covered = Number.parseFloat(root.style.getPropertyValue('--bottom-height'));
+    if (covered && target.getBoundingClientRect().bottom > innerHeight - covered) {
+      target.scrollIntoView({ block:'nearest' });
+    }
+  });
+  document.addEventListener('focusout',() => requestAnimationFrame(updateViewport));
   document.addEventListener('click',(e) => { void action(e); });
   main.addEventListener('submit',(e) => { void submit(e); });
   main.addEventListener('change',(e) => { void changeInput(e); });

@@ -44,10 +44,49 @@ try {
   assert.match(await page.locator('main').innerText(),/3,016/);
   assert.equal(await page.locator('.total-stat strong').innerText(),'0 / 3,016 語');
   if (process.env.VAULT_SCREENSHOTS) await page.screenshot({ path:'/tmp/vault-home.png',fullPage:true });
-  await click(page,'link','目次を開く');
+  await page.getByRole('link',{ name:/^本編を読む/ }).click();
+  await heading(page,'agree');
+  await click(page,'link','一覧に戻る');
+  await heading(page,'単語一覧');
+  await textIncludes(page,'.result-count','100 件');
+  await page.waitForFunction(() => document.activeElement.dataset.wordLink === 'main:1');
+  assert.equal(await page.locator('.word-list .word-row').count(),100);
+  await named(page,'combobox','範囲').selectOption('2201:2300');
+  await page.waitForFunction(() => document.querySelector('[data-word-link="main:2201"]'));
+  assert.equal(await page.locator('.word-list .word-row').count(),100);
+  await route(page,'word/main/100');
+  await page.locator('a[data-neighbor=next]').first().click();
+  await hashIs(page,'word/main/101');
+  await click(page,'link','一覧に戻る');
+  await heading(page,'単語一覧');
+  assert.equal(await named(page,'combobox','範囲').inputValue(),'101:200');
+  await page.waitForFunction(() => document.activeElement.dataset.wordLink === 'main:101');
+  await route(page,'home');
+  await page.getByRole('link',{ name:/^基礎編を読む/ }).click();
+  await heading(page,'the');
+  await click(page,'link','一覧に戻る');
+  await heading(page,'単語一覧');
+  await textIncludes(page,'.result-count','50 件');
+  await named(page,'combobox','範囲').selectOption('701:716');
+  await textIncludes(page,'.result-count','16 件');
+  assert.equal(await page.locator('.word-row').count(),16);
+  await route(page,'word/basic/51');
+  await page.waitForFunction(() => document.querySelector('[data-word="basic:51"]'));
+  await click(page,'link','ホーム');
+  await heading(page,'英単語帳');
+  assert.equal(await page.getByRole('link',{ name:/^本編を読む/ }).getAttribute('href'),'#/word/main/101');
+  assert.equal(await page.getByRole('link',{ name:/^基礎編を読む/ }).getAttribute('href'),'#/word/basic/51');
+  await click(page,'link','単語帳');
+  await heading(page,'単語一覧');
+  assert.equal(await named(page,'combobox','範囲').inputValue(),'51:100');
+  const edition = page.getByRole('navigation',{ name:'教材の切り替え' });
+  await edition.getByRole('link',{ name:'本編',exact:true }).click();
+  await page.waitForFunction(() => document.querySelector('select[name="range"]').value === '101:200');
+  await click(page,'link','教材目次');
   await heading(page,'教材目次');
-  await page.locator('.volume').filter({ hasText:'本編' }).click();
+  await page.locator('.volume').filter({ hasText:'本編' }).getByRole('link',{name:'範囲を選ぶ'}).click();
   await heading(page,'本編');
+  await page.locator('.custom-range summary').click();
   await named(page,'spinbutton','開始番号').fill('1');
   await named(page,'spinbutton','終了番号').fill('6');
   await click(page,'button','単語一覧');
@@ -249,7 +288,48 @@ try {
   await swipe({ x:120,y:590 },{ x:110,y:395 });
   await hashIs(pocket,'word/main/3');
   await pocket.waitForFunction(() => scrollY > 0);
+  const controls = pocket.getByRole('navigation',{ name:'単語の移動',exact:true });
+  async function bottomIsReachable(p, selector) {
+    const geometry = await p.locator(selector).evaluate((bar) => {
+      const rect = bar.getBoundingClientRect();
+      const target = bar.querySelector('a:last-child,button:last-child');
+      const hit = target.getBoundingClientRect();
+      return { cssPosition:getComputedStyle(bar).position, bottom:rect.bottom, viewport:innerHeight, height:hit.height,
+        hit:document.elementFromPoint(hit.x+hit.width/2,hit.y+hit.height/2)?.closest('a,button') === target,
+        width:innerWidth, pointer:matchMedia('(pointer: coarse)').matches, touch:navigator.maxTouchPoints };
+    });
+    assert.ok(geometry.cssPosition === 'fixed' && Math.abs(geometry.bottom-geometry.viewport) < 2 &&
+      geometry.height >= 44 && geometry.hit,JSON.stringify(geometry));
+  }
+  await bottomIsReachable(pocket,'.reading-controls');
+  assert.equal(await pocket.getByRole('navigation',{name:'メインメニュー',exact:true}).isVisible(),false);
+  await pocket.locator('.entry-tools input').focus();
+  await pocket.keyboard.press('Tab');
+  assert.equal(await pocket.evaluate(() => document.activeElement.textContent.trim()),'移動');
+  await controls.getByRole('link',{ name:'一覧に戻る',exact:true }).tap();
+  await heading(pocket,'単語一覧');
+  await pocket.waitForFunction(() => document.activeElement.dataset.wordLink === 'main:3');
+  await route(pocket,'study?book=main&from=3&to=3&mode=sheet');
+  await click(pocket,'button','学習を開始');
+  await heading(pocket,'暗記・テスト');
+  await bottomIsReachable(pocket,'.quiz-controls');
+  await pocket.locator('.quiz-question').evaluate((question) => scrollTo(0,question.scrollHeight));
+  await bottomIsReachable(pocket,'.quiz-controls');
+  await click(pocket,'button','解答を表示');
+  await heading(pocket,'解答');
+  await bottomIsReachable(pocket,'.quiz-controls');
+  await click(pocket,'button','覚えた');
+  await heading(pocket,'学習結果');
   await mobile.close();
+
+  const landscape = await browser.newContext({ viewport:{ width:844,height:390 }, isMobile:true,hasTouch:true });
+  const widePhone = await landscape.newPage();
+  observe(widePhone);
+  await route(widePhone,'word/main/3');
+  await heading(widePhone,'advise');
+  await bottomIsReachable(widePhone,'.reading-controls');
+  await checkWidth(widePhone,'mobile landscape');
+  await landscape.close();
 
   for (const [w,h] of [[320,740],[390,844],[768,1024],[1024,768],[1440,980]]) {
     await page.setViewportSize({ width:w,height:h });

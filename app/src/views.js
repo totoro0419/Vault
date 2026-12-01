@@ -43,32 +43,28 @@ function meter(value, total, label) {
 export function home(c) {
   const { catalog, state } = c;
   const last = c.byId.get(state.reading);
-  const current = state.session;
-  const learned = stats(catalog, state.progress).learned;
+  const active = state.session && !state.session.finished ? state.session : null;
+  const learned = stats(catalog,state.progress).learned;
   return `<div class="home">
-    ${title('英単語帳', 'VAULT VOCABULARY', `<p class="title-aside"><strong>${n(catalog.length)}</strong><span>収録語</span></p>`)}
+    ${title('英単語帳','',`<p class="title-aside"><strong>${n(catalog.length)}</strong><span>収録語</span></p>`)}
     <div class="home-layout">
       <div>
-        <section class="resume">
-          <div><h2>${current && !current.finished ? '学習を再開' : '前回の学習'}</h2>
-          ${current && !current.finished
-            ? `<p>${esc(modes[current.conditions.mode])} <span>·</span> ${current.round}周目 <span>·</span> 残り${current.queue.length-current.ratings.length}語</p>`
-            : last ? `<p>${books[last.book].label} <span>${num(last.number)}</span> <strong lang="en">${esc(last.headword)}</strong></p>`
-              : '<p>目次から読み始める場所を選べます。</p>'}
-          </div>
-          ${current && !current.finished ? link('session', '再開する', { style: 'primary' }) :
-            last ? `<a class="primary" href="${esc(detailUrl(last))}">続きを読む</a>` :
-              link('library', '目次を開く', { style: 'primary' })}
-        </section>
-        <section class="book-section">${sectionTitle('教材を選ぶ', 'CONTENTS')}${volumes(c)}</section>
+        ${active || last ? `<section class="resume">
+          <div><h2>${active ? '学習を再開' : '前回の続き'}</h2><p>${active
+            ? `${esc(modes[active.conditions.mode])} · ${active.round}周目 · 残り${active.queue.length-active.ratings.length}語`
+            : `${books[last.book].label} <span>${num(last.number)}</span> <strong lang="en">${esc(last.headword)}</strong>`}</p></div>
+          ${active ? link('session','再開する',{ style:'primary' })
+            : `<a class="primary" href="${detailUrl(last)}">続きを読む</a>`}
+        </section>` : ''}
+        <section class="book-section" aria-label="収録教材">${volumes(c)}</section>
       </div>
       <aside class="home-aside">
         <section>
-          ${sectionTitle('学習状況', 'PROGRESS')}
+          ${sectionTitle('学習状況')}
           <div class="total-stat"><span>習得済み</span><strong>${n(learned)}<small> / ${n(catalog.length)} 語</small></strong></div>
-          ${meter(learned, catalog.length, '全教材の習得率')}
+          ${meter(learned,catalog.length,'全教材の習得率')}
         </section>
-        <section>${sectionTitle('学習メニュー', 'STUDY')}
+        <section>${sectionTitle('学習メニュー')}
           <div class="editorial-menu">
             ${link('study','暗記・テスト')}${link('review','復習・周回')}${link('bookmarks','ブックマーク')}${link('records','学習記録')}
           </div>
@@ -78,20 +74,46 @@ export function home(c) {
   </div>`;
 }
 
-function volumes({ catalog, state }) {
-  return `<div class="volumes">${Object.entries(books).map(([id, book], index) => {
-    const { learned } = stats(catalog, state.progress, id);
-    return `<a class="volume" href="${url('book/' + id)}">
-      <span class="volume-index"><small>VOL.</small>0${index+1}</span>
-      <span class="volume-name"><small>${book.english}</small><strong>${book.label}</strong></span>
-      <span class="volume-progress"><span><strong>${n(book.count)}</strong> 語</span><span class="muted">習得 ${n(learned)} 語</span>${meter(learned, book.count, book.label + 'の習得率')}</span>
-      <span class="chevron" aria-hidden="true"></span>
-    </a>`;
+function lastInBook(c, book) {
+  const last = c.byId.get(c.state.readByBook?.[book] || c.state.reading);
+  return last?.book === book ? last : undefined;
+}
+function volumes(c) {
+  const { catalog, state } = c;
+  return `<div class="volumes">${['main','basic'].map((id) => {
+    const book = books[id];
+    const { learned } = stats(catalog,state.progress,id);
+    const entry = lastInBook(c,id) || c.byId.get(id + ':1');
+    return `<section class="volume">
+      <div class="volume-name"><h2>${book.label}</h2>
+        <span>${n(book.count)} 語 · 習得 ${n(learned)} 語</span>
+      </div>
+      <a class="volume-open" href="${detailUrl(entry)}"><strong>${book.label}を読む</strong>
+        <span class="word-num">${num(entry.number)}</span><span lang="en">${esc(entry.headword)}</span>
+        <span class="chevron" aria-hidden="true"></span>
+      </a>
+      <div class="volume-links">
+        ${link('words/' + id,'単語一覧',{ params:bookRange(id,entry.number),style:'button' })}
+        ${link('book/' + id,'範囲を選ぶ',{ style:'button' })}
+      </div>
+    </section>`;
   }).join('')}</div>`;
 }
 
 export function library(c) {
-  return `${title('教材目次','CONTENTS')}${volumes(c)}`;
+  return `${title('教材目次')}${volumes(c)}`;
+}
+
+export function bookRange(book, number) {
+  const { count,unit } = books[book];
+  const from = Math.floor((number-1)/unit)*unit+1;
+  return { from,to:Math.min(count,from+unit-1) };
+}
+
+const rangeLabel = ({ from,to }) => `${num(from)}–${num(to)}`;
+function bookRanges(book) {
+  const { count,unit } = books[book];
+  return Array.from({ length:Math.ceil(count/unit) },(_,i) => bookRange(book,i*unit+1));
 }
 
 function rangeInputs(from, to, maximum) {
@@ -106,28 +128,30 @@ export function bookPage(c, book) {
   const info = books[book];
   if (!Object.hasOwn(books,book)) return missing();
   const { learned } = stats(catalog, state.progress, book);
-  const blocks = Array.from({ length: Math.ceil(info.count / 100) }, (_, i) => {
-    const from = i * 100 + 1, to = Math.min(info.count, from + 99);
-    const count = catalog.slice(book === 'basic' ? from - 1 : books.basic.count + from - 1,
-      book === 'basic' ? to : books.basic.count + to).filter(({ id }) => state.progress[id]?.level === 'learned').length;
-    return `<a class="range-row" href="${esc(url('words/' + book, { from, to }))}"><span>${num(from)} – ${num(to)}</span><span>習得 ${count} / ${to-from+1}</span></a>`;
+  const blocks = bookRanges(book).map(({ from,to }) => {
+    const count = catalog.filter((e) => e.book === book && e.number >= from && e.number <= to &&
+      state.progress[e.id]?.level === 'learned').length;
+    return `<a class="range-row" href="${esc(url('words/' + book,{ from,to }))}"><span>${rangeLabel({ from,to })}</span><span>習得 ${count} / ${to-from+1}</span></a>`;
   }).join('');
-  const last = c.byId.get(state.reading);
+  const last = lastInBook(c,book);
   return `<div class="breadcrumb">${link('library','教材目次')}</div>
-    ${title(info.label, info.english, `<p class="title-aside"><strong>${n(info.count)}</strong><span>収録語</span></p>`)}
-    <section class="measure">
-      ${sectionTitle('指定範囲で読む・学ぶ')}
+    ${title(info.label,'',`<p class="title-aside"><strong>${n(info.count)}</strong><span>収録語</span></p>`)}
+    <section class="book-index">
+      ${sectionTitle('範囲を選ぶ',`${info.unit}語ずつ`)}
+      ${last ? `<a class="book-resume" href="${detailUrl(last)}">${num(last.number)} <b lang="en">${esc(last.headword)}</b> の続きから読む</a>` : ''}
+      <div class="range-grid">${blocks}</div>
+    </section>
+    <details class="measure custom-range">
+      <summary>開始・終了番号を指定する</summary>
       <p class="muted">習得 ${n(learned)} / ${n(info.count)} 語</p>
-      ${meter(learned, info.count, info.label + 'の習得率')}
-      <form data-form="range" data-book="${book}" class="range-form">${rangeInputs(1, info.count, info.count)}
+      ${meter(learned,info.count,info.label + 'の習得率')}
+      <form data-form="range" data-book="${book}" class="range-form">${rangeInputs(1,info.count,info.count)}
         <div class="actions"><button class="primary" type="submit" value="words">単語一覧</button><button type="submit" value="study">暗記する</button>
-        ${last?.book === book ? `<a class="button" href="${detailUrl(last)}">続きを読む</a>` : ''}
-        ${state.session && !state.session.finished && (!state.session.conditions.book || state.session.conditions.book === book)
-          ? link('session','学習を再開',{ style:'button' }) : ''}</div>
+          ${state.session && !state.session.finished && (!state.session.conditions.book || state.session.conditions.book === book)
+            ? link('session','学習を再開',{ style:'button' }) : ''}</div>
         <p class="form-error" aria-live="polite"></p>
       </form>
-    </section>
-    <section>${sectionTitle('番号で探す', 'INDEX')}<div class="range-grid">${blocks}</div></section>`;
+    </details>`;
 }
 
 function wordStatus(state, id) {
@@ -143,7 +167,7 @@ function rows(c, items, options = {}) {
     const meaning = plainText(lesson?.translations?.[0] || lesson?.core);
     const isSaved = c.state.progress[id]?.bookmarked;
     return `<li class="word-row${current === id ? ' current' : ''}">
-      <a href="${esc(detailUrl(entry, params))}" ${current === id ? 'aria-current="page"' : ''} class="word-row-link">
+      <a href="${esc(detailUrl(entry, params))}" ${current === id ? 'aria-current="page"' : ''} class="word-row-link" data-word-link="${id}">
         <span class="word-num">${showBook ? `<small>${books[book].label}</small>` : ''}${num(number)}</span>
         <span class="word-col"><strong lang="en">${esc(headword)}</strong>
           ${hideJapanese ? '' : `<small>${esc(lesson ? meaning : '教材制作中')}</small>`}
@@ -155,25 +179,26 @@ function rows(c, items, options = {}) {
   }).join('');
 }
 const pageSize = 60;
-function pages(total, path, current, params) {
-  if (total <= pageSize) return '';
-  const count = Math.ceil(total/pageSize);
+function pages(total, path, current, params, limit = pageSize) {
+  if (total <= limit) return '';
+  const count = Math.ceil(total/limit);
   return `<div class="pagination">
     ${current > 1 ? link(path,'前へ',{ params:{ ...params, page: current-1 },style:'button' }) : '<button type="button" disabled>前へ</button>'}
     <form data-form="page" data-path="${path}"><label>ページ<select name="page" data-submit>${Array.from({ length: count }, (_, i) => `<option value="${i+1}"${selected(i+1 === current)}>${i+1} / ${count}</option>`).join('')}</select></label></form>
     ${current < count ? link(path,'次へ',{ params:{ ...params, page: current+1 },style:'button' }) : '<button type="button" disabled>次へ</button>'}</div>`;
 }
 function paginate(c, items, path, opts = {}) {
-  const page = Math.min(Math.max(Math.floor(Number(c.params.page)) || 1, 1), Math.max(1, Math.ceil(items.length/pageSize)));
+  const limit = opts.limit || pageSize;
+  const page = Math.min(Math.max(Math.floor(Number(c.params.page)) || 1,1),Math.max(1,Math.ceil(items.length/limit)));
   return `<div class="result-count" aria-live="polite">${n(items.length)} 件</div>${items.length
-    ? `<ul class="word-list">${rows(c,items.slice((page-1)*pageSize,page*pageSize),opts)}</ul>${pages(items.length,path,page,c.params)}`
+    ? `<ul class="word-list">${rows(c,items.slice((page-1)*limit,page*limit),opts)}</ul>${pages(items.length,path,page,c.params,limit)}`
     : empty('条件に合う単語がありません。')}`;
 }
-export function listConditions(c, book) {
+function listConditions(c, book, fallback) {
   const count = books[book].count;
   const rawFrom = Math.floor(Number(c.params.from)), rawTo = Math.floor(Number(c.params.to));
-  const from = Math.min(count, Math.max(1, rawFrom || 1));
-  const to = Math.max(from, Math.min(count, rawTo || count));
+  const from = Math.min(count, Math.max(1, rawFrom || fallback.from));
+  const to = Math.max(from, Math.min(count, rawTo || (rawFrom ? count : fallback.to)));
   const { state, catalog } = c;
   const items = catalog.filter((word) => word.book === book && word.number >= from && word.number <= to &&
     (!Object.hasOwn(levels,c.params.level) || (state.progress[word.id]?.level || 'new') === c.params.level));
@@ -182,18 +207,35 @@ export function listConditions(c, book) {
 }
 export function wordList(c, book) {
   if (!Object.hasOwn(books,book)) return missing();
-  const { from, to, items } = listConditions(c, book);
+  const { from,to,items } = listConditions(c,book,bookRange(book,1));
+  const { at, ...filters } = c.params;
+  const params = { ...filters,from,to };
   const path = 'words/' + book;
-  return `<div class="breadcrumb">${link('library','教材目次')}<span>›</span>${link('book/' + book,books[book].label)}</div>
-    ${title('単語一覧',books[book].label + ' / ' + num(from) + '–' + num(to),
-      link('study','この範囲で暗記',{ params:{ book, from, to }, style:'button' }))}
-    <form data-form="list" data-path="${path}" class="filters">
+  const ranges = bookRanges(book);
+  const index = ranges.findIndex((r) => r.from === from && r.to === to);
+  const options = Object.fromEntries(ranges.map((range) => [range.from + ':' + range.to,rangeLabel(range)]));
+  const currentRange = from + ':' + to;
+  if (index === -1) options[currentRange] = '指定範囲 ' + rangeLabel({ from,to });
+  const currentPage = at ? Math.max(1,Math.floor(items.findIndex((e) => e.number === Number(at))/books[book].unit)+1) : params.page;
+  return `<div class="breadcrumb">${link('library','教材目次')}<span>›</span>${link('book/' + book,'範囲の目次')}</div>
+    ${title('単語一覧','',link('study','この範囲で暗記',{ params:{ book,from,to },style:'button' }))}
+    <nav class="sub-nav list-books" aria-label="教材の切り替え">
+      ${['main','basic'].map((id) => {
+        const range = bookRange(id,lastInBook(c,id)?.number || 1);
+        return `<a href="${esc(url('words/' + id,range))}"${id === book ? ' aria-current="page"' : ''}>${books[id].label}</a>`;
+      }).join('')}
+    </nav>
+    <form data-form="list" data-path="${path}" class="filters list-filters">
+      <label>範囲${select('range',options,currentRange,'data-submit')}</label>
       <label>並び順${select('order',{ number:'番号順',alpha:'アルファベット順' },c.params.order || 'number','data-submit')}</label>
       <label>習得状態${select('level',levelOptions,c.params.level || '','data-submit')}</label>
       ${checkbox('hide','日本語を隠す','1',c.params.hide === '1','data-submit')}
-      <input name="from" value="${from}" type="hidden"><input name="to" value="${to}" type="hidden">
     </form>
-    ${paginate(c,items,path,{ showBook:false, hideJapanese:c.params.hide === '1', params:c.params, mark:true })}`;
+    ${paginate({ ...c,params:{ ...params,page:currentPage } },items,path,{ limit:books[book].unit,showBook:false,hideJapanese:c.params.hide === '1',params,mark:true,current:at ? book + ':' + Number(at) : undefined })}
+    ${index !== -1 ? `<nav class="chapter-nav" aria-label="単語範囲">
+      ${ranges[index-1] ? link(path,'前の範囲',{ params:{ ...params,...ranges[index-1],page:1 },style:'button' }) : ''}
+      ${ranges[index+1] ? link(path,'次の範囲',{ params:{ ...params,...ranges[index+1],page:1 },style:'button' }) : ''}
+    </nav>` : ''}`;
 }
 
 export function rich(value, kind, sheetFields = [], alwaysHide = false) {
@@ -267,22 +309,32 @@ function neighbor(entry, params, name) {
 export function word(c, entry) {
   if (!entry) return missing('その番号の単語は見つかりません。');
   const { book, number, headword, id } = entry;
-  const { catalog, state, lessons } = c;
+  const { state, lessons } = c;
   const prefs = state.prefs;
   const lesson = lessons.get(id);
   const bookId = books[book];
-  const { from, to, items } = listConditions(c, book);
+  const range = bookRange(book,number);
+  const { from,to,items } = listConditions(c,book,range);
+  const { page,at,...readingFilters } = c.params;
+  const outOfRange = number < from || number > to;
+  const list = { ...readingFilters,...(outOfRange ? range : { from,to }),at:number };
   const index = items.findIndex((item) => item.id === id);
-  const adj = index >= 0 ? [items[index-1],items[index+1]] : [catalog.find((e) => e.book === book && e.number === number-1), catalog.find((e) => e.book === book && e.number === number+1)];
-  const side = index >= 0 ? Math.floor(index/40)*40 : 0;
+  const natural = !readingFilters.level && readingFilters.order !== 'alpha' && from === range.from && to === range.to;
+  const adj = index >= 0 && !natural ? [items[index-1],items[index+1]] :
+    [c.byId.get(book + ':' + (number-1)),c.byId.get(book + ':' + (number+1))];
+  const neighborParams = (entry) => {
+    if (!entry || (!natural && !outOfRange) || (!readingFilters.from && !readingFilters.to)) return readingFilters;
+    return { ...readingFilters,...bookRange(book,entry.number) };
+  };
+  const side = index >= 0 && items.length > bookId.unit ? Math.floor(index/bookId.unit)*bookId.unit : 0;
   const blocks = lesson ? lessonSections(lesson,prefs,c.speech) : [];
   const saved = state.progress[id]?.bookmarked;
   const headerFields = lesson && prefs.sheet ? prefs.sheetFields : [];
-  return `<div class="breadcrumb">${link('book/' + book,bookId.label)}<span>›</span>${link('words/' + book,'単語一覧',{ params:c.params })}</div>
+  return `<div class="breadcrumb">${link('book/' + book,bookId.label)}<span>›</span>${link('words/' + book,'単語一覧',{ params:list })}</div>
   <div class="detail-layout">
     <aside class="detail-side">
-      <div class="side-title"><h2>単語一覧</h2>${link('words/' + book,'すべて',{ params:c.params })}</div>
-      <ul class="word-list">${rows(c,items.slice(side,side+40),{ showBook:false, hideJapanese:true, params:c.params, current:id })}</ul>
+      <div class="side-title"><h2>単語一覧</h2>${link('words/' + book,'範囲の一覧',{ params:list })}</div>
+      <ul class="word-list">${rows(c,items.slice(side,side+bookId.unit),{ showBook:false, hideJapanese:true, params:readingFilters, current:id })}</ul>
     </aside>
     <article class="word-article" data-word="${id}" id="word-article">
       <div class="entry-head">
@@ -297,7 +349,7 @@ export function word(c, entry) {
         <label class="status-field">習得状態 ${select('word-level',levels,state.progress[id]?.level || 'new',`data-id="${id}"`)}</label>
       </div>
       <div class="entry-tools">
-        ${neighbor(adj[0],c.params,'prev')}${neighbor(adj[1],c.params,'next')}
+        <div class="entry-step">${neighbor(adj[0],neighborParams(adj[0]),'prev')}${neighbor(adj[1],neighborParams(adj[1]),'next')}</div>
         <form data-form="jump" data-book="${book}"><label><span class="visually-hidden">単語番号</span><input name="number" type="number" inputmode="numeric" min="1" max="${bookId.count}" placeholder="番号" required></label><button type="submit">移動</button></form>
       </div>
       ${lesson ? `<div class="lesson-tools">
@@ -306,8 +358,11 @@ export function word(c, entry) {
         ${link('settings','表示項目',{ params:{ section:'content' },style:'button' })}
       </div>${blocks.map(([key,body]) => section(key,body)).join('') || empty('教材表示の設定で、読みたい項目を選んでください。')}`
         : `<section class="unreleased"><h2>教材制作中</h2><p>解説と例文は教材の追加後に表示されます。</p></section>`}
-      <div class="entry-footer">${neighbor(adj[0],c.params,'prev')}${neighbor(adj[1],c.params,'next')}
-        ${link('words/' + book,'一覧に戻る',{ params:{ ...c.params, from, to },style:'button' })}</div>
+      <nav class="reading-controls bottom-controls" aria-label="単語の移動">
+        ${neighbor(adj[0],neighborParams(adj[0]),'prev')}
+        ${link('words/' + book,'一覧に戻る',{ params:list,style:'button' })}
+        ${neighbor(adj[1],neighborParams(adj[1]),'next')}
+      </nav>
     </article>
   </div>`;
 }
@@ -404,8 +459,8 @@ export function sessionView(c) {
         ${prompt}
         ${answers ? `<div class="quiz-answer" id="quiz-answer" tabindex="-1"><h3>解答</h3>${answer}</div>` : ''}
       </section>
-      ${answers ? `<div class="ratings" aria-label="自己評価">${['missed','unsure','learned'].map((level) => button('rate',levels[level],level === 'learned' ? 'primary' : '',`data-level="${level}"`)).join('')}</div>`
-        : button('show-answer','解答を表示','primary','id="show-answer"')}`
+      <div class="quiz-controls bottom-controls">${answers ? `<div class="ratings" aria-label="自己評価">${['missed','unsure','learned'].map((level) => button('rate',levels[level],level === 'learned' ? 'primary' : '',`data-level="${level}"`)).join('')}</div>`
+        : button('show-answer','解答を表示','primary','id="show-answer"')}</div>`
       : `${empty('教材の更新により今回の出題内容が利用できません。条件を選び直してください。')}${link('study','学習条件へ',{ style:'button' })}`}
     </div>`;
 }

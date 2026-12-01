@@ -1,6 +1,6 @@
 export const books = {
-  basic: { label: '基礎編', english: 'FOUNDATION', count: 716, file: 'basic_wordlist.txt' },
-  main: { label: '本編', english: 'STANDARD', count: 2300, file: 'wordlist.txt' },
+  basic: { label: '基礎編', english: 'FOUNDATION', count: 716, unit: 50, file: 'basic_wordlist.txt' },
+  main: { label: '本編', english: 'STANDARD', count: 2300, unit: 100, file: 'wordlist.txt' },
 };
 export const levels = { new: '未学習', learned: '覚えた', unsure: '曖昧', missed: '覚えていない' };
 export const modes = {

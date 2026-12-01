@@ -12,7 +12,7 @@ export const defaults = {
 };
 
 export function emptyState() {
-  return { version: 1, prefs: structuredClone(defaults), progress: {}, history: [], session: null, reading: null, positions: {}, updated: 0 };
+  return { version: 1, prefs: structuredClone(defaults), progress: {}, history: [], session: null, reading: null, readByBook: {}, positions: {}, updated: 0 };
 }
 
 const inRange = (value, min, max) => typeof value === 'number' && value >= min && value <= max;
@@ -70,7 +70,9 @@ export function readBackup(raw) {
         typeof item.bookmarked === 'boolean' && (item.updated == null || date(item.updated))) ||
       !Array.isArray(data.history) || !data.history.every((record) => validRound(record) && date(record.finished)) ||
       (data.session !== null && !validSession(data.session)) ||
-      (data.reading !== null && !knownId(data.reading)) || !map(data.positions) ||
+      (data.reading !== null && !knownId(data.reading)) ||
+      (data.readByBook != null && (!map(data.readByBook) || !Object.entries(data.readByBook).every(([book,id]) =>
+        ['basic','main'].includes(book) && knownId(id) && id.startsWith(book + ':')))) || !map(data.positions) ||
       !Object.entries(data.positions).every(([id, value]) => knownId(id) && Number.isFinite(value) && value >= 0)) {
     throw new Error('Vaultのバックアップ形式を確認してください。');
   }
