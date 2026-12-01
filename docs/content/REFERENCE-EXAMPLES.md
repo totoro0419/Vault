@@ -21,3 +21,11 @@
 ## 合否の対比
 語源が誤っていればA04=BのFAIL、他項目が充実していても保留。語源を未確認と表示するだけで合格にはならない。重要語義がない場合C01=B、文を増やすだけでは改善しない。例文の正誤表示が曖昧ならF02=B。
 参照：[PRODUCTION-STANDARD.md](PRODUCTION-STANDARD.md)、[QUALITY-STANDARD.md](QUALITY-STANDARD.md)。
+
+## 試作に基づく追加例
+- [get](../../content/pilot30/basic-0042.md)：55例。到達・使役・理解・義務・句動詞など。語義群の個別目標を数え、例の多さだけで合格にしない。
+- [in](../../content/pilot30/basic-0007.md)：30例。in ten minutes は「十分後」と「十分で」が文脈で変わる。in time と on time の対比は別目標。
+- [oxygen](../../content/pilot30/main-1014.md)：3例。元素、溶存酸素、供給の使い分け。意味を水増ししない。
+- [bank](../../content/pilot30/basic-0446.md)：語史に遠い関連があっても金融・岸・列は現代のコアを別々に扱う。
+- [immense](../../content/pilot30/main-2274.md) と [immerse](../../content/pilot30/main-1962.md)：似た綴りでも別語・別語史。元リストの訂正後番号を保持。
+これらは試作教材への参照であり、独立レビュー済みの模範解答ではない。

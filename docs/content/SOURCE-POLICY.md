@@ -1,4 +1,4 @@
-# Vault 出典・根拠・著作権基準 v0.9
+# Vault 出典・根拠・著作権基準 v1.0-rc1
 ## 資料の役割と優先度
 - D: Cambridge Dictionary（https://dictionary.cambridge.org/dictionary/english/）、Oxford Advanced Learner's Dictionary（https://www.oxfordlearnersdictionaries.com/）、Longman（https://www.ldoceonline.com/）、Merriam-Webster（https://www.merriam-webster.com/）。語義・品詞・活用・IPA・構文・使用域は学習辞書を優先。米英差は対象地域の辞書で照合。
 - G: Cambridge English Grammar Today（https://dictionary.cambridge.org/grammar/british-grammar/）。文型・機能語・誤用の確認。記述文法も必要に応じ利用。
@@ -16,3 +16,7 @@
 ## 権利
 辞書・教材・コーパスは事実確認に使い、定義・語義順・独自解説・例文・大量データのコピーや翻訳転載を行わない。独自の意味分類・日本語説明・英文を作成する。コーパスの文の保存・配布は規約に従い、教材へ貼らない。権利不明なソースは公開教材の素材として使わない。出典の表示は転載許諾の代替ではない。
 既存 data/SOURCES.md のNGSL/NGSL-S帰属、CC BY-SA 4.0、抽出変更情報を保持する。https://creativecommons.org/licenses/by-sa/4.0/ を参照。公式原本との照合未実施、元2300語の出典・権利未確定は公開前の課題。基礎リストの改変版に適用される条件と独自教材・アプリの権利は切り分け、派生データの範囲や配布形態に疑義があれば公開前に確認。今回リストやライセンスファイルは変更しない。
+
+## v1.0-rc1 実際の取得障害への対処
+2026-12-02、Cambridgeの一部直接取得でHTTP 403を確認。代わりにMerriam-Websterの本文を取得し、Word History欄を参照した。検索抜粋のみは本文確認に昇格させない。情報不足のある語は未確認のまま記録する。information、I の語史は Etymonline の検索抜粋で確認した段階。I のMerriam-Webster本文は未取得。Cambridgeの文法・IPAの検索抜粋は限定的な補助に使用。個別語義・IPA・自然さの網羅的な照合は独立レビューで別途行う。
+ソース記録には (1) URL (2) 取得日 (3) 本文/特定欄/抜粋/未取得 (4) 対象の主張 (5) 残る不確実性を残す。同じURLを複数語で利用する場合も確認範囲を個別に示す。未確認を自動合格にしない。
