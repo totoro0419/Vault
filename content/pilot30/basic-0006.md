@@ -9,7 +9,7 @@
 数えられる種類のうち一つの例を取り出すが、どれかの同定を要求しない。
 
 ## 3 語源
-古英語 ān（一つ）に由来。（語史照合待ち。現代の説明とは別。）
+古英語 ān（一つ）に由来。（Merriam-Webster Word History 欄照合済み。現代の説明とは別。）
 
 ## 4 意味の広がり
 S1 P1 単数可算名詞の導入。S2 P1 職業・分類・一般化。S3 P1 単位当たり。S4 P2 数量・感嘆・固有名などの特別な名詞化。
@@ -38,6 +38,6 @@ S1 一つの・ある S2 ～である（分類） S3 ～につき S4 特別な�
 
 ## 制作・出典メモ
 - 文字でなく音で a/an を選ぶ。my a book は不可。文字名 A・接頭辞 a- は原リストの冠詞としての教材範囲外。
-- https://www.merriam-webster.com/dictionary/a ：2026-12-02 本文取得。詳細語史・IPA・全語義照合は別途記録。
+- https://www.merriam-webster.com/dictionary/a ：2026-12-02 本文取得。Word History 欄照合済み。IPA・全語義の独立照合は未完了。
 - https://dictionary.cambridge.org/grammar/british-grammar/a-an ：2026-12-02 検索抜粋確認（全文照合とは別）。例文は独自作成。
 - 状態：制作済（独立内容検証待ち）。

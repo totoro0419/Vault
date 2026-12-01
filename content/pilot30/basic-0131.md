@@ -9,7 +9,7 @@
 集合の一つ一つの成員に個別に焦点を当てる。
 
 ## 3 語源
-古英語 ǣlc 系。（語史照合待ち。現代の説明とは別。）
+古英語 ǣlc 系。（Merriam-Webster Word History 欄照合済み。現代の説明とは別。）
 
 ## 4 意味の広がり
 S1 P1 個々の成員（限定詞・代名詞）。S2 P1 各人への分配（副詞的用法）。S3 P1 each other 相互。
@@ -33,6 +33,6 @@ S1 それぞれの・各々 S2 一つにつき・それぞれ S3 互いに
 
 ## 制作・出典メモ
 - each students は不可。almost every は自然、almost each は通常避ける。
-- https://www.merriam-webster.com/dictionary/each ：2026-12-02 本文取得。詳細語史・IPA・全語義照合は別途記録。
+- https://www.merriam-webster.com/dictionary/each ：2026-12-02 本文取得。Word History 欄照合済み。IPA・全語義の独立照合は未完了。
 - https://dictionary.cambridge.org/grammar/british-grammar/each-or-every ：2026-12-02 検索抜粋確認（全文照合とは別）。例文は独自作成。
 - 状態：制作済（独立内容検証待ち）。

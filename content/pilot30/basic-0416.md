@@ -9,7 +9,7 @@
 A：横たわった状態、場所・状態にとどまる。B：事実と異なる内容を意図的に述べる。別語源で統一しない。
 
 ## 3 語源
-A 古英語 licgan（横たわる）、B 古英語 lēogan（うそをつく）系。（語史照合待ち。現代の説明とは別。）
+A 古英語 licgan（横たわる）、B 古英語 lēogan（うそをつく）系。（Merriam-Webster Word History 欄照合済み。現代の説明とは別。）
 
 ## 4 意味の広がり
 S1 P1 A 横たわる・置かれている。S2 P1 A 位置する。S3 P1 A 抽象的な所在・状態。S4 P2 A 慣用・配置。S5 P1 B うそをつく／うそ。S6 P2 B 誤った印象を与える（比喩）。
@@ -41,6 +41,6 @@ S1 横たわる・置かれている S2 位置する S3 ～にある・～のま
 
 ## 制作・出典メモ
 - A lie–lay–lain、B lie–lied–lied、別動詞 lay–laid–laid を混同しない。
-- https://www.merriam-webster.com/dictionary/lie ：2026-12-02 本文取得。詳細語史・IPA・全語義照合は別途記録。
+- https://www.merriam-webster.com/dictionary/lie ：2026-12-02 本文取得。Word History 欄照合済み。IPA・全語義の独立照合は未完了。
 - https://dictionary.cambridge.org/dictionary/english/lie ：2026-12-02 検索抜粋確認（全文照合とは別）。例文は独自作成。
 - 状態：制作済（独立内容検証待ち）。

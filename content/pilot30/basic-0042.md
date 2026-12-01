@@ -3,16 +3,16 @@
 元リスト: basic 42｜原表記: get
 
 ## 1 見出し語
-/ɡet/ 動詞（自・他）、get–got–got（英）/gotten（米、用法により got）、getting
+/ɡet/ 動詞（自・他）・名詞、get–got–got（英）/gotten（米、用法により got）、getting
 
 ## 2 コアイメージ
 人・物がある到達点に至る、または対象を到達点へ至らせる。所有・場所・状態・理解などが到達点。固定句や受動・義務は別に扱う。
 
 ## 3 語源
-古ノルド語 geta（得る、成し遂げる）系。（語史照合待ち。現代の説明とは別。）
+古ノルド語 geta（得る、成し遂げる）系。（Merriam-Webster Word History 欄照合済み。現代の説明とは別。）
 
 ## 4 意味の広がり
-S1 P1 取得・受領・調達。S2 P1 移動・到着。S3 P1 状態変化・罹患・受動。S4 P1 使役・結果の実現。S5 P1 理解・知覚・連絡。S6 P1 機会・開始。S7 P1 have got / have got to。S8 P2 その他の慣用（乗り物・影響・得点等）。S9 P1 句動詞。
+S1 P1 取得・受領・調達。S2 P1 移動・到着。S3 P1 状態変化・罹患・受動。S4 P1 使役・結果の実現。S5 P1 理解・知覚・連絡。S6 P1 機会・開始。S7 P1 have got / have got to。S8 P2 その他の慣用（乗り物・影響・得点等）。S9 P1 句動詞。 S10 P2 口語の名詞（行為・成果、専門的な用法あり）。
 
 ## 5 解説付き例文
 - E1 [S1] **I got a new phone yesterday.** — 昨日新しい携帯を手に入れた。｜買ったかもらったかは文脈次第。
@@ -62,6 +62,14 @@ S1 P1 取得・受領・調達。S2 P1 移動・到着。S3 P1 状態変化・�
 - E45 [S9] **We should get down to work.** — そろそろ仕事に取りかかるべきだ。｜get down to＋名詞／-ing：本格的に着手。
 - E46 [S9] **She got her point across.** — 彼女は自分の主張を伝えられた。｜across：相手側へ意味が届く。
 - E47 [S9] **News of the change got around.** — 変更の知らせが広まった。｜around：情報が広範囲に伝わる。
+- E48 [S9] **What are you getting at?** — 何を言おうとしているの？｜at は間接的に指す意図。
+- E49 [S9] **Let's get together next week.** — 来週集まろう。｜together は人々が一か所に集まること。
+- E50 [S9] **I never got around to replying.** — 結局返事をする時間が取れなかった。｜to の後は名詞または -ing。
+- E51 [S9] **She gets on well with her colleagues.** — 彼女は同僚と仲がよい。｜主に英用法。get along with に対応。
+- E52 [S9] **How did you get into photography?** — どうやって写真に興味を持ったの？｜into は活動に入り込むこと。
+- E53 [S9] **We should get out of the building.** — 建物の外に出よう。｜out of は領域からの離脱。
+- E54 [S9] **She worked hard to get ahead.** — 彼女は成功するため努力した。｜ahead は進歩・優位。
+- E55 [S10] **The interview was a big get for the magazine.** — そのインタビューは雑誌にとって大きな獲得成果だった。｜口語の名詞。取得した価値あるもの。
 
 ## 6 類義語・対義語
 receive は受け取る過程、obtain は取得達成、become は状態変化（名詞も補語にできる）、arrive は到着、make は使役の原形構文。
@@ -70,10 +78,10 @@ receive は受け取る過程、obtain は取得達成、become は状態変化�
 getter は得る人・取得機構、getting は活用。forget は歴史的関連があっても現代の自由な合成ではない。
 
 ## 8 日本語訳一覧
-S1 得る・受け取る・買う S2 着く・行く・運ぶ S3 ～になる・かかる S4 ～させる・してもらう S5 分かる・連絡がつく S6 機会を得る・始める S7 持つ・しなければならない S8 乗る・こたえる・得点する S9 各句動詞
+S1 得る・受け取る・買う S2 着く・行く・運ぶ S3 ～になる・かかる S4 ～させる・してもらう S5 分かる・連絡がつく S6 機会を得る・始める S7 持つ・しなければならない S8 乗る・こたえる・得点する S9 各句動詞 S10 獲得物・成果
 
 ## 制作・出典メモ
-- 句動詞の追加候補 get at, get out, get together, get ahead, get around to, get on with, get into 等は独立棚卸しで確認する。米語 gotten は取得・変化で多く、have got の所有・義務では got。
-- https://www.merriam-webster.com/dictionary/get ：2026-12-02 本文取得。詳細語史・IPA・全語義照合は別途記録。
+- 句動詞はさらに get down、get out of（回避）、get on with（作業継続）などの語義の独立棚卸しが必要。米語 gotten は取得・変化で多く、have got の所有・義務では got。
+- https://www.merriam-webster.com/dictionary/get ：2026-12-02 本文取得。Word History 欄照合済み。IPA・全語義の独立照合は未完了。
 - https://dictionary.cambridge.org/grammar/british-grammar/get ：2026-12-02 検索抜粋確認（全文照合とは別）。例文は独自作成。
 - 状態：制作済（独立内容検証待ち）。

@@ -9,7 +9,7 @@
 will に対して時間・現実性・対人態度の距離を置く。過去時点からの見通しと仮定・丁寧さを区別する。
 
 ## 3 語源
-古英語 willan の過去形 wolde 系。（語史照合待ち。現代の説明とは別。）
+古英語 willan の過去形 wolde 系。（Merriam-Webster Word History 欄照合済み。現代の説明とは別。）
 
 ## 4 意味の広がり
 S1 P1 過去から見た未来・意志。S2 P1 仮定の帰結。S3 P1 丁寧な意志確認・希望。S4 P1 過去の反復行動。S5 P1 拒否・働かないこと。S6 P2 控えめな判断・典型性。S7 P2 選好。
@@ -42,6 +42,6 @@ S1 ～するつもりだった・～するだろうと S2 ～するのに S3 ～
 
 ## 制作・出典メモ
 - would to go / would can は不可。'd は had の短縮にもなる。
-- https://www.merriam-webster.com/dictionary/would ：2026-12-02 本文取得。詳細語史・IPA・全語義照合は別途記録。
+- https://www.merriam-webster.com/dictionary/would ：2026-12-02 本文取得。Word History 欄照合済み。IPA・全語義の独立照合は未完了。
 - https://dictionary.cambridge.org/us/grammar/british-grammar/would?q=Would ：2026-12-02 検索抜粋確認（全文照合とは別）。例文は独自作成。
 - 状態：制作済（独立内容検証待ち）。
