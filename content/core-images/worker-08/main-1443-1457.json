@@ -1,0 +1,197 @@
+[
+  {
+    "section": "main",
+    "id": 1443,
+    "word": "mortality",
+    "cores": [
+      "死を免れない性質とその現れ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mo/mortality.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/m/mo.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1444,
+    "word": "nursing",
+    "cores": [
+      "世話をして生命や回復を支える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/nu/nursing.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/n/nu.json",
+      "https://kaikki.org/dictionary/English/meaning/n/nu/nurse.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1445,
+    "word": "chronic",
+    "cores": [
+      "長く続き定着している"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ch/chronic.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/ch.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1446,
+    "word": "immune",
+    "cores": [
+      "外からの作用や負担を受け付けない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/im/immune.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/i/im.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1447,
+    "word": "terminal",
+    "cores": [
+      "一続きのものの端・終点"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/te/terminal.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/t/te.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1448,
+    "word": "sound",
+    "cores": [
+      "欠けたところがなく健全な",
+      "耳に届く響き",
+      "泳ぎ通る水域と浮力を支えるもの",
+      "奥へ入り込んで深さを探る"
+    ],
+    "core_identifiers": [
+      "Old English sund (healthy)",
+      "Latin sonus",
+      "Old English sund (swimming)",
+      "Old French sonder"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/sound#English",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/so.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1449,
+    "word": "respiratory",
+    "cores": [
+      "呼吸の働きに関わる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/respiratory.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1450,
+    "word": "choke",
+    "cores": [
+      "通り道が狭まり働きが滞る",
+      "アーティチョークの中心にある未熟な小花の集まり"
+    ],
+    "core_identifiers": [
+      "Middle English choken",
+      "artichoke"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/choke#English",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/ch.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1451,
+    "word": "paralyze",
+    "cores": [
+      "正常な動きや働きを失わせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pa/paralyze.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pa.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1452,
+    "word": "prescribe",
+    "cores": [
+      "従うべきことを権限をもって定める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/prescribe.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1453,
+    "word": "digest",
+    "cores": [
+      "取り込んだものを分けて利用できる形に整える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/digest.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/di.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1454,
+    "word": "weary",
+    "cores": [
+      "心身の力が尽きている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/we/weary.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/w/we.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1455,
+    "word": "nourish",
+    "cores": [
+      "必要なものを与えて育て支える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/no/nourish.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/n/no.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1456,
+    "word": "appalling",
+    "cores": [
+      "青ざめるほどひどい"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ap/appalling.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/a/ap.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1457,
+    "word": "flesh",
+    "cores": [
+      "生身をなす柔らかな実質"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fl/flesh.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/f/fl.json"
+    ]
+  }
+]
