@@ -1,0 +1,237 @@
+[
+  {
+    "section": "main",
+    "id": 686,
+    "word": "assume",
+    "cores": [
+      "事柄や役割を自分の側に取り込む"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/assume#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 687,
+    "word": "care",
+    "cores": [
+      "心をかけて気にする"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/care#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 688,
+    "word": "approve",
+    "cores": [
+      "良いものと認める",
+      "土地を自らの利益に変える"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/approve#English"
+    ],
+    "core_disambiguation": [
+      "approbare 系",
+      "古フランス語 aprouer 系"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 689,
+    "word": "notice",
+    "cores": [
+      "注意にのぼらせる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/notice#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 690,
+    "word": "aware",
+    "cores": [
+      "注意が向いて知っている"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/aware#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 691,
+    "word": "conscious",
+    "cores": [
+      "自覚を伴って知っている"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/conscious#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 692,
+    "word": "concerned",
+    "cores": [
+      "ある事柄に関わり気にかける"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/concerned#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 693,
+    "word": "regard",
+    "cores": [
+      "対象に目を向けて評価する",
+      "侮蔑語を避けた異綴り"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/regard#English"
+    ],
+    "core_disambiguation": [
+      "regarder 系",
+      "インターネット俗語"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 694,
+    "word": "commit",
+    "cores": [
+      "行為や対象を確定した関係に委ねる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/commit#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 695,
+    "word": "doubt",
+    "cores": [
+      "確信できず心が揺れる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/doubt#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 696,
+    "word": "memorize",
+    "cores": [
+      "記憶に定着させる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/memorize#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 697,
+    "word": "forgive",
+    "cores": [
+      "責めや負債を手放して免じる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/forgive#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 698,
+    "word": "grant",
+    "cores": [
+      "認めて求められたものを与える"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/grant#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 699,
+    "word": "recall",
+    "cores": [
+      "元へ呼び戻す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/recall#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 700,
+    "word": "outlook",
+    "cores": [
+      "外へ向けた見通し"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/outlook#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 701,
+    "word": "perspective",
+    "cores": [
+      "ある位置から見た奥行きと関係"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/perspective#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 702,
+    "word": "abandon",
+    "cores": [
+      "自分の支配や責任から手放す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/abandon#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 703,
+    "word": "eliminate",
+    "cores": [
+      "範囲の外へ完全に取り除く"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/eliminate#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 704,
+    "word": "rid",
+    "cores": [
+      "邪魔なものを取り除いて解放する",
+      "乗られたり支配された状態"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/rid#English"
+    ],
+    "core_disambiguation": [
+      "取り除く系",
+      "ride の旧過去分詞"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 705,
+    "word": "remove",
+    "cores": [
+      "元の位置や状態から離す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/remove#English"
+    ]
+  }
+]
