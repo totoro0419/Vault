@@ -1,0 +1,364 @@
+[
+  {
+    "section": "main",
+    "id": 945,
+    "word": "fond",
+    "cores": [
+      "思わず夢中になるほど愛着を持つ",
+      "底や基礎となる蓄え"
+    ],
+    "core_identifiers": [
+      "1: Middle English fonnen",
+      "2: French < Latin fundus"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/fond.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 946,
+    "word": "scare",
+    "cores": [
+      "驚きや恐れで身をすくませる",
+      "乏しくやせている"
+    ],
+    "core_identifiers": [
+      "1–2: Old Norse skirra 系",
+      "3: 形容詞（語源記載なし）"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sc/scare.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 947,
+    "word": "alarm",
+    "cores": [
+      "危険や異変を知らせ注意を喚起する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/al/alarm.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 948,
+    "word": "amaze",
+    "cores": [
+      "意外な刺激に圧倒される"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/am/amaze.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 949,
+    "word": "irritate",
+    "cores": [
+      "刺激を与えて不快な反応を引き起こす",
+      "効力を失わせる"
+    ],
+    "core_identifiers": [
+      "1: Latin irritō (stimulate)",
+      "2: Latin irritō (invalidate)"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/ir/irritate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 950,
+    "word": "upset",
+    "cores": [
+      "安定した状態や向きをひっくり返す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/up/upset.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 951,
+    "word": "puzzle",
+    "cores": [
+      "理解しづらいものを前に答えを探る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pu/puzzle.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 952,
+    "word": "confuse",
+    "cores": [
+      "入り混じって区別がつかなくなる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/confuse.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 953,
+    "word": "bore",
+    "cores": [
+      "繰り返し働きかけて突き通す・うんざりさせる",
+      "急激に押し寄せる潮の波",
+      "bear などの過去形"
+    ],
+    "core_identifiers": [
+      "1: Old English borian",
+      "2: Old Norse bára",
+      "3: bear/bare の活用形"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/bo/bore.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 954,
+    "word": "frustrate",
+    "cores": [
+      "期待された結果を阻んで空振りに終わらせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fr/frustrate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 955,
+    "word": "disappoint",
+    "cores": [
+      "期待されたものを得られなくする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/disappoint.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 956,
+    "word": "embarrass",
+    "cores": [
+      "自由な動きや平静を妨げる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/em/embarrass.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 957,
+    "word": "ashamed",
+    "cores": [
+      "自分の行いや状態を恥じる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/as/ashamed.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 958,
+    "word": "uneasy",
+    "cores": [
+      "落ち着きや楽さが得られない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/un/uneasy.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 959,
+    "word": "hesitate",
+    "cores": [
+      "迷って動きが一時止まる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/hesitate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 960,
+    "word": "reluctant",
+    "cores": [
+      "進もうとする方向に気持ちが逆らう"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reluctant.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 961,
+    "word": "tremble",
+    "cores": [
+      "小刻みに震える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/tremble.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 962,
+    "word": "boast",
+    "cores": [
+      "誇らしく自らの価値を示す",
+      "石などを粗く所定の形に整える"
+    ],
+    "core_identifiers": [
+      "1: Middle English bost",
+      "2: 別の動詞（語源記載なし）"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/bo/boast.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 963,
+    "word": "jealous",
+    "cores": [
+      "大切なものを他人に奪われまいと気をもむ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/j/je/jealous.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 964,
+    "word": "envy",
+    "cores": [
+      "他人の持つものをうらやんで見る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/en/envy.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 965,
+    "word": "yell",
+    "cores": [
+      "強い感情を大声で放つ",
+      "乳が出なくなった状態"
+    ],
+    "core_identifiers": [
+      "1: Old English giellan",
+      "2: Scots yeld"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/y/ye/yell.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 966,
+    "word": "respect",
+    "cores": [
+      "対象を意識して重く扱う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/respect.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 967,
+    "word": "despair",
+    "cores": [
+      "望みがないと感じる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/despair.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 968,
+    "word": "emotion",
+    "cores": [
+      "外からの刺激によって心身が動く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/em/emotion.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 969,
+    "word": "sympathy",
+    "cores": [
+      "他者や物事と同じ感情・反応を共有する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sy/sympathy.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 970,
+    "word": "shame",
+    "cores": [
+      "自分の行為や評価を意識して恥じる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/shame.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 971,
+    "word": "confidence",
+    "cores": [
+      "人や物事を確かだと信じる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/confidence.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 972,
+    "word": "courage",
+    "cores": [
+      "恐れや困難に屈せず心を保つ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/courage.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 973,
+    "word": "passion",
+    "cores": [
+      "強い感情や苦しみに心を動かされる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pa/passion.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 974,
+    "word": "sorrow",
+    "cores": [
+      "悲しみや心痛を覚える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/so/sorrow.html"
+    ]
+  }
+]
