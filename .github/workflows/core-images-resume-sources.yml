@@ -1,0 +1,94 @@
+name: Remaining core image dictionary sources
+on:
+  push:
+    branches: [content/core-images-resume-sources]
+    paths: ['.github/workflows/core-images-resume-sources.yml']
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: be0f28b31716e923ef520363b0715e49bda4873b
+      - id: plan
+        run: |
+          for w in 01 04 07 09; do
+            git fetch --depth=1 origin "content/core-images-worker-$w:refs/remotes/origin/worker-$w"
+          done
+          python - <<'PY'
+          import json, subprocess, os
+          matrix=[]
+          for w,section,lo,hi in [('01','basic',1,302),('04','main',191,492),('07','main',1097,1397),('09','main',1699,1999)]:
+              ref='origin/worker-'+w
+              files=subprocess.check_output(['git','ls-tree','-r','--name-only',ref,'content/core-images/worker-'+w],text=True).splitlines()
+              done=set()
+              for f in files:
+                  if '/batch' not in f or not f.endswith('.json'): continue
+                  j=json.loads(subprocess.check_output(['git','show',ref+':'+f],text=True))
+                  for r in j:
+                      if r.get('section')==section and r.get('cores') and r.get('sources'): done.add(int(r['id']))
+              missing=[i for i in range(lo,hi+1) if i not in done]
+              print(w,'missing',len(missing))
+              for offset in range(0,len(missing),20):
+                  matrix.append({'worker':w,'section':section,'batch':offset//20+1,'ids':','.join(map(str,missing[offset:offset+20]))})
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('matrix='+json.dumps({'include':matrix},separators=(',',':'))+'\n')
+          PY
+  dictionary:
+    needs: plan
+    runs-on: ubuntu-latest
+    name: dictionary ${{ matrix.worker }} batch ${{ matrix.batch }}
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: be0f28b31716e923ef520363b0715e49bda4873b
+      - name: Read full entries
+        env:
+          IDS: ${{ matrix.ids }}
+          SECTION: ${{ matrix.section }}
+        run: |
+          python -m pip install --quiet beautifulsoup4 requests
+          python - <<'PY'
+          import os,json,requests,concurrent.futures,time
+          from urllib.parse import quote
+          from bs4 import BeautifulSoup
+          section=os.environ['SECTION']
+          words=open('data/'+('basic_wordlist.txt' if section=='basic' else 'wordlist.txt'),encoding='utf-8').read().splitlines()
+          if section=='basic': words=[x.split('\t',1)[1] for x in words]
+          def read(i):
+              w=words[i-1]
+              url='https://kaikki.org/dictionary/English/meaning/'+quote(w[:1])+'/'+quote(w[:2])+'/'+quote(w)+'.html'
+              try:
+                  res=requests.get(url,timeout=25,headers={'User-Agent':'Vault educational dictionary research/1.0'});res.raise_for_status()
+                  soup=BeautifulSoup(res.text,'html.parser')
+                  dec=json.JSONDecoder(); entries=[]
+                  for pre in soup.select('pre'):
+                      raw=pre.get_text().strip()
+                      while raw:
+                          try: obj,n=dec.raw_decode(raw)
+                          except ValueError: break
+                          raw=raw[n:].strip()
+                          for d in (obj if isinstance(obj,list) else [obj]):
+                              if isinstance(d,dict) and d.get('word')==w and d.get('lang_code')=='en' and 'senses' in d:
+                                  entry={'pos':d.get('pos'),'etym':d.get('etymology_text'),'number':d.get('etymology_number'),'senses':[{'gloss':s.get('glosses') or s.get('raw_glosses'),'tags':s.get('tags')} for s in d['senses']]}
+                                  if entry not in entries: entries.append(entry)
+                  if not entries: raise ValueError('no matching structured entries')
+                  return {'section':section,'id':i,'word':w,'url':url,'entries':entries}
+              except Exception as e:
+                  return {'section':section,'id':i,'word':w,'url':url,'error':str(e)}
+          with open('sources.jsonl','w',encoding='utf-8') as f, concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              for row in pool.map(read,map(int,os.environ['IDS'].split(','))):
+                  line=json.dumps(row,ensure_ascii=False)
+                  f.write(line+'\n'); print(line,flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sources-${{ matrix.worker }}-${{ matrix.batch }}
+          path: sources.jsonl
