@@ -1,0 +1,44 @@
+[
+  {
+    "section": "basic",
+    "id": 303,
+    "word": "across",
+    "cores": [
+      "一方から他方へ横切る広がり"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/across#English",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 305,
+    "word": "along",
+    "cores": [
+      "伸びる線や流れに沿う"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/along#English",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 311,
+    "word": "receive",
+    "cores": [
+      "外から来るものを受け止める"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/receive#English",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  }
+]
