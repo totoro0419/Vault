@@ -1,0 +1,365 @@
+[
+  {
+    "section": "main",
+    "id": 825,
+    "word": "scale",
+    "cores": [
+      "段階を順に刻んで上下する",
+      "表面を覆う薄い小片",
+      "重さを量る器"
+    ],
+    "core_identifiers": [
+      "1: Latin scala",
+      "2: Old French escale",
+      "3: Old Norse skál"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sc/scale.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 826,
+    "word": "unique",
+    "cores": [
+      "他に同じものがない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/un/unique.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 827,
+    "word": "particular",
+    "cores": [
+      "全体から個別の一部分に焦点を当てる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pa/particular.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 828,
+    "word": "typical",
+    "cores": [
+      "ある型をよく代表する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/ty/typical.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 829,
+    "word": "general",
+    "cores": [
+      "個別を越えて全体に及ぶ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/ge/general.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 830,
+    "word": "ordinary",
+    "cores": [
+      "定まった通常の秩序に沿う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/or/ordinary.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 831,
+    "word": "account",
+    "cores": [
+      "事柄を勘定に入れて整理する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ac/account.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 832,
+    "word": "calculate",
+    "cores": [
+      "情報を組み合わせて結果を割り出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ca/calculate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 833,
+    "word": "measure",
+    "cores": [
+      "基準に照らして量や程度を定める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/me/measure.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 834,
+    "word": "decline",
+    "cores": [
+      "下方や本来の方向から傾いて離れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/decline.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 835,
+    "word": "split",
+    "cores": [
+      "一つのものが裂けて分かれる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sp/split.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 836,
+    "word": "volume",
+    "cores": [
+      "ひとまとまりの量的な広がり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/vo/volume.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 837,
+    "word": "proportion",
+    "cores": [
+      "部分と全体の量的な釣り合い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/proportion.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 838,
+    "word": "dozen",
+    "cores": [
+      "十二をひとまとまりとする",
+      "才能に欠けると評されるメンバー"
+    ],
+    "core_identifiers": [
+      "1: Old French dozaine",
+      "2: doesn't のもじり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/do/dozen.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 839,
+    "word": "amount",
+    "cores": [
+      "積み上げた総量に達する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/am/amount.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 840,
+    "word": "mass",
+    "cores": [
+      "多数の要素が集まった塊",
+      "聖餐を中心とした礼拝"
+    ],
+    "core_identifiers": [
+      "1: Latin massa",
+      "2: Latin missa"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/mass.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 841,
+    "word": "shortage",
+    "cores": [
+      "必要な量に届かない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/shortage.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 842,
+    "word": "enormous",
+    "cores": [
+      "通常の規模や限度を大きく超える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/en/enormous.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 843,
+    "word": "spare",
+    "cores": [
+      "使い切らず余地を残す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sp/spare.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 844,
+    "word": "arrange",
+    "cores": [
+      "要素を整った配置にする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ar/arrange.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 845,
+    "word": "adapt",
+    "cores": [
+      "目的や環境に合わせて作り変える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ad/adapt.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 846,
+    "word": "match",
+    "cores": [
+      "互いに対応する相手と組み合う",
+      "火を移す小さな芯・棒"
+    ],
+    "core_identifiers": [
+      "1–2: Old English mæcca",
+      "3: Old French mesche"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/match.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 847,
+    "word": "fit",
+    "cores": [
+      "形や条件にぴったり合う",
+      "詩歌の一区切り",
+      "急に起こる一時的な発作・勢い",
+      "fight の過去形・過去分詞",
+      "身に着ける服の一式"
+    ],
+    "core_identifiers": [
+      "1: origin uncertain; Middle English fit",
+      "2: possibly Old English fitt (song)",
+      "3: origin uncertain; Middle English fit (hardship)",
+      "4: fight の異形",
+      "5: outfit の短縮"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fi/fit.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 848,
+    "word": "emergency",
+    "cores": [
+      "突然起こり即応を迫る事態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/em/emergency.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 849,
+    "word": "occasion",
+    "cores": [
+      "何かが生じるきっかけとなる時・出来事"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/oc/occasion.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 850,
+    "word": "accidental",
+    "cores": [
+      "本質や予定から外れて偶発的に付け加わる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ac/accidental.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 851,
+    "word": "current",
+    "cores": [
+      "今流れ動いているもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cu/current.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 852,
+    "word": "temporary",
+    "cores": [
+      "限られた期間だけ続く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/te/temporary.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 853,
+    "word": "permanent",
+    "cores": [
+      "変わらず長く残る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pe/permanent.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 854,
+    "word": "previous",
+    "cores": [
+      "基準となる時点より前にある"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/previous.html"
+    ]
+  }
+]
