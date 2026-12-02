@@ -1,0 +1,188 @@
+[
+  {
+    "section": "main",
+    "id": 1534,
+    "word": "headquarters",
+    "cores": [
+      "組織の活動を統括する中心拠点"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/headquarters.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/h/he.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1535,
+    "word": "personnel",
+    "cores": [
+      "組織を構成する人員"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pe/personnel.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pe.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1536,
+    "word": "entrepreneur",
+    "cores": [
+      "自ら事業を引き受けリスクを負う人"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/en/entrepreneur.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/en.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1537,
+    "word": "predecessor",
+    "cores": [
+      "後に続くものより先にその位置にあった存在"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/predecessor.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1538,
+    "word": "toil",
+    "cores": [
+      "苦労しながら力を尽くす",
+      "からめ取る網"
+    ],
+    "core_identifiers": [
+      "Anglo-Norman toiller / Old English tilian",
+      "French toile, Latin tela"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/to/toil.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/t/to.json",
+      "https://www.etymonline.com/word/toil"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1539,
+    "word": "undertake",
+    "cores": [
+      "自ら対象を引き受けて進む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/un/undertake.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/u/un.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1540,
+    "word": "merge",
+    "cores": [
+      "境界を失い一つに溶け合う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/me/merge.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/m/me.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1541,
+    "word": "comprise",
+    "cores": [
+      "要素を一つの全体に含む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/comprise.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1542,
+    "word": "component",
+    "cores": [
+      "全体を組み立てる一つの部分"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/component.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1543,
+    "word": "framework",
+    "cores": [
+      "全体の形や働きを支える骨組み"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fr/framework.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/f/fr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1544,
+    "word": "prototype",
+    "cores": [
+      "後のものの基準となる最初の型"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/prototype.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1545,
+    "word": "dimension",
+    "cores": [
+      "対象を測り分ける独立した広がり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/dimension.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/di.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1546,
+    "word": "margin",
+    "cores": [
+      "中心や基準の外側にある余地"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/margin.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/m/ma.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1547,
+    "word": "excel",
+    "cores": [
+      "他より抜きん出る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/excel.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/ex.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1548,
+    "word": "contradict",
+    "cores": [
+      "相手の内容と反対のことを示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/contradict.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  }
+]
