@@ -2,8 +2,8 @@
   "worker": "01",
   "source_commit": "be0f28b31716e923ef520363b0715e49bda4873b",
   "target_count": 302,
-  "completed_count": 53,
-  "pending_count": 249,
+  "completed_count": 76,
+  "pending_count": 226,
   "completed_ids": [
     1,
     2,
@@ -30,8 +30,26 @@
     23,
     24,
     25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    59,
+    63,
+    66,
+    69,
+    70,
+    84,
+    91,
+    92,
     93,
     109,
+    125,
+    127,
     129,
     147,
     155,
@@ -48,58 +66,23 @@
     221,
     223,
     226,
+    229,
     232,
     237,
     238,
     240,
+    243,
     244,
     248,
+    257,
     261,
+    269,
     284,
     286,
-    294
+    294,
+    297
   ],
   "pending": [
-    {
-      "section": "basic",
-      "id": 26,
-      "word": "from"
-    },
-    {
-      "section": "basic",
-      "id": 27,
-      "word": "by"
-    },
-    {
-      "section": "basic",
-      "id": 28,
-      "word": "or"
-    },
-    {
-      "section": "basic",
-      "id": 29,
-      "word": "say"
-    },
-    {
-      "section": "basic",
-      "id": 30,
-      "word": "go"
-    },
-    {
-      "section": "basic",
-      "id": 31,
-      "word": "so"
-    },
-    {
-      "section": "basic",
-      "id": 32,
-      "word": "all"
-    },
-    {
-      "section": "basic",
-      "id": 33,
-      "word": "if"
-    },
     {
       "section": "basic",
       "id": 34,
@@ -227,11 +210,6 @@
     },
     {
       "section": "basic",
-      "id": 59,
-      "word": "because"
-    },
-    {
-      "section": "basic",
       "id": 60,
       "word": "very"
     },
@@ -247,11 +225,6 @@
     },
     {
       "section": "basic",
-      "id": 63,
-      "word": "could"
-    },
-    {
-      "section": "basic",
       "id": 64,
       "word": "work"
     },
@@ -262,11 +235,6 @@
     },
     {
       "section": "basic",
-      "id": 66,
-      "word": "than"
-    },
-    {
-      "section": "basic",
       "id": 67,
       "word": "now"
     },
@@ -274,16 +242,6 @@
       "section": "basic",
       "id": 68,
       "word": "then"
-    },
-    {
-      "section": "basic",
-      "id": 69,
-      "word": "also"
-    },
-    {
-      "section": "basic",
-      "id": 70,
-      "word": "into"
     },
     {
       "section": "basic",
@@ -352,11 +310,6 @@
     },
     {
       "section": "basic",
-      "id": 84,
-      "word": "should"
-    },
-    {
-      "section": "basic",
       "id": 85,
       "word": "need"
     },
@@ -384,16 +337,6 @@
       "section": "basic",
       "id": 90,
       "word": "here"
-    },
-    {
-      "section": "basic",
-      "id": 91,
-      "word": "many"
-    },
-    {
-      "section": "basic",
-      "id": 92,
-      "word": "such"
     },
     {
       "section": "basic",
@@ -547,18 +490,8 @@
     },
     {
       "section": "basic",
-      "id": 125,
-      "word": "something"
-    },
-    {
-      "section": "basic",
       "id": 126,
       "word": "put"
-    },
-    {
-      "section": "basic",
-      "id": 127,
-      "word": "another"
     },
     {
       "section": "basic",
@@ -987,11 +920,6 @@
     },
     {
       "section": "basic",
-      "id": 229,
-      "word": "whether"
-    },
-    {
-      "section": "basic",
       "id": 230,
       "word": "side"
     },
@@ -1034,11 +962,6 @@
       "section": "basic",
       "id": 242,
       "word": "rather"
-    },
-    {
-      "section": "basic",
-      "id": 243,
-      "word": "together"
     },
     {
       "section": "basic",
@@ -1097,11 +1020,6 @@
     },
     {
       "section": "basic",
-      "id": 257,
-      "word": "anything"
-    },
-    {
-      "section": "basic",
       "id": 258,
       "word": "fall"
     },
@@ -1149,11 +1067,6 @@
       "section": "basic",
       "id": 268,
       "word": "grow"
-    },
-    {
-      "section": "basic",
-      "id": 269,
-      "word": "nothing"
     },
     {
       "section": "basic",
@@ -1277,11 +1190,6 @@
     },
     {
       "section": "basic",
-      "id": 297,
-      "word": "among"
-    },
-    {
-      "section": "basic",
       "id": 298,
       "word": "win"
     },
@@ -1311,9 +1219,12 @@
     "batch-002.json",
     "batch-003.json",
     "batch-004.json",
-    "batch-005.json"
+    "batch-005.json",
+    "batch-006.json",
+    "batch-007.json",
+    "batch-008.json"
   ],
   "status": "incomplete",
-  "blocker": "Direct bulk dictionary retrieval unavailable; shared extracted data not found. Wiktionary REST inaccessible and individual HTML responses fragmented. AHD used as fallback for batches 003–005; remaining words require source review.",
-  "notes": "All batch files re-read from GitHub and checked against pinned original. AHD coverage is not a claim of identical coverage to Wiktionary."
+  "blocker": "Remaining entries require individual full dictionary and etymology review; not completed within this execution. AHD direct entry access worked for most attempted words; Merriam-Webster and Etymonline used for missing entries/etymologies.",
+  "notes": "All batch files re-read from GitHub and structurally checked against pinned original. Earlier saved cores retained without semantic re-review."
 }
