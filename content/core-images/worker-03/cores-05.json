@@ -1,0 +1,372 @@
+[
+  {
+    "section": "main",
+    "id": 9,
+    "word": "complain",
+    "cores": [
+      "不快な状態を声に出して訴える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/complain.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 10,
+    "word": "offer",
+    "cores": [
+      "相手の前に差し出す",
+      "off する者"
+    ],
+    "core_identifiers": [
+      "Latin offerō",
+      "off + -er"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/of/offer.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 11,
+    "word": "suggest",
+    "cores": [
+      "考えを相手の心に浮かび上がらせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/suggest.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 12,
+    "word": "recommend",
+    "cores": [
+      "よいものとして相手に委ねる・勧める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/recommend.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 13,
+    "word": "grateful",
+    "cores": [
+      "好意や恵みを喜んで受け止める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gr/grateful.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 14,
+    "word": "apologize",
+    "cores": [
+      "事情を述べて非や不快な事態に向き合う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ap/apologize.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 15,
+    "word": "excuse",
+    "cores": [
+      "責めや義務から解放する理由を示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/excuse.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 16,
+    "word": "celebrate",
+    "cores": [
+      "特別な事柄を皆で喜び敬う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ce/celebrate.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 17,
+    "word": "congratulate",
+    "cores": [
+      "相手の喜びを共に喜ぶ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/congratulate.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 18,
+    "word": "admire",
+    "cores": [
+      "驚きと好意をもって見つめる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ad/admire.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 19,
+    "word": "impress",
+    "cores": [
+      "強く押しつけて跡や影響を残す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/im/impress.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 20,
+    "word": "award",
+    "cores": [
+      "審査・判断の結果として与える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/aw/award.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 21,
+    "word": "explain",
+    "cores": [
+      "複雑なものを広げて明らかにする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/explain.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 22,
+    "word": "describe",
+    "cores": [
+      "対象の特徴や輪郭を書き表す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/describe.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 23,
+    "word": "communicate",
+    "cores": [
+      "互いに通じるように共有する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/communicate.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 24,
+    "word": "express",
+    "cores": [
+      "内にあるものを直接外へ出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/express.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 25,
+    "word": "promise",
+    "cores": [
+      "将来の実現を先に示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/promise.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 26,
+    "word": "information",
+    "cores": [
+      "対象の姿や意味を知り得る形にしたもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/information.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 27,
+    "word": "technology",
+    "cores": [
+      "役立つ技法を体系化したもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/te/technology.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 28,
+    "word": "research",
+    "cores": [
+      "繰り返し探り詳しく調べる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/research.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 29,
+    "word": "material",
+    "cores": [
+      "何かの実体を成す素材"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/material.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 30,
+    "word": "artificial",
+    "cores": [
+      "自然のままではなく人の技で作る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ar/artificial.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 31,
+    "word": "electric",
+    "cores": [
+      "電気の作用や刺激を伴う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/el/electric.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 32,
+    "word": "invent",
+    "cores": [
+      "工夫して新しいものを見いだす"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/invent.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 33,
+    "word": "discover",
+    "cores": [
+      "覆いを外して未知のものを見つける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/discover.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 34,
+    "word": "develop",
+    "cores": [
+      "包まれていた可能性を開き展開させる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/develop.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 35,
+    "word": "skill",
+    "cores": [
+      "違いを見分けて適切に扱う力"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sk/skill.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 36,
+    "word": "ability",
+    "cores": [
+      "あることを行うのに足る力"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ab/ability.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 37,
+    "word": "talent",
+    "cores": [
+      "その人が持つ価値ある素質",
+      "古代の重量・貨幣単位"
+    ],
+    "core_identifiers": [
+      "聖書の比喩に由来する資質・意欲",
+      "Greek tálanton"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/ta/talent.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 38,
+    "word": "effort",
+    "cores": [
+      "力を尽くして取り組む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ef/effort.html"
+    ],
+    "source_status": "reviewed"
+  }
+]
