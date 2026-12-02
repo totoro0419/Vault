@@ -1,0 +1,139 @@
+[
+  {
+    "section": "main",
+    "id": 626,
+    "word": "stumble",
+    "cores": [
+      "足取りや進み方がつまずく"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/stumble#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 627,
+    "word": "press",
+    "cores": [
+      "対象に強く力を加える"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/press#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 628,
+    "word": "drag",
+    "cores": [
+      "抵抗を受けながら引きずる",
+      "性別表現を演じる衣装や表現",
+      "ドラゴン"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/drag#English"
+    ],
+    "core_disambiguation": [
+      "牽引系",
+      "衣装・芸能系（語源不確実）",
+      "dragon の短縮"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 629,
+    "word": "lean",
+    "cores": [
+      "支えの方へ傾く",
+      "余分なものが少ない",
+      "薬物を指す俗称"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/lean#English"
+    ],
+    "core_disambiguation": [
+      "傾斜系",
+      "余分のない系",
+      "米国俗語・語源不確実"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 630,
+    "word": "scratch",
+    "cores": [
+      "表面をかいて跡をつける"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/scratch#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 631,
+    "word": "bow",
+    "cores": [
+      "弓のように曲がる",
+      "船の先端",
+      "木の大枝",
+      "中国の包子",
+      "まもなく～する",
+      "犬の鳴き声"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/bow#English"
+    ],
+    "core_disambiguation": [
+      "弓・お辞儀系（同根）",
+      "船首系",
+      "bough の古綴り",
+      "中国語 bao 系",
+      "about to の短縮",
+      "bow-wow の短縮"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 632,
+    "word": "nod",
+    "cores": [
+      "頭を軽く上下に動かす"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/nod#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 633,
+    "word": "sigh",
+    "cores": [
+      "感情を伴って長く息を吐く"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/sigh#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 634,
+    "word": "yawn",
+    "cores": [
+      "口や隙間が大きく開く"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/yawn#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 635,
+    "word": "sneeze",
+    "cores": [
+      "鼻への刺激で息を急に吐き出す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/sneeze#English"
+    ]
+  }
+]
