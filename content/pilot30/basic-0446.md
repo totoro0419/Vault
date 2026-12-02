@@ -58,4 +58,5 @@ S1 岸・土手・斜面／S2 銀行／S3 貯蔵所・蓄積・データ集／S4
 ## 制作・出典メモ
 - 全文新規執筆。例文は独自作成。対比例は語自身の用例数に含めない。意味の広がりは現代の学習上の説明で、歴史的順序とは限らない。
 - 旧試作の出典記録（開始コミット f8b1526691800527e34135aa0e05f51c023496ed の同一パス）を参照対象として引き継ぐ。新規主張の辞書・IPA・語史の直接照合は未完了。
+- 2026-12-02 検索結果抜粋照合：https://www.etymonline.com/word/bank （金融・地形の語史）。全文・全用法照合ではない。
 - 参照候補: https://www.merriam-webster.com/dictionary/bank ; https://dictionary.cambridge.org/dictionary/english/bank 。状態：再制作済（独立内容検証待ち）。

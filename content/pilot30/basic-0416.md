@@ -48,7 +48,7 @@ Aは古英語 licgan（横たわる）に由来し、lay（置く）と歴史的
 ### S5 嘘・虚偽
 - E18 [S5] **He told a lie to avoid embarrassment.** — 彼は恥をかかないため嘘をついた。｜tell a lieは虚偽を一件として発言する。× say a lieは通常不自然。
 - E19 [S5] **It was a lie from beginning to end.** — 初めから終わりまで嘘だった。｜a lieは話全体を一つの虚偽とみなす。
-- E20 [S5] **Her claim gave the lie to the rumor.** — 彼女の主張はそのうわさが虚偽だと示した。｜give the lie toは否定・虚偽を暴く形式的な固定句。
+- E20 [S5] **The video evidence gave the lie to the rumor.** — 映像証拠はそのうわさが虚偽だと示した。｜give the lie toは否定・虚偽を暴く形式的な固定句。
 
 ### S6 配置・地形・球の位置
 - E21 [S6] **We need to understand the lie of the land.** — 地形（状況）を把握する必要がある。｜the lie of the landは土地の配置、比喩的に状況の把握。
@@ -66,4 +66,5 @@ S1 横たわる・寝そべる／S2 位置する・ある／S3 ～のままで�
 ## 制作・出典メモ
 - 全文新規執筆。例文は独自作成。対比例は語自身の用例数に含めない。意味の広がりは現代の学習上の説明で、歴史的順序とは限らない。
 - 旧試作の出典記録（開始コミット f8b1526691800527e34135aa0e05f51c023496ed の同一パス）を参照対象として引き継ぐ。新規主張の辞書・IPA・語史の直接照合は未完了。
+- 2026-12-02 検索結果抜粋照合：https://www.etymonline.com/word/lie （虚偽義の語史）。全文・全用法照合ではない。
 - 参照候補: https://www.merriam-webster.com/dictionary/lie ; https://dictionary.cambridge.org/dictionary/english/lie 。状態：再制作済（独立内容検証待ち）。
