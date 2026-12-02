@@ -1,0 +1,81 @@
+[
+  {
+    "section": "basic",
+    "id": 125,
+    "word": "something",
+    "cores": [
+      "特定されないが何らかの実体・程度がある"
+    ],
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/something",
+      "https://www.etymonline.com/word/something"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 127,
+    "word": "another",
+    "cores": [
+      "今のものとは別の一つを取り出す"
+    ],
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/another"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 229,
+    "word": "whether",
+    "cores": [
+      "どちらの可能性かを開いたまま示す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=whether"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 243,
+    "word": "together",
+    "cores": [
+      "複数のものがまとまり一体となる"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=together"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 257,
+    "word": "anything",
+    "cores": [
+      "種類や程度を限定しない何らかのもの"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=anything",
+      "https://www.etymonline.com/word/anything"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 269,
+    "word": "nothing",
+    "cores": [
+      "存在・量・価値が何もない"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=nothing"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 297,
+    "word": "among",
+    "cores": [
+      "複数のものの集まりの中で関係する"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=among"
+    ]
+  }
+]
