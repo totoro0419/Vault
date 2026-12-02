@@ -1,0 +1,37 @@
+name: Worker 02 dictionary extraction
+on:
+  push:
+    branches: ["content/core-images-worker-02"]
+    paths: [".github/workflows/core-images-worker-02.yml"]
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract only worker 02 dictionary entries
+        run: |
+          python - <<'PY'
+          import json, urllib.request, urllib.parse, time
+          from concurrent.futures import ThreadPoolExecutor
+          rows = [(int(i),w) for i,w in (line.rstrip('\n').split('\t',1) for line in open('data/basic_wordlist.txt',encoding='utf-8')) if 303<=int(i)<=604]
+          def read(row):
+              i,w=row
+              name=urllib.parse.quote(w,safe='')
+              url=f'https://kaikki.org/dictionary/English/meaning/{name[:1]}/{name[:2]}/{name}.jsonl'
+              try:
+                  req=urllib.request.Request(url,headers={'User-Agent':'Vault vocabulary dictionary review (educational)'})
+                  with urllib.request.urlopen(req,timeout=20) as f:
+                      entries=[json.loads(s) for s in f if s.strip()]
+                  result=[{'pos':e.get('pos'),'etym':e.get('etymology_text'),'etym_number':e.get('etymology_number'),'senses':[{'glosses':s.get('glosses',[]),'tags':s.get('tags',[])} for s in e.get('senses',[])]} for e in entries if e.get('lang_code')=='en' and e.get('word')==w]
+                  return {'id':i,'word':w,'entries':result,'url':url}
+              except Exception as exc:
+                  return {'id':i,'word':w,'error':str(exc)}
+              finally:
+                  time.sleep(.3)
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              for result in pool.map(read,rows):
+                  print(json.dumps(result,ensure_ascii=False),flush=True)
+          PY
