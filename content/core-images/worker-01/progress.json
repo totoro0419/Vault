@@ -1,0 +1,1499 @@
+{
+  "worker": "01",
+  "source_commit": "be0f28b31716e923ef520363b0715e49bda4873b",
+  "target_count": 302,
+  "completed_count": 7,
+  "pending_count": 295,
+  "completed_ids": [
+    3,
+    163,
+    164,
+    181,
+    212,
+    232,
+    294
+  ],
+  "pending": [
+    {
+      "section": "basic",
+      "id": 1,
+      "word": "the"
+    },
+    {
+      "section": "basic",
+      "id": 2,
+      "word": "be"
+    },
+    {
+      "section": "basic",
+      "id": 4,
+      "word": "of"
+    },
+    {
+      "section": "basic",
+      "id": 5,
+      "word": "to"
+    },
+    {
+      "section": "basic",
+      "id": 6,
+      "word": "a"
+    },
+    {
+      "section": "basic",
+      "id": 7,
+      "word": "in"
+    },
+    {
+      "section": "basic",
+      "id": 8,
+      "word": "have"
+    },
+    {
+      "section": "basic",
+      "id": 9,
+      "word": "it"
+    },
+    {
+      "section": "basic",
+      "id": 10,
+      "word": "you"
+    },
+    {
+      "section": "basic",
+      "id": 11,
+      "word": "he"
+    },
+    {
+      "section": "basic",
+      "id": 12,
+      "word": "for"
+    },
+    {
+      "section": "basic",
+      "id": 13,
+      "word": "they"
+    },
+    {
+      "section": "basic",
+      "id": 14,
+      "word": "not"
+    },
+    {
+      "section": "basic",
+      "id": 15,
+      "word": "that"
+    },
+    {
+      "section": "basic",
+      "id": 16,
+      "word": "we"
+    },
+    {
+      "section": "basic",
+      "id": 17,
+      "word": "on"
+    },
+    {
+      "section": "basic",
+      "id": 18,
+      "word": "with"
+    },
+    {
+      "section": "basic",
+      "id": 19,
+      "word": "this"
+    },
+    {
+      "section": "basic",
+      "id": 20,
+      "word": "I"
+    },
+    {
+      "section": "basic",
+      "id": 21,
+      "word": "do"
+    },
+    {
+      "section": "basic",
+      "id": 22,
+      "word": "as"
+    },
+    {
+      "section": "basic",
+      "id": 23,
+      "word": "at"
+    },
+    {
+      "section": "basic",
+      "id": 24,
+      "word": "she"
+    },
+    {
+      "section": "basic",
+      "id": 25,
+      "word": "but"
+    },
+    {
+      "section": "basic",
+      "id": 26,
+      "word": "from"
+    },
+    {
+      "section": "basic",
+      "id": 27,
+      "word": "by"
+    },
+    {
+      "section": "basic",
+      "id": 28,
+      "word": "or"
+    },
+    {
+      "section": "basic",
+      "id": 29,
+      "word": "say"
+    },
+    {
+      "section": "basic",
+      "id": 30,
+      "word": "go"
+    },
+    {
+      "section": "basic",
+      "id": 31,
+      "word": "so"
+    },
+    {
+      "section": "basic",
+      "id": 32,
+      "word": "all"
+    },
+    {
+      "section": "basic",
+      "id": 33,
+      "word": "if"
+    },
+    {
+      "section": "basic",
+      "id": 34,
+      "word": "one"
+    },
+    {
+      "section": "basic",
+      "id": 35,
+      "word": "would"
+    },
+    {
+      "section": "basic",
+      "id": 36,
+      "word": "about"
+    },
+    {
+      "section": "basic",
+      "id": 37,
+      "word": "can"
+    },
+    {
+      "section": "basic",
+      "id": 38,
+      "word": "which"
+    },
+    {
+      "section": "basic",
+      "id": 39,
+      "word": "there"
+    },
+    {
+      "section": "basic",
+      "id": 40,
+      "word": "know"
+    },
+    {
+      "section": "basic",
+      "id": 41,
+      "word": "more"
+    },
+    {
+      "section": "basic",
+      "id": 42,
+      "word": "get"
+    },
+    {
+      "section": "basic",
+      "id": 43,
+      "word": "who"
+    },
+    {
+      "section": "basic",
+      "id": 44,
+      "word": "like"
+    },
+    {
+      "section": "basic",
+      "id": 45,
+      "word": "when"
+    },
+    {
+      "section": "basic",
+      "id": 46,
+      "word": "think"
+    },
+    {
+      "section": "basic",
+      "id": 47,
+      "word": "make"
+    },
+    {
+      "section": "basic",
+      "id": 48,
+      "word": "see"
+    },
+    {
+      "section": "basic",
+      "id": 49,
+      "word": "what"
+    },
+    {
+      "section": "basic",
+      "id": 50,
+      "word": "up"
+    },
+    {
+      "section": "basic",
+      "id": 51,
+      "word": "some"
+    },
+    {
+      "section": "basic",
+      "id": 52,
+      "word": "other"
+    },
+    {
+      "section": "basic",
+      "id": 53,
+      "word": "out"
+    },
+    {
+      "section": "basic",
+      "id": 54,
+      "word": "people"
+    },
+    {
+      "section": "basic",
+      "id": 55,
+      "word": "year"
+    },
+    {
+      "section": "basic",
+      "id": 56,
+      "word": "take"
+    },
+    {
+      "section": "basic",
+      "id": 57,
+      "word": "no"
+    },
+    {
+      "section": "basic",
+      "id": 58,
+      "word": "well"
+    },
+    {
+      "section": "basic",
+      "id": 59,
+      "word": "because"
+    },
+    {
+      "section": "basic",
+      "id": 60,
+      "word": "very"
+    },
+    {
+      "section": "basic",
+      "id": 61,
+      "word": "just"
+    },
+    {
+      "section": "basic",
+      "id": 62,
+      "word": "come"
+    },
+    {
+      "section": "basic",
+      "id": 63,
+      "word": "could"
+    },
+    {
+      "section": "basic",
+      "id": 64,
+      "word": "work"
+    },
+    {
+      "section": "basic",
+      "id": 65,
+      "word": "use"
+    },
+    {
+      "section": "basic",
+      "id": 66,
+      "word": "than"
+    },
+    {
+      "section": "basic",
+      "id": 67,
+      "word": "now"
+    },
+    {
+      "section": "basic",
+      "id": 68,
+      "word": "then"
+    },
+    {
+      "section": "basic",
+      "id": 69,
+      "word": "also"
+    },
+    {
+      "section": "basic",
+      "id": 70,
+      "word": "into"
+    },
+    {
+      "section": "basic",
+      "id": 71,
+      "word": "only"
+    },
+    {
+      "section": "basic",
+      "id": 72,
+      "word": "look"
+    },
+    {
+      "section": "basic",
+      "id": 73,
+      "word": "want"
+    },
+    {
+      "section": "basic",
+      "id": 74,
+      "word": "give"
+    },
+    {
+      "section": "basic",
+      "id": 75,
+      "word": "new"
+    },
+    {
+      "section": "basic",
+      "id": 76,
+      "word": "find"
+    },
+    {
+      "section": "basic",
+      "id": 77,
+      "word": "over"
+    },
+    {
+      "section": "basic",
+      "id": 78,
+      "word": "any"
+    },
+    {
+      "section": "basic",
+      "id": 79,
+      "word": "after"
+    },
+    {
+      "section": "basic",
+      "id": 80,
+      "word": "day"
+    },
+    {
+      "section": "basic",
+      "id": 81,
+      "word": "where"
+    },
+    {
+      "section": "basic",
+      "id": 82,
+      "word": "thing"
+    },
+    {
+      "section": "basic",
+      "id": 83,
+      "word": "most"
+    },
+    {
+      "section": "basic",
+      "id": 84,
+      "word": "should"
+    },
+    {
+      "section": "basic",
+      "id": 85,
+      "word": "need"
+    },
+    {
+      "section": "basic",
+      "id": 86,
+      "word": "much"
+    },
+    {
+      "section": "basic",
+      "id": 87,
+      "word": "how"
+    },
+    {
+      "section": "basic",
+      "id": 88,
+      "word": "back"
+    },
+    {
+      "section": "basic",
+      "id": 89,
+      "word": "may"
+    },
+    {
+      "section": "basic",
+      "id": 90,
+      "word": "here"
+    },
+    {
+      "section": "basic",
+      "id": 91,
+      "word": "many"
+    },
+    {
+      "section": "basic",
+      "id": 92,
+      "word": "such"
+    },
+    {
+      "section": "basic",
+      "id": 93,
+      "word": "child"
+    },
+    {
+      "section": "basic",
+      "id": 94,
+      "word": "tell"
+    },
+    {
+      "section": "basic",
+      "id": 95,
+      "word": "really"
+    },
+    {
+      "section": "basic",
+      "id": 96,
+      "word": "call"
+    },
+    {
+      "section": "basic",
+      "id": 97,
+      "word": "before"
+    },
+    {
+      "section": "basic",
+      "id": 98,
+      "word": "through"
+    },
+    {
+      "section": "basic",
+      "id": 99,
+      "word": "down"
+    },
+    {
+      "section": "basic",
+      "id": 100,
+      "word": "show"
+    },
+    {
+      "section": "basic",
+      "id": 101,
+      "word": "life"
+    },
+    {
+      "section": "basic",
+      "id": 102,
+      "word": "man"
+    },
+    {
+      "section": "basic",
+      "id": 103,
+      "word": "change"
+    },
+    {
+      "section": "basic",
+      "id": 104,
+      "word": "place"
+    },
+    {
+      "section": "basic",
+      "id": 105,
+      "word": "between"
+    },
+    {
+      "section": "basic",
+      "id": 106,
+      "word": "feel"
+    },
+    {
+      "section": "basic",
+      "id": 107,
+      "word": "too"
+    },
+    {
+      "section": "basic",
+      "id": 108,
+      "word": "still"
+    },
+    {
+      "section": "basic",
+      "id": 109,
+      "word": "problem"
+    },
+    {
+      "section": "basic",
+      "id": 110,
+      "word": "write"
+    },
+    {
+      "section": "basic",
+      "id": 111,
+      "word": "same"
+    },
+    {
+      "section": "basic",
+      "id": 112,
+      "word": "great"
+    },
+    {
+      "section": "basic",
+      "id": 113,
+      "word": "try"
+    },
+    {
+      "section": "basic",
+      "id": 114,
+      "word": "leave"
+    },
+    {
+      "section": "basic",
+      "id": 115,
+      "word": "number"
+    },
+    {
+      "section": "basic",
+      "id": 116,
+      "word": "both"
+    },
+    {
+      "section": "basic",
+      "id": 117,
+      "word": "part"
+    },
+    {
+      "section": "basic",
+      "id": 118,
+      "word": "point"
+    },
+    {
+      "section": "basic",
+      "id": 119,
+      "word": "little"
+    },
+    {
+      "section": "basic",
+      "id": 120,
+      "word": "help"
+    },
+    {
+      "section": "basic",
+      "id": 121,
+      "word": "ask"
+    },
+    {
+      "section": "basic",
+      "id": 122,
+      "word": "meet"
+    },
+    {
+      "section": "basic",
+      "id": 123,
+      "word": "start"
+    },
+    {
+      "section": "basic",
+      "id": 124,
+      "word": "talk"
+    },
+    {
+      "section": "basic",
+      "id": 125,
+      "word": "something"
+    },
+    {
+      "section": "basic",
+      "id": 126,
+      "word": "put"
+    },
+    {
+      "section": "basic",
+      "id": 127,
+      "word": "another"
+    },
+    {
+      "section": "basic",
+      "id": 128,
+      "word": "become"
+    },
+    {
+      "section": "basic",
+      "id": 129,
+      "word": "country"
+    },
+    {
+      "section": "basic",
+      "id": 130,
+      "word": "old"
+    },
+    {
+      "section": "basic",
+      "id": 131,
+      "word": "each"
+    },
+    {
+      "section": "basic",
+      "id": 132,
+      "word": "school"
+    },
+    {
+      "section": "basic",
+      "id": 133,
+      "word": "late"
+    },
+    {
+      "section": "basic",
+      "id": 134,
+      "word": "high"
+    },
+    {
+      "section": "basic",
+      "id": 135,
+      "word": "different"
+    },
+    {
+      "section": "basic",
+      "id": 136,
+      "word": "off"
+    },
+    {
+      "section": "basic",
+      "id": 137,
+      "word": "next"
+    },
+    {
+      "section": "basic",
+      "id": 138,
+      "word": "live"
+    },
+    {
+      "section": "basic",
+      "id": 139,
+      "word": "why"
+    },
+    {
+      "section": "basic",
+      "id": 140,
+      "word": "while"
+    },
+    {
+      "section": "basic",
+      "id": 141,
+      "word": "world"
+    },
+    {
+      "section": "basic",
+      "id": 142,
+      "word": "week"
+    },
+    {
+      "section": "basic",
+      "id": 143,
+      "word": "play"
+    },
+    {
+      "section": "basic",
+      "id": 144,
+      "word": "might"
+    },
+    {
+      "section": "basic",
+      "id": 145,
+      "word": "must"
+    },
+    {
+      "section": "basic",
+      "id": 146,
+      "word": "home"
+    },
+    {
+      "section": "basic",
+      "id": 147,
+      "word": "never"
+    },
+    {
+      "section": "basic",
+      "id": 148,
+      "word": "course"
+    },
+    {
+      "section": "basic",
+      "id": 149,
+      "word": "house"
+    },
+    {
+      "section": "basic",
+      "id": 150,
+      "word": "report"
+    },
+    {
+      "section": "basic",
+      "id": 151,
+      "word": "group"
+    },
+    {
+      "section": "basic",
+      "id": 152,
+      "word": "woman"
+    },
+    {
+      "section": "basic",
+      "id": 153,
+      "word": "around"
+    },
+    {
+      "section": "basic",
+      "id": 154,
+      "word": "book"
+    },
+    {
+      "section": "basic",
+      "id": 155,
+      "word": "family"
+    },
+    {
+      "section": "basic",
+      "id": 156,
+      "word": "let"
+    },
+    {
+      "section": "basic",
+      "id": 157,
+      "word": "again"
+    },
+    {
+      "section": "basic",
+      "id": 158,
+      "word": "kind"
+    },
+    {
+      "section": "basic",
+      "id": 159,
+      "word": "keep"
+    },
+    {
+      "section": "basic",
+      "id": 160,
+      "word": "hear"
+    },
+    {
+      "section": "basic",
+      "id": 161,
+      "word": "every"
+    },
+    {
+      "section": "basic",
+      "id": 162,
+      "word": "question"
+    },
+    {
+      "section": "basic",
+      "id": 165,
+      "word": "big"
+    },
+    {
+      "section": "basic",
+      "id": 166,
+      "word": "set"
+    },
+    {
+      "section": "basic",
+      "id": 167,
+      "word": "small"
+    },
+    {
+      "section": "basic",
+      "id": 168,
+      "word": "study"
+    },
+    {
+      "section": "basic",
+      "id": 169,
+      "word": "begin"
+    },
+    {
+      "section": "basic",
+      "id": 170,
+      "word": "important"
+    },
+    {
+      "section": "basic",
+      "id": 171,
+      "word": "since"
+    },
+    {
+      "section": "basic",
+      "id": 172,
+      "word": "run"
+    },
+    {
+      "section": "basic",
+      "id": 173,
+      "word": "under"
+    },
+    {
+      "section": "basic",
+      "id": 174,
+      "word": "turn"
+    },
+    {
+      "section": "basic",
+      "id": 175,
+      "word": "few"
+    },
+    {
+      "section": "basic",
+      "id": 176,
+      "word": "bring"
+    },
+    {
+      "section": "basic",
+      "id": 177,
+      "word": "hand"
+    },
+    {
+      "section": "basic",
+      "id": 178,
+      "word": "move"
+    },
+    {
+      "section": "basic",
+      "id": 179,
+      "word": "money"
+    },
+    {
+      "section": "basic",
+      "id": 180,
+      "word": "fact"
+    },
+    {
+      "section": "basic",
+      "id": 182,
+      "word": "area"
+    },
+    {
+      "section": "basic",
+      "id": 183,
+      "word": "name"
+    },
+    {
+      "section": "basic",
+      "id": 184,
+      "word": "read"
+    },
+    {
+      "section": "basic",
+      "id": 185,
+      "word": "friend"
+    },
+    {
+      "section": "basic",
+      "id": 186,
+      "word": "month"
+    },
+    {
+      "section": "basic",
+      "id": 187,
+      "word": "large"
+    },
+    {
+      "section": "basic",
+      "id": 188,
+      "word": "business"
+    },
+    {
+      "section": "basic",
+      "id": 189,
+      "word": "without"
+    },
+    {
+      "section": "basic",
+      "id": 190,
+      "word": "open"
+    },
+    {
+      "section": "basic",
+      "id": 191,
+      "word": "word"
+    },
+    {
+      "section": "basic",
+      "id": 192,
+      "word": "market"
+    },
+    {
+      "section": "basic",
+      "id": 193,
+      "word": "build"
+    },
+    {
+      "section": "basic",
+      "id": 194,
+      "word": "hold"
+    },
+    {
+      "section": "basic",
+      "id": 195,
+      "word": "against"
+    },
+    {
+      "section": "basic",
+      "id": 196,
+      "word": "believe"
+    },
+    {
+      "section": "basic",
+      "id": 197,
+      "word": "second"
+    },
+    {
+      "section": "basic",
+      "id": 198,
+      "word": "though"
+    },
+    {
+      "section": "basic",
+      "id": 199,
+      "word": "yes"
+    },
+    {
+      "section": "basic",
+      "id": 200,
+      "word": "love"
+    },
+    {
+      "section": "basic",
+      "id": 201,
+      "word": "job"
+    },
+    {
+      "section": "basic",
+      "id": 202,
+      "word": "plan"
+    },
+    {
+      "section": "basic",
+      "id": 203,
+      "word": "away"
+    },
+    {
+      "section": "basic",
+      "id": 204,
+      "word": "example"
+    },
+    {
+      "section": "basic",
+      "id": 205,
+      "word": "young"
+    },
+    {
+      "section": "basic",
+      "id": 206,
+      "word": "close"
+    },
+    {
+      "section": "basic",
+      "id": 207,
+      "word": "program"
+    },
+    {
+      "section": "basic",
+      "id": 208,
+      "word": "buy"
+    },
+    {
+      "section": "basic",
+      "id": 209,
+      "word": "understand"
+    },
+    {
+      "section": "basic",
+      "id": 210,
+      "word": "thank"
+    },
+    {
+      "section": "basic",
+      "id": 211,
+      "word": "far"
+    },
+    {
+      "section": "basic",
+      "id": 213,
+      "word": "hour"
+    },
+    {
+      "section": "basic",
+      "id": 214,
+      "word": "student"
+    },
+    {
+      "section": "basic",
+      "id": 215,
+      "word": "hope"
+    },
+    {
+      "section": "basic",
+      "id": 216,
+      "word": "idea"
+    },
+    {
+      "section": "basic",
+      "id": 217,
+      "word": "less"
+    },
+    {
+      "section": "basic",
+      "id": 218,
+      "word": "car"
+    },
+    {
+      "section": "basic",
+      "id": 219,
+      "word": "learn"
+    },
+    {
+      "section": "basic",
+      "id": 220,
+      "word": "level"
+    },
+    {
+      "section": "basic",
+      "id": 221,
+      "word": "person"
+    },
+    {
+      "section": "basic",
+      "id": 222,
+      "word": "once"
+    },
+    {
+      "section": "basic",
+      "id": 223,
+      "word": "member"
+    },
+    {
+      "section": "basic",
+      "id": 224,
+      "word": "enough"
+    },
+    {
+      "section": "basic",
+      "id": 225,
+      "word": "bad"
+    },
+    {
+      "section": "basic",
+      "id": 226,
+      "word": "city"
+    },
+    {
+      "section": "basic",
+      "id": 227,
+      "word": "night"
+    },
+    {
+      "section": "basic",
+      "id": 228,
+      "word": "able"
+    },
+    {
+      "section": "basic",
+      "id": 229,
+      "word": "whether"
+    },
+    {
+      "section": "basic",
+      "id": 230,
+      "word": "side"
+    },
+    {
+      "section": "basic",
+      "id": 231,
+      "word": "quite"
+    },
+    {
+      "section": "basic",
+      "id": 233,
+      "word": "sure"
+    },
+    {
+      "section": "basic",
+      "id": 234,
+      "word": "least"
+    },
+    {
+      "section": "basic",
+      "id": 235,
+      "word": "low"
+    },
+    {
+      "section": "basic",
+      "id": 236,
+      "word": "speak"
+    },
+    {
+      "section": "basic",
+      "id": 237,
+      "word": "within"
+    },
+    {
+      "section": "basic",
+      "id": 238,
+      "word": "often"
+    },
+    {
+      "section": "basic",
+      "id": 239,
+      "word": "train"
+    },
+    {
+      "section": "basic",
+      "id": 240,
+      "word": "possible"
+    },
+    {
+      "section": "basic",
+      "id": 241,
+      "word": "actually"
+    },
+    {
+      "section": "basic",
+      "id": 242,
+      "word": "rather"
+    },
+    {
+      "section": "basic",
+      "id": 243,
+      "word": "together"
+    },
+    {
+      "section": "basic",
+      "id": 244,
+      "word": "parent"
+    },
+    {
+      "section": "basic",
+      "id": 245,
+      "word": "hard"
+    },
+    {
+      "section": "basic",
+      "id": 246,
+      "word": "party"
+    },
+    {
+      "section": "basic",
+      "id": 247,
+      "word": "control"
+    },
+    {
+      "section": "basic",
+      "id": 248,
+      "word": "already"
+    },
+    {
+      "section": "basic",
+      "id": 249,
+      "word": "concern"
+    },
+    {
+      "section": "basic",
+      "id": 250,
+      "word": "product"
+    },
+    {
+      "section": "basic",
+      "id": 251,
+      "word": "lose"
+    },
+    {
+      "section": "basic",
+      "id": 252,
+      "word": "continue"
+    },
+    {
+      "section": "basic",
+      "id": 253,
+      "word": "stand"
+    },
+    {
+      "section": "basic",
+      "id": 254,
+      "word": "whole"
+    },
+    {
+      "section": "basic",
+      "id": 255,
+      "word": "yet"
+    },
+    {
+      "section": "basic",
+      "id": 256,
+      "word": "ever"
+    },
+    {
+      "section": "basic",
+      "id": 257,
+      "word": "anything"
+    },
+    {
+      "section": "basic",
+      "id": 258,
+      "word": "fall"
+    },
+    {
+      "section": "basic",
+      "id": 259,
+      "word": "water"
+    },
+    {
+      "section": "basic",
+      "id": 260,
+      "word": "send"
+    },
+    {
+      "section": "basic",
+      "id": 261,
+      "word": "soon"
+    },
+    {
+      "section": "basic",
+      "id": 262,
+      "word": "watch"
+    },
+    {
+      "section": "basic",
+      "id": 263,
+      "word": "past"
+    },
+    {
+      "section": "basic",
+      "id": 264,
+      "word": "power"
+    },
+    {
+      "section": "basic",
+      "id": 265,
+      "word": "test"
+    },
+    {
+      "section": "basic",
+      "id": 266,
+      "word": "visit"
+    },
+    {
+      "section": "basic",
+      "id": 267,
+      "word": "center"
+    },
+    {
+      "section": "basic",
+      "id": 268,
+      "word": "grow"
+    },
+    {
+      "section": "basic",
+      "id": 269,
+      "word": "nothing"
+    },
+    {
+      "section": "basic",
+      "id": 270,
+      "word": "return"
+    },
+    {
+      "section": "basic",
+      "id": 271,
+      "word": "mother"
+    },
+    {
+      "section": "basic",
+      "id": 272,
+      "word": "walk"
+    },
+    {
+      "section": "basic",
+      "id": 273,
+      "word": "office"
+    },
+    {
+      "section": "basic",
+      "id": 274,
+      "word": "record"
+    },
+    {
+      "section": "basic",
+      "id": 275,
+      "word": "stay"
+    },
+    {
+      "section": "basic",
+      "id": 276,
+      "word": "stop"
+    },
+    {
+      "section": "basic",
+      "id": 277,
+      "word": "several"
+    },
+    {
+      "section": "basic",
+      "id": 278,
+      "word": "light"
+    },
+    {
+      "section": "basic",
+      "id": 279,
+      "word": "bit"
+    },
+    {
+      "section": "basic",
+      "id": 280,
+      "word": "real"
+    },
+    {
+      "section": "basic",
+      "id": 281,
+      "word": "answer"
+    },
+    {
+      "section": "basic",
+      "id": 282,
+      "word": "sit"
+    },
+    {
+      "section": "basic",
+      "id": 283,
+      "word": "letter"
+    },
+    {
+      "section": "basic",
+      "id": 284,
+      "word": "language"
+    },
+    {
+      "section": "basic",
+      "id": 285,
+      "word": "class"
+    },
+    {
+      "section": "basic",
+      "id": 286,
+      "word": "development"
+    },
+    {
+      "section": "basic",
+      "id": 287,
+      "word": "town"
+    },
+    {
+      "section": "basic",
+      "id": 288,
+      "word": "half"
+    },
+    {
+      "section": "basic",
+      "id": 289,
+      "word": "food"
+    },
+    {
+      "section": "basic",
+      "id": 290,
+      "word": "break"
+    },
+    {
+      "section": "basic",
+      "id": 291,
+      "word": "clear"
+    },
+    {
+      "section": "basic",
+      "id": 292,
+      "word": "future"
+    },
+    {
+      "section": "basic",
+      "id": 293,
+      "word": "either"
+    },
+    {
+      "section": "basic",
+      "id": 295,
+      "word": "per"
+    },
+    {
+      "section": "basic",
+      "id": 296,
+      "word": "top"
+    },
+    {
+      "section": "basic",
+      "id": 297,
+      "word": "among"
+    },
+    {
+      "section": "basic",
+      "id": 298,
+      "word": "win"
+    },
+    {
+      "section": "basic",
+      "id": 299,
+      "word": "color"
+    },
+    {
+      "section": "basic",
+      "id": 300,
+      "word": "reach"
+    },
+    {
+      "section": "basic",
+      "id": 301,
+      "word": "social"
+    },
+    {
+      "section": "basic",
+      "id": 302,
+      "word": "period"
+    }
+  ],
+  "data_files": [
+    "batch-001.json"
+  ],
+  "status": "incomplete",
+  "blocker": "Shared extracted dictionary data unavailable at the checked branch/path; direct bulk HTTPS unavailable in execution environment; individual web page retrieval requires multiple requests per entry. Unreviewed words are not marked completed.",
+  "notes": "Some Wiktionary entries have missing definition text; recorded source notes. Completed entries structurally checked against pinned original and retrieved from GitHub."
+}
