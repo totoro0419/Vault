@@ -1,0 +1,94 @@
+[
+  {
+    "section": "basic",
+    "id": 3,
+    "word": "and",
+    "cores": [
+      "要素を並べてつなぐ",
+      "内から息や思いが立ちのぼる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/and#English",
+      "https://en.wiktionary.org/api/rest_v1/page/definition/and"
+    ],
+    "core_etymologies": [
+      {
+        "index": 0,
+        "identifier": "Etymology 1: Proto-Germanic *andi (conjunction and rhythm noun)"
+      },
+      {
+        "index": 1,
+        "identifier": "Etymologies 2–3: Proto-Germanic *anadô / *anadōną (dialectal noun and verb)"
+      }
+    ],
+    "source_note": "REST definitions and English etymology sections; blank numbered entry has no definition text."
+  },
+  {
+    "section": "basic",
+    "id": 163,
+    "word": "during",
+    "cores": [
+      "ある事が続く時間の内側"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/during#English"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 164,
+    "word": "always",
+    "cores": [
+      "どの時・場合にも例外なく"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/always#English"
+    ],
+    "source_note": "Informal noun has no explicit definition in source; usage examples support enduring attachment or permanence."
+  },
+  {
+    "section": "basic",
+    "id": 181,
+    "word": "however",
+    "cores": [
+      "どのようであれ"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/however#English"
+    ],
+    "source_note": "One numbered list item in the source is empty; all substantive definitions reviewed."
+  },
+  {
+    "section": "basic",
+    "id": 212,
+    "word": "today",
+    "cores": [
+      "今を基準とする日・時代"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/today#English"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 232,
+    "word": "although",
+    "cores": [
+      "事情を認めた上で対照を示す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/although#English"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 294,
+    "word": "ago",
+    "cores": [
+      "今から離れて過ぎ去る"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/ago#English"
+    ]
+  }
+]
