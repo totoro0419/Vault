@@ -1,13 +1,12 @@
-# Worker 04 — 未完了
+# Worker 04 — progress
 
-原本: be0f28b31716e923ef520363b0715e49bda4873b
-対象: 本編191–492（302語）
-前回保存: 13語（既存の制作判断を引き継ぎ、意味的再検証はしていない）
-今回追加: 14語
-完成・保存・再取得: 27語
-未完成: 275語
-形式・ID・重複照合: 保存済み範囲のみ合格
+Base: be0f28b31716e923ef520363b0715e49bda4873b
+Scope: main IDs 191–492 (302 words)
+Saved: 104
+Previously saved: 27 (retained, no semantic re-audit)
+Added this session: 77 (batch-07 through batch-16)
+Pending: 198
 
-未完成ID: 192–193, 195, 197, 200, 202–210, 212–216, 218, 221–240, 242–294, 297–320, 322–347, 349–364, 366–388, 390, 393–394, 397–406, 408–427, 429–450, 452–469, 471–476, 478–489, 491–492
+Pending IDs: 192–193, 197, 200, 202–203, 205–209, 213–215, 218, 224–226, 229, 234, 238, 242–246, 250, 253–259, 271–279, 290–294, 297–300, 309, 311–319, 322–347, 349–350, 352–354, 356, 359–360, 362–364, 366–370, 372–388, 390, 393–394, 397–401, 404–406, 408–418, 421–427, 429–443, 446–450, 453, 455–469, 472–473, 478–482, 485–489
 
-今回も直接HTTPS接続はDNS解決不能、Kaikki JSONLとWiktionary renderのWeb取得は不可、共有抽出済みデータの指定パスは404。個別Wiktionaryの英語項目の語義・語源確認を行った14語を追加保存した。公開open-dictionaryも確認したが、語源区分のみで語源本文なしのため単独では制作基準を満たせない。compareは廃語義（取得する）と現代語義の統合判断を保留。残件は未確認のまま完成扱いにしない。原本のFALSE表記は変更しない。
+All batch JSON files re-fetched and checked against original IDs, spellings, scope, duplicate IDs, nonempty cores and source fields. AHD, Merriam-Webster, Wiktionary and Etymonline were used as available. Individual lookup and review still required for remaining words; some dictionary URLs were inaccessible. No complete certification of pending words. Semantic re-audit of existing entries was not performed.
