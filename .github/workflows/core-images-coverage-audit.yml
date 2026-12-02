@@ -1,0 +1,65 @@
+name: Core image coverage audit
+on:
+  push:
+    branches: [content/core-images-resume-sources]
+    paths: [.github/workflows/core-images-coverage-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify all ten workers against pinned lists
+        shell: bash
+        run: |
+          for n in $(seq -w 1 10); do
+            git fetch origin "refs/heads/content/core-images-worker-$n:refs/remotes/origin/content/core-images-worker-$n"
+          done
+          python - <<'PY'
+          import json,subprocess,collections
+          base='be0f28b31716e923ef520363b0715e49bda4873b'
+          def show(ref,path):
+              return subprocess.check_output(['git','show',ref+':'+path],text=True)
+          basic={('basic',int(l.split('\t',1)[0])):l.split('\t',1)[1] for l in show(base,'data/basic_wordlist.txt').splitlines() if l.strip()}
+          main={('main',i):w for i,w in enumerate(show(base,'data/wordlist.txt').splitlines(),1)}
+          original=basic|main
+          ranges=[(1,302),(303,604),(605,906),(907,1208),(1209,1510),(1511,1812),(1813,2113),(2114,2414),(2415,2715),(2716,3016)]
+          all_rows=[]
+          reports=[]
+          for i,(start,end) in enumerate(ranges,1):
+              n=f'{i:02d}'
+              ref='origin/content/core-images-worker-'+n
+              folder='content/core-images/worker-'+n
+              files=subprocess.check_output(['git','ls-tree','-r','--name-only',ref,folder],text=True).splitlines()
+              rows=[]
+              errors=[]
+              for p in files:
+                  if not p.endswith('.json'): continue
+                  data=json.loads(show(ref,p))
+                  if not isinstance(data,list): continue
+                  rows.extend(data)
+              exp={('basic',j) if j<=716 else ('main',j-716) for j in range(start,end+1)}
+              counts=collections.Counter((r['section'],r['id']) for r in rows)
+              for r in rows:
+                  k=(r['section'],r['id'])
+                  if r.get('word')!=original.get(k): errors.append({'key':k,'word':r.get('word'),'expected':original.get(k)})
+                  if not isinstance(r.get('cores'),list) or not r['cores'] or not all(isinstance(c,str) and c.strip() for c in r['cores']) or not r.get('sources'): errors.append({'key':k,'invalid_core_or_sources':True})
+              report={'worker':n,'expected':len(exp),'rows':len(rows),'unique':len(counts),'missing':sorted(exp-counts.keys()),'extra':sorted(counts.keys()-exp),'duplicates':sorted(k for k,v in counts.items() if v>1),'errors':errors,'head':subprocess.check_output(['git','rev-parse',ref],text=True).strip()}
+              reports.append(report)
+              print(json.dumps(report,ensure_ascii=False),flush=True)
+              all_rows.extend(rows)
+          counts=collections.Counter((r['section'],r['id']) for r in all_rows)
+          summary={'expected':len(original),'rows':len(all_rows),'unique':len(counts),'missing':sorted(original.keys()-counts.keys()),'extra':sorted(counts.keys()-original.keys()),'duplicates':sorted(k for k,v in counts.items() if v>1),'reports':reports}
+          summary['pass']=not any(summary[k] for k in ['missing','extra','duplicates']) and not any(r[k] for r in reports for k in ['missing','extra','duplicates','errors'])
+          with open('coverage-audit.json','w') as f: json.dump(summary,f,ensure_ascii=False,indent=2)
+          print('TOTAL',json.dumps({k:v for k,v in summary.items() if k!='reports'},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage-audit
+          path: coverage-audit.json
+      - name: Fail on mismatches
+        run: python -c "import json; assert json.load(open('coverage-audit.json'))['pass']"
