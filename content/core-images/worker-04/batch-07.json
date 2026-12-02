@@ -1,0 +1,57 @@
+[
+  {
+    "section": "main",
+    "id": 454,
+    "word": "ambulance",
+    "cores": [
+      "人や医療を運ぶ移動手段"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/ambulance#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 471,
+    "word": "citizen",
+    "cores": [
+      "共同体の内側に属する一員"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/citizen#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 474,
+    "word": "rural",
+    "cores": [
+      "都市に対する農村の暮らしに根ざす"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/rural#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 475,
+    "word": "domestic",
+    "cores": [
+      "家や自分の国の内側に属する"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/domestic#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 476,
+    "word": "global",
+    "cores": [
+      "球体のように部分を包む全体にわたる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/global#English"
+    ]
+  }
+]

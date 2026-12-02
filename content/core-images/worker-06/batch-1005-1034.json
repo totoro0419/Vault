@@ -1,0 +1,368 @@
+[
+  {
+    "section": "main",
+    "id": 1005,
+    "word": "compliment",
+    "cores": [
+      "相手の価値を認め好意的に言葉で表す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/compliment.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1006,
+    "word": "feast",
+    "cores": [
+      "特別な機会に豊かに楽しみ味わう"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fe/feast.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1007,
+    "word": "declare",
+    "cores": [
+      "内容を明確に表明する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/declare.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1008,
+    "word": "highlight",
+    "cores": [
+      "光を当てて際立たせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/hi/highlight.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1009,
+    "word": "imply",
+    "cores": [
+      "別の意味や結果を内に含む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/im/imply.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1010,
+    "word": "recite",
+    "cores": [
+      "覚えた・書かれた内容を声に出して述べる",
+      "再び引用する"
+    ],
+    "core_identifiers": [
+      "Latin recitō",
+      "re- + cite"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/recite.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1011,
+    "word": "ray",
+    "cores": [
+      "一点から伸び広がる線状のもの",
+      "エイの仲間",
+      "所定の形・順序に整える",
+      "速記の r を表す記号",
+      "階名のレ"
+    ],
+    "core_identifiers": [
+      "Latin radius",
+      "Latin raia",
+      "array の短縮",
+      "音に由来する速記記号",
+      "re の異形"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ra/ray.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1012,
+    "word": "radiation",
+    "cores": [
+      "一点や表面から放射状に広がる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ra/radiation.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1013,
+    "word": "laboratory",
+    "cores": [
+      "実験・研究・調製のための設備を備えた場所"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/la/laboratory.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1014,
+    "word": "oxygen",
+    "cores": [
+      "呼吸や燃焼に関わる元素O"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/ox/oxygen.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1015,
+    "word": "molecule",
+    "cores": [
+      "原子が結合した小さな物質単位"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mo/molecule.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1016,
+    "word": "compound",
+    "cores": [
+      "囲いの中にまとまった建物・区域",
+      "複数の要素を組み合わせて一体にする"
+    ],
+    "core_identifiers": [
+      "Malay kampung (probable)",
+      "Latin componere"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/compound.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1017,
+    "word": "tissue",
+    "cores": [
+      "細かな要素が織り合わさった薄い組織"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/ti/tissue.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1018,
+    "word": "cell",
+    "cores": [
+      "区切られた小さな構成単位"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ce/cell.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1019,
+    "word": "gene",
+    "cores": [
+      "形質や働きを受け継ぐ遺伝情報の単位"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/ge/gene.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1020,
+    "word": "substance",
+    "cores": [
+      "物事を実質的に成り立たせる中身"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/substance.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1021,
+    "word": "solid",
+    "cores": [
+      "隙間なくまとまってしっかりしている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/so/solid.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1022,
+    "word": "satellite",
+    "cores": [
+      "中心となる存在に付き従うもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sa/satellite.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1023,
+    "word": "orbit",
+    "cores": [
+      "中心の周りを巡る道筋・範囲"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/or/orbit.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1024,
+    "word": "launch",
+    "cores": [
+      "勢いよく送り出して動き始めさせる",
+      "船に付随する小型の艇"
+    ],
+    "core_identifiers": [
+      "Old French lanchier",
+      "Portuguese lancha"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/la/launch.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1025,
+    "word": "attempt",
+    "cores": [
+      "目的を達成しようと試みる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/at/attempt.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1026,
+    "word": "capacity",
+    "cores": [
+      "受け入れたり働いたりできる限度・能力"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ca/capacity.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1027,
+    "word": "capable",
+    "cores": [
+      "必要なものを受け入れ・果たす力がある"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ca/capable.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1028,
+    "word": "attain",
+    "cores": [
+      "進んで目標や位置にたどり着く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/at/attain.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1029,
+    "word": "desperate",
+    "cores": [
+      "望みが薄く切迫している"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/desperate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1030,
+    "word": "dedicate",
+    "cores": [
+      "特定の対象や目的のために捧げる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/dedicate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1031,
+    "word": "pain",
+    "cores": [
+      "心身に苦しさや負担が生じる",
+      "具を詰めたパン"
+    ],
+    "core_identifiers": [
+      "Latin poena",
+      "Old French pain"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pa/pain.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1032,
+    "word": "strain",
+    "cores": [
+      "生み受け継がれる系統・一貫した調子",
+      "強い力をかけて張り詰めさせる"
+    ],
+    "core_identifiers": [
+      "Old English strēon/strēonan",
+      "Latin stringō"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/st/strain.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1033,
+    "word": "remedy",
+    "cores": [
+      "不具合や害を正して回復させる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/remedy.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1034,
+    "word": "pharmacy",
+    "cores": [
+      "薬の調製・供給に関わる営み"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/ph/pharmacy.html"
+    ]
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "section": "main",
+    "id": 1661,
+    "word": "penetrate",
+    "cores": [
+      "外側を越えて奥深くまで入り込む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pe/penetrate.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pe.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1662,
+    "word": "intrude",
+    "cores": [
+      "許されていない領域へ押し入る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/intrude.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1663,
+    "word": "utilize",
+    "cores": [
+      "役に立つものとして活用する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/ut/utilise.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/u/ut.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1664,
+    "word": "embed",
+    "cores": [
+      "周囲のものの中に組み込む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/em/embed.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/em.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1665,
+    "word": "allocate",
+    "cores": [
+      "用途に応じた場所や取り分を割り当てる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/al/allocate.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/a/al.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1666,
+    "word": "coordinate",
+    "cores": [
+      "複数の要素を共通の秩序に合わせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/coordinate.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1667,
+    "word": "blink",
+    "cores": [
+      "一瞬閉じたり消えたりして再び現れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/bl/blink.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/b/bl.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1668,
+    "word": "spin",
+    "cores": [
+      "軸を中心にくるくる回る・回して形作る",
+      "スピネーカー（帆の略称）",
+      "特別な関心事（略称）"
+    ],
+    "core_identifiers": [
+      "Old English spinnan",
+      "spinnaker",
+      "special interest"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sp/spin.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/sp.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1669,
+    "word": "rotate",
+    "cores": [
+      "軸や順序に沿って巡らせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ro/rotate.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/r/ro.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1670,
+    "word": "scramble",
+    "cores": [
+      "慌ただしく入り乱れて動く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sc/scramble.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/sc.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1671,
+    "word": "vanish",
+    "cores": [
+      "存在や姿が消えてなくなる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/va/vanish.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/v/va.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1672,
+    "word": "snap",
+    "cores": [
+      "張り詰めたものが瞬間的に動く・切れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sn/snap.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/sn.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1673,
+    "word": "rattle",
+    "cores": [
+      "細かな衝突を繰り返して音を立てる",
+      "重量の旧単位"
+    ],
+    "core_identifiers": [
+      "Middle English ratelen",
+      "rottol"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ra/rattle.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/r/ra.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1674,
+    "word": "cease",
+    "cores": [
+      "続いていた働きを終える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ce/cease.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/ce.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1675,
+    "word": "haste",
+    "cores": [
+      "急いで先へ進もうとする勢い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/ha/haste.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/h/ha.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1676,
+    "word": "conceal",
+    "cores": [
+      "覆って見えない状態にする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/conceal.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  }
+]

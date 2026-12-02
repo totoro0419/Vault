@@ -1,0 +1,80 @@
+[
+  {
+    "section": "main",
+    "id": 247,
+    "word": "comfortable",
+    "cores": [
+      "心身が負担から解放され安らぐ"
+    ],
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/comfortable"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 288,
+    "word": "opportunity",
+    "cores": [
+      "目的にかなう状況が開ける時"
+    ],
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/opportunity"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 301,
+    "word": "modern",
+    "cores": [
+      "今の時代に即した新しさ"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=modern"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 310,
+    "word": "garbage",
+    "cores": [
+      "価値がないとして捨てられるもの"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=garbage"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 320,
+    "word": "furniture",
+    "cores": [
+      "生活や作業の場を整える備品"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=furniture"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 483,
+    "word": "relationship",
+    "cores": [
+      "互いのつながり方"
+    ],
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/relationship",
+      "https://www.etymonline.com/word/relationship"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 484,
+    "word": "reputation",
+    "cores": [
+      "周囲の判断によって形づくられた評価"
+    ],
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/reputation"
+    ]
+  }
+]

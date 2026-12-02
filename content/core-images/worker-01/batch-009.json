@@ -1,0 +1,107 @@
+[
+  {
+    "section": "basic",
+    "id": 34,
+    "word": "one",
+    "cores": [
+      "一つのまとまりとして取り出す",
+      "あるものの特徴を取り立てる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/on/one.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 35,
+    "word": "would",
+    "cores": [
+      "現時点から距離を置いて意志や成り行きを思い描く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wo/would.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 36,
+    "word": "about",
+    "cores": [
+      "中心の周囲を取り巻く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ab/about.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 37,
+    "word": "can",
+    "cores": [
+      "実現できる余地がある",
+      "容器に収める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ca/can.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 38,
+    "word": "which",
+    "cores": [
+      "想定される範囲から該当するものを指す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wh/which.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 39,
+    "word": "there",
+    "cores": [
+      "話し手のいるここ以外の場所・場面を指す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/th/there.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 41,
+    "word": "more",
+    "cores": [
+      "基準より量や程度を増す",
+      "地中から伸びる根",
+      "一つの慣習（moresの逆成）"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mo/more.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 42,
+    "word": "get",
+    "cores": [
+      "手元やある状態に到達する・させる",
+      "愚かな人（gitの異形）",
+      "ユダヤ教の離婚証書"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/ge/get.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 43,
+    "word": "who",
+    "cores": [
+      "該当する人を特定する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wh/who.html"
+    ]
+  }
+]

@@ -1,0 +1,381 @@
+[
+  {
+    "section": "basic",
+    "id": 605,
+    "word": "restaurant",
+    "cores": [
+      "食事を提供する店"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/restaurant.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 606,
+    "word": "dark",
+    "cores": [
+      "光が届かず見通せない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/da/dark.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 608,
+    "word": "daughter",
+    "cores": [
+      "親から生まれた娘・派生したもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/da/daughter.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 609,
+    "word": "post",
+    "cores": [
+      "立てて固定する目印",
+      "中継地点を経て届ける",
+      "所定の持ち場に配置する",
+      "基準時点より後"
+    ],
+    "core_identifiers": [
+      "Latin postis",
+      "Italian posta",
+      "French poste",
+      "Latin post（後）; post-production/post mortem の略も含む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/post.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 610,
+    "word": "newspaper",
+    "cores": [
+      "ニュースを伝える定期刊行物"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/ne/newspaper.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 611,
+    "word": "conclusion",
+    "cores": [
+      "一連の過程を閉じて決着させる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/conclusion.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 612,
+    "word": "clock",
+    "cores": [
+      "時間や進行を刻み測る",
+      "靴下の側面を飾る模様",
+      "大型の甲虫",
+      "雌鶏の鳴き声"
+    ],
+    "core_identifiers": [
+      "clocca（鐘）",
+      "装飾語源不確か",
+      "語源不明",
+      "擬音 cloccian"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cl/clock.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 613,
+    "word": "everybody",
+    "cores": [
+      "一人残らずすべての人"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ev/everybody.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 614,
+    "word": "weekend",
+    "cores": [
+      "一週間の仕事の区切りとなる休み"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/we/weekend.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 615,
+    "word": "professional",
+    "cores": [
+      "専門の仕事として担う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/professional.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 616,
+    "word": "memory",
+    "cores": [
+      "過去の情報や状態を保持して呼び戻す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/me/memory.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 617,
+    "word": "green",
+    "cores": [
+      "草木の生長を思わせる緑"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gr/green.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 618,
+    "word": "song",
+    "cores": [
+      "声や音で旋律を奏でる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/so/song.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 619,
+    "word": "ring",
+    "cores": [
+      "輪を描いて取り囲む",
+      "響く音を鳴らす",
+      "加法と乗法を備えた代数構造",
+      "集合演算で閉じた集合族"
+    ],
+    "core_identifiers": [
+      "Old English hring",
+      "Old English hringan",
+      "German Zahlring",
+      "集合論の ring"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ri/ring.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 620,
+    "word": "dead",
+    "cores": [
+      "生命や活動の働きが止まる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/dead.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 621,
+    "word": "afternoon",
+    "cores": [
+      "正午を過ぎた時間帯"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/af/afternoon.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 622,
+    "word": "possibility",
+    "cores": [
+      "実現し得る余地"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/possibility.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 623,
+    "word": "variety",
+    "cores": [
+      "同じ枠内で異なる形がある"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/va/variety.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 624,
+    "word": "daily",
+    "cores": [
+      "一日ごとに繰り返す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/da/daily.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 625,
+    "word": "screen",
+    "cores": [
+      "間を隔て、通すものと遮るものを分ける面"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sc/screen.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 626,
+    "word": "dance",
+    "cores": [
+      "リズムに合わせて身を動かす",
+      "紋章を横切るジグザグの帯"
+    ],
+    "core_identifiers": [
+      "dauncer",
+      "紋章用語 danché"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/da/dance.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 627,
+    "word": "completely",
+    "cores": [
+      "残る部分がないほど徹底して"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/completely.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 628,
+    "word": "responsibility",
+    "cores": [
+      "引き受けたことの結果に答える義務"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/responsibility.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 629,
+    "word": "original",
+    "cores": [
+      "後続のものの出発点となる独自のもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/or/original.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 630,
+    "word": "sister",
+    "cores": [
+      "共通の親や所属を持つ対等な仲間"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/si/sister.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 631,
+    "word": "rock",
+    "cores": [
+      "硬くまとまった石の塊",
+      "前後に揺さぶる",
+      "勢いあるロック音楽とそのノリ",
+      "糸紡ぎの繊維を支える棒",
+      "伝説上の巨鳥"
+    ],
+    "core_identifiers": [
+      "rocca",
+      "roccian",
+      "rock and roll",
+      "rok（糸巻き棒）",
+      "roc の古形"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ro/rock.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 632,
+    "word": "dream",
+    "cores": [
+      "現実を離れて心に思い描く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/dr/dream.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 634,
+    "word": "university",
+    "cores": [
+      "学問を担う人々が一体となった組織"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/un/university.html"
+    ],
+    "source_status": "reviewed"
+  }
+]

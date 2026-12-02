@@ -1,0 +1,146 @@
+[
+  {
+    "section": "main",
+    "id": 1117,
+    "word": "prison",
+    "cores": [
+      "自由な行動を封じ込める場所や状態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/prison.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1142,
+    "word": "proceed",
+    "cores": [
+      "ある起点から先へ進んでいく"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/proceed#English",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1210,
+    "word": "prospect",
+    "cores": [
+      "前方に広がるものを見渡す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/prospect.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1213,
+    "word": "suspect",
+    "cores": [
+      "確証のないことを疑いの目で見る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/suspect.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/s/su.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1250,
+    "word": "principal",
+    "cores": [
+      "全体の中で第一の位置を占めるもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/principal.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1261,
+    "word": "superior",
+    "cores": [
+      "他のものより上に位置する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/superior.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/s/su.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1291,
+    "word": "supreme",
+    "cores": [
+      "これ以上ない最高の位置にある"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/supreme.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/s/su.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1298,
+    "word": "sufficient",
+    "cores": [
+      "必要とされる水準を満たしている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/sufficient.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/s/su.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1300,
+    "word": "substantial",
+    "cores": [
+      "確かな中身や実体が十分にある"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/substantial.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/s/su.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1355,
+    "word": "pronoun",
+    "cores": [
+      "名詞に代わって対象を指し示す語"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/pronoun.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1379,
+    "word": "process",
+    "cores": [
+      "ある方向に進行していく一連の働き"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/process.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/p/pr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1382,
+    "word": "procedure",
+    "cores": [
+      "目的に向けて順を追って進む手立て"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/procedure.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/p/pr.json"
+    ]
+  }
+]

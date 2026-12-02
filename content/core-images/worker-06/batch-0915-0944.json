@@ -1,0 +1,337 @@
+[
+  {
+    "section": "main",
+    "id": 915,
+    "word": "civilization",
+    "cores": [
+      "社会を秩序ある発達した状態に整える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ci/civilization.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 916,
+    "word": "heritage",
+    "cores": [
+      "先の世代から受け継いだもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/heritage.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 917,
+    "word": "script",
+    "cores": [
+      "文字で書き記された内容や手順"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sc/script.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 918,
+    "word": "tale",
+    "cores": [
+      "出来事や数量を数え上げて語る",
+      "東アジアの重量・貨幣単位"
+    ],
+    "core_identifiers": [
+      "1–2: Old English talu/talian",
+      "3: tael の異形"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/ta/tale.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 919,
+    "word": "literature",
+    "cores": [
+      "文字によって蓄積された表現・知識"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/li/literature.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 920,
+    "word": "tragedy",
+    "cores": [
+      "破滅的な結末や重大な不幸"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/tragedy.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 921,
+    "word": "poetry",
+    "cores": [
+      "言葉や表現を芸術的に組み立てるもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/poetry.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 922,
+    "word": "biography",
+    "cores": [
+      "一人の生涯を書き記すこと"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/bi/biography.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 923,
+    "word": "term",
+    "cores": [
+      "境界を定めて区切る・名づける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/te/term.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 924,
+    "word": "proverb",
+    "cores": [
+      "世間で言い伝えられる教訓的な言葉"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/proverb.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 925,
+    "word": "dialect",
+    "cores": [
+      "特定の集団に根づいた言語の変種"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/dialect.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 926,
+    "word": "fluent",
+    "cores": [
+      "滞りなく流れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fl/fluent.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 927,
+    "word": "translate",
+    "cores": [
+      "内容やものを別の形式・位置へ移す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/translate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 928,
+    "word": "define",
+    "cores": [
+      "境界を明確に定める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/define.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 929,
+    "word": "interpret",
+    "cores": [
+      "意味を読み取り分かる形に表す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/interpret.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 930,
+    "word": "quote",
+    "cores": [
+      "既存の言葉や数値を明示して示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/q/qu/quote.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 931,
+    "word": "literally",
+    "cores": [
+      "言葉どおり・文字どおりに"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/li/literally.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 932,
+    "word": "indicate",
+    "cores": [
+      "目印を示して対象へ注意を向ける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/indicate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 933,
+    "word": "reveal",
+    "cores": [
+      "覆いを取り除き見えるようにする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reveal.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 934,
+    "word": "announce",
+    "cores": [
+      "知らせを表に出して伝える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/an/announce.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 935,
+    "word": "broadcast",
+    "cores": [
+      "広い範囲へ一斉にまき散らす"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/br/broadcast.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 936,
+    "word": "prove",
+    "cores": [
+      "試して確かさを明らかにする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/prove.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 937,
+    "word": "advertise",
+    "cores": [
+      "情報を示して人の注意を向ける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ad/advertise.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 938,
+    "word": "clarify",
+    "cores": [
+      "濁りや曖昧さを取り除く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cl/clarify.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 939,
+    "word": "seek",
+    "cores": [
+      "対象を求めて追い向かう"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/se/seek.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 940,
+    "word": "entertain",
+    "cores": [
+      "対象を迎え入れ注意を向け続ける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/en/entertain.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 941,
+    "word": "amuse",
+    "cores": [
+      "気を引きつけて心を占める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/am/amuse.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 942,
+    "word": "attract",
+    "cores": [
+      "対象を自分の方へ引き寄せる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/at/attract.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 943,
+    "word": "fascinate",
+    "cores": [
+      "心を強く引きつけ離さない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/fascinate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 944,
+    "word": "absorb",
+    "cores": [
+      "外から取り込み自分の内に同化させる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ab/absorb.html"
+    ]
+  }
+]

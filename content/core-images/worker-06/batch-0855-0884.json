@@ -1,0 +1,357 @@
+[
+  {
+    "section": "main",
+    "id": 855,
+    "word": "former",
+    "cores": [
+      "順序・時間の先にあったもの",
+      "形を作るもの・ある学級の者"
+    ],
+    "core_identifiers": [
+      "1: Old English forma",
+      "2: form + -er"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/former.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 856,
+    "word": "contemporary",
+    "cores": [
+      "同じ時代を共有する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/contemporary.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 857,
+    "word": "lately",
+    "cores": [
+      "近い過去の時点に"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/la/lately.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 858,
+    "word": "immediately",
+    "cores": [
+      "間に時間や隔たりを置かず"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/im/immediately.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 859,
+    "word": "deadline",
+    "cores": [
+      "越えると間に合わなくなる限界線"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/deadline.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 860,
+    "word": "decade",
+    "cores": [
+      "十を単位としたまとまり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/decade.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 861,
+    "word": "supply",
+    "cores": [
+      "不足を満たすよう提供する",
+      "しなやかに"
+    ],
+    "core_identifiers": [
+      "1: Latin supplere",
+      "2: supple + -ly"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/supply.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 862,
+    "word": "replace",
+    "cores": [
+      "元の位置に戻す・別のものをその位置に置く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/replace.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 863,
+    "word": "exchange",
+    "cores": [
+      "互いに差し出して入れ替える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/exchange.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 864,
+    "word": "substitute",
+    "cores": [
+      "別のものを同じ役割に置く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/substitute.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 865,
+    "word": "submit",
+    "cores": [
+      "他のものの判断・支配の下に置く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/submit.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 866,
+    "word": "alternative",
+    "cores": [
+      "別の選択肢として取り得るもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/al/alternative.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 867,
+    "word": "deliver",
+    "cores": [
+      "拘束から解き放ち相手・目的地に渡す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/deliver.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 868,
+    "word": "enclose",
+    "cores": [
+      "周囲を閉じて中に収める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/en/enclose.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 869,
+    "word": "envelope",
+    "cores": [
+      "外側から包み込むもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/en/envelope.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 870,
+    "word": "trick",
+    "cores": [
+      "巧みな仕掛けや一手を施す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/trick.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 871,
+    "word": "load",
+    "cores": [
+      "何かに積み込まれる負荷・量",
+      "一日中オンラインの人"
+    ],
+    "core_identifiers": [
+      "1: Old English lād",
+      "2: living online all day の頭字語"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/lo/load.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 872,
+    "word": "content",
+    "cores": [
+      "今あるもので心が満たされる",
+      "内側に収まっているもの"
+    ],
+    "core_identifiers": [
+      "1: Latin contentus; /kənˈtent/",
+      "2: Latin contentus; /ˈkɒntent/"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/content.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 873,
+    "word": "household",
+    "cores": [
+      "一つの家に属する生活共同体"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/ho/household.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 874,
+    "word": "good",
+    "cores": [
+      "望ましい基準や目的にかなう",
+      "差別的な敵意による特殊な反語的用法"
+    ],
+    "core_identifiers": [
+      "1–5: Old English gōd 系",
+      "6: 差別的表現由来"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/go/good.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 875,
+    "word": "luxury",
+    "cores": [
+      "必要を超えた快楽や豊かさ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/lu/luxury.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 876,
+    "word": "credit",
+    "cores": [
+      "価値・信頼を認めて計上する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cr/credit.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 877,
+    "word": "questionnaire",
+    "cores": [
+      "質問を並べて回答を集める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/q/qu/questionnaire.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 878,
+    "word": "reservation",
+    "cores": [
+      "後のために取り分けて留保する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reservation.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 879,
+    "word": "fuss",
+    "cores": [
+      "必要以上に気を揉み騒ぐ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fu/fuss.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 880,
+    "word": "reward",
+    "cores": [
+      "行いに対して返ってくる報い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reward.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 881,
+    "word": "farewell",
+    "cores": [
+      "別れ際に無事を願う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/farewell.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 882,
+    "word": "reception",
+    "cores": [
+      "外から来るものを受け入れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reception.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 883,
+    "word": "portion",
+    "cores": [
+      "全体から割り当てられた一部分"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/portion.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 884,
+    "word": "laundry",
+    "cores": [
+      "洗ってきれいにする営みとその対象"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/la/laundry.html"
+    ]
+  }
+]

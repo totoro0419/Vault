@@ -1,0 +1,73 @@
+[
+  {
+    "section": "basic",
+    "id": 296,
+    "word": "top",
+    "cores": [
+      "最上部・最高位にある",
+      "回転するこま"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/to/top.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 298,
+    "word": "win",
+    "cores": [
+      "努力や競争を経て望むものを得る",
+      "喜び",
+      "風に当てて乾かす"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wi/win.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 299,
+    "word": "color",
+    "cores": [
+      "対象の見え方や性質を特徴づける色合い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/color.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 300,
+    "word": "reach",
+    "cores": [
+      "手や力を伸ばして対象に届く",
+      "吐き気を催す（retchの異形）",
+      "立直（riichiの異形）"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reach.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 301,
+    "word": "social",
+    "cores": [
+      "仲間や社会との関わり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/so/social.html"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 302,
+    "word": "period",
+    "cores": [
+      "始まりから終わりまでの一区切り"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pe/period.html"
+    ]
+  }
+]

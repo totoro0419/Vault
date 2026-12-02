@@ -1,0 +1,98 @@
+[
+  {
+    "section": "main",
+    "id": 1139,
+    "word": "resident",
+    "cores": [
+      "一定の場所に腰を据えている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/resident.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1151,
+    "word": "revise",
+    "cores": [
+      "見直して整え直す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/revise.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1159,
+    "word": "resolve",
+    "cores": [
+      "絡まったものをほどいて明確な状態にする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/resolve.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1174,
+    "word": "react",
+    "cores": [
+      "先立つ働きに応じて働きを返す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/react.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1187,
+    "word": "retain",
+    "cores": [
+      "離さず手元にとどめる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/retain.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1246,
+    "word": "reproduce",
+    "cores": [
+      "元と同じものを再び生み出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reproduce.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1292,
+    "word": "resemble",
+    "cores": [
+      "別のものと似た姿や性質を示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/resemble.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1358,
+    "word": "remote",
+    "cores": [
+      "基準となる場所や状態から遠く離れている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/remote.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/r/re.json"
+    ]
+  }
+]

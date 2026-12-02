@@ -1,0 +1,200 @@
+[
+  {
+    "section": "main",
+    "id": 1549,
+    "word": "consensus",
+    "cores": [
+      "集団の意思や判断が一致すること"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/consensus.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1550,
+    "word": "converse",
+    "cores": [
+      "人と向き合って言葉や考えを交わす",
+      "関係や向きを逆にしたもの"
+    ],
+    "core_identifiers": [
+      "Latin conversari",
+      "Latin conversus"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/converse.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1551,
+    "word": "inequality",
+    "cores": [
+      "等しくない状態や関係"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/inequality.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1552,
+    "word": "equivalent",
+    "cores": [
+      "価値や働きが等しい"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/eq/equivalent.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/eq.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1553,
+    "word": "compatible",
+    "cores": [
+      "互いに矛盾せず共に成り立つ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/compatible.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1554,
+    "word": "identical",
+    "cores": [
+      "区別がつかないほど同じ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/id/identical.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/i/id.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1555,
+    "word": "correspond",
+    "cores": [
+      "互いに応じ合って対応する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/correspond.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1556,
+    "word": "random",
+    "cores": [
+      "決まった方向や規則に縛られない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ra/random.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/r/ra.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1557,
+    "word": "warrior",
+    "cores": [
+      "争いや困難に力を尽くして立ち向かう人"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wa/warrior.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/w/wa.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1558,
+    "word": "assault",
+    "cores": [
+      "相手に向けた激しい攻撃"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/as/assault.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/a/as.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1559,
+    "word": "troop",
+    "cores": [
+      "集団をなして集まり進む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/troop.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/t/tr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1560,
+    "word": "shield",
+    "cores": [
+      "外からの作用を遮る覆い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/shield.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/sh.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1561,
+    "word": "torture",
+    "cores": [
+      "耐えがたい苦痛を与える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/to/torture.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/t/to.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1562,
+    "word": "dispute",
+    "cores": [
+      "異なる主張をぶつけ合う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/dispute.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/di.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1563,
+    "word": "combat",
+    "cores": [
+      "対立する相手や事柄と争う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/combat.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1564,
+    "word": "tactics",
+    "cores": [
+      "目的に向けた具体的な行動の組み立て"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/ta/tactics.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/t/ta.json",
+      "https://kaikki.org/dictionary/English/meaning/t/ta/tactic.html"
+    ]
+  }
+]

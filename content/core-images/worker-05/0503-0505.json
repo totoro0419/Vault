@@ -1,0 +1,38 @@
+[
+  {
+    "section": "main",
+    "id": 503,
+    "word": "contribute",
+    "cores": [
+      "大きなまとまりに一部を差し出す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/contribute#English",
+      "https://kaikki.org/dictionary/English/meaning/c/co/contribute.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 504,
+    "word": "abolish",
+    "cores": [
+      "存在や存続を断ち切る"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/abolish#English",
+      "https://kaikki.org/dictionary/English/meaning/a/ab/abolish.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 505,
+    "word": "impose",
+    "cores": [
+      "対象の上に何かを載せる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/impose#English",
+      "https://kaikki.org/dictionary/English/meaning/i/im/impose.html"
+    ]
+  }
+]

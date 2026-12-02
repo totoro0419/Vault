@@ -1,0 +1,320 @@
+[
+  {
+    "section": "main",
+    "id": 798,
+    "word": "rare",
+    "cores": [
+      "間隔が空いて密度が低い",
+      "火の通りが浅い",
+      "上へ起こす・起き上がる",
+      "時期が早い"
+    ],
+    "core_identifiers": [
+      "1: Latin rarus",
+      "2: Old English hrēr",
+      "3: rear の異形",
+      "4: rath/rather 系"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ra/rare.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 799,
+    "word": "casual",
+    "cores": [
+      "決まった型や予定に縛られない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ca/casual.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 800,
+    "word": "available",
+    "cores": [
+      "必要な時に役立てられる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/av/available.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 801,
+    "word": "practical",
+    "cores": [
+      "実際の行動や用途に即している"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/practical.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 802,
+    "word": "abstract",
+    "cores": [
+      "具体的な全体から要素を引き離す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ab/abstract.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 803,
+    "word": "brand new",
+    "cores": [
+      "できたばかりのまっさらな状態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/br/brand%20new.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 804,
+    "word": "secondhand",
+    "cores": [
+      "他者の手を一度経たもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/se/secondhand.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 805,
+    "word": "rapid",
+    "cores": [
+      "短時間に勢いよく進む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ra/rapid.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 806,
+    "word": "urgent",
+    "cores": [
+      "今すぐ対応するよう迫る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/ur/urgent.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 807,
+    "word": "shallow",
+    "cores": [
+      "表面から奥への深さが少ない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/shallow.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 808,
+    "word": "sharp",
+    "cores": [
+      "鋭く一点・一線に際立つ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/sharp.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 809,
+    "word": "calm",
+    "cores": [
+      "揺れや乱れが収まっている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ca/calm.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 810,
+    "word": "naked",
+    "cores": [
+      "覆いや備えがなくむき出し"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/na/naked.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 811,
+    "word": "independent",
+    "cores": [
+      "他に頼らず自ら成り立つ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/independent.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 812,
+    "word": "tense",
+    "cores": [
+      "出来事を時間に位置づける",
+      "張り詰めて余裕がない"
+    ],
+    "core_identifiers": [
+      "1: Latin tempus",
+      "2: Latin tendere"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/te/tense.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 813,
+    "word": "narrow",
+    "cores": [
+      "幅や余地が限られている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/na/narrow.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 814,
+    "word": "vacant",
+    "cores": [
+      "本来入るものがなく空いている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/va/vacant.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 815,
+    "word": "vivid",
+    "cores": [
+      "生き生きと鮮明に際立つ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/vi/vivid.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 816,
+    "word": "awkward",
+    "cores": [
+      "向きや動きがかみ合わず扱いづらい"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/aw/awkward.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 817,
+    "word": "objective",
+    "cores": [
+      "意識や働きが向かう対象"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/ob/objective.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 818,
+    "word": "manual",
+    "cores": [
+      "手で扱う・手元で役立てる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/manual.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 819,
+    "word": "alike",
+    "cores": [
+      "互いに同じようである"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/al/alike.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 820,
+    "word": "alien",
+    "cores": [
+      "自分の側に属さない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/al/alien.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 821,
+    "word": "tend",
+    "cores": [
+      "ある方向へ向かう・働きかける",
+      "対象に注意を向けて面倒を見る",
+      "火をつける"
+    ],
+    "core_identifiers": [
+      "1: Latin tendere",
+      "2: attend/intend の短縮",
+      "3: Old English tendan"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/te/tend.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 822,
+    "word": "deserve",
+    "cores": [
+      "行いに見合うものを受けるに値する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/deserve.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 823,
+    "word": "fragment",
+    "cores": [
+      "全体からちぎれた一部分"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fr/fragment.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 824,
+    "word": "range",
+    "cores": [
+      "並びや動きが及ぶ広がり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ra/range.html"
+    ]
+  }
+]

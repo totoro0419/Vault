@@ -1,0 +1,123 @@
+[
+  {
+    "section": "basic",
+    "id": 18,
+    "word": "with",
+    "cores": [
+      "何かと結びつけて一緒に捉える"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=with"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 19,
+    "word": "this",
+    "cores": [
+      "今ここにある対象を指し示す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=this"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 20,
+    "word": "I",
+    "cores": [
+      "話し手自身を指す",
+      "アルファベット第9字"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=I"
+    ],
+    "core_etymologies": [
+      {
+        "index": 0,
+        "identifier": "AHD I¹ pronoun: Old English ic"
+      },
+      {
+        "index": 1,
+        "identifier": "AHD I/i letter"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 21,
+    "word": "do",
+    "cores": [
+      "行為を実行し、その成立を示す",
+      "音階の起点となる音"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=do"
+    ],
+    "core_etymologies": [
+      {
+        "index": 0,
+        "identifier": "AHD do¹: Old English dōn"
+      },
+      {
+        "index": 1,
+        "identifier": "AHD do²: Italian"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 22,
+    "word": "as",
+    "cores": [
+      "基準となるものと対応させる",
+      "古代ローマの価値・重量の単位"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=as"
+    ],
+    "core_etymologies": [
+      {
+        "index": 0,
+        "identifier": "AHD as¹: Old English ealswā"
+      },
+      {
+        "index": 1,
+        "identifier": "AHD as²: Latin"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 23,
+    "word": "at",
+    "cores": [
+      "特定の一点を基準に据える"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=at"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 24,
+    "word": "she",
+    "cores": [
+      "女性・雌を中心とする第三者を指す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=she"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 25,
+    "word": "but",
+    "cores": [
+      "成立する範囲から例外や対照を切り出す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=but"
+    ]
+  }
+]

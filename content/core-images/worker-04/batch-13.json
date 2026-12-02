@@ -1,0 +1,84 @@
+[
+  {
+    "section": "main",
+    "id": 280,
+    "word": "ready",
+    "cores": [
+      "すぐに動けるよう整った状態"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=ready"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 283,
+    "word": "apply",
+    "cores": [
+      "対象に向けて力や働きを及ぼす"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=apply"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 284,
+    "word": "suit",
+    "cores": [
+      "相手や目的に沿う形にそろう"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=suit"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 285,
+    "word": "case",
+    "cores": [
+      "ある条件の下に生じた具体的な事柄",
+      "中身を収める囲い"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=case"
+    ],
+    "etymologies": [
+      "Latin casus",
+      "Latin capsa"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 286,
+    "word": "scene",
+    "cores": [
+      "出来事が展開する目の前の舞台"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=scene"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 287,
+    "word": "chance",
+    "cores": [
+      "予測できない成り行きに開かれた可能性"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=chance"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 289,
+    "word": "experience",
+    "cores": [
+      "身をもって出来事を通り抜ける"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=experience"
+    ]
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "section": "main",
+    "id": 1191,
+    "word": "investigate",
+    "cores": [
+      "手掛かりをたどって実態を明らかにする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/investigate.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1193,
+    "word": "inquiry",
+    "cores": [
+      "知りたいことの答えを探り求める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/inquiry.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1200,
+    "word": "institution",
+    "cores": [
+      "社会の中に据えられた仕組み"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/institution.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1202,
+    "word": "intermediate",
+    "cores": [
+      "二つの端の間に位置する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/intermediate.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1206,
+    "word": "insight",
+    "cores": [
+      "表面の奥にある本質を見抜く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/insight.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1212,
+    "word": "intend",
+    "cores": [
+      "心や力をある方向へ向ける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/intend.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1267,
+    "word": "insane",
+    "cores": [
+      "正常な判断や程度の範囲を大きく外れている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/insane.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1279,
+    "word": "internal",
+    "cores": [
+      "ある境界の内側に属する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/internal.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1282,
+    "word": "intense",
+    "cores": [
+      "極限まで張り詰めたように強い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/intense.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1314,
+    "word": "initial",
+    "cores": [
+      "物事の始まりに位置するもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/initial.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1329,
+    "word": "incident",
+    "cores": [
+      "物事の流れに降りかかる出来事"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/incident.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1351,
+    "word": "instance",
+    "cores": [
+      "目の前に具体的に現れた一つの事例"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/instance.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1364,
+    "word": "incredible",
+    "cores": [
+      "信じられないほど常識を超えている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/incredible.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/i/in.json"
+    ]
+  }
+]

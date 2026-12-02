@@ -1,0 +1,210 @@
+[
+  {
+    "section": "basic",
+    "id": 1,
+    "word": "the",
+    "cores": [
+      "文脈から特定できる対象・程度を指す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=the"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 2,
+    "word": "be",
+    "cores": [
+      "ある存在・状態として成り立つ"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=be"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 4,
+    "word": "of",
+    "cores": [
+      "あるものを別のものに由来・所属させて捉える"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=of"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 5,
+    "word": "to",
+    "cores": [
+      "方向を定めて到達点に向かう"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=to"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 6,
+    "word": "a",
+    "cores": [
+      "特定せず一つを取り出す",
+      "一単位ごとに対応させる",
+      "完了の助動詞 have の弱形",
+      "英字の最初の文字"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=a"
+    ],
+    "core_etymologies": [
+      {
+        "index": 0,
+        "identifier": "AHD a²: variant of an"
+      },
+      {
+        "index": 1,
+        "identifier": "AHD a³: Old English an (in)"
+      },
+      {
+        "index": 2,
+        "identifier": "AHD a⁴: alteration of haven"
+      },
+      {
+        "index": 3,
+        "identifier": "AHD a¹: letter name; etymology not stated"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 7,
+    "word": "in",
+    "cores": [
+      "境界のある範囲の内側に入る"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=in"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 8,
+    "word": "have",
+    "cores": [
+      "自分の領域に取り込んで持つ"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=have"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 9,
+    "word": "it",
+    "cores": [
+      "話題の対象・状況をひとまとまりに指す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=it"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 10,
+    "word": "you",
+    "cores": [
+      "語りかける相手を指す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=you"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 11,
+    "word": "he",
+    "cores": [
+      "男性・雄を基本とする第三者の指示",
+      "ヘブライ文字の第5字"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=he"
+    ],
+    "core_etymologies": [
+      {
+        "index": 0,
+        "identifier": "AHD he¹: Old English hē"
+      },
+      {
+        "index": 1,
+        "identifier": "AHD he²: Hebrew hē"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 12,
+    "word": "for",
+    "cores": [
+      "対象を基準として行為や状態を対応づける"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=for"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 13,
+    "word": "they",
+    "cores": [
+      "話し手・聞き手以外の対象を性別を限定せず指す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=they"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 14,
+    "word": "not",
+    "cores": [
+      "事柄の成立を打ち消す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=not"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 15,
+    "word": "that",
+    "cores": [
+      "文脈の中の特定の対象・内容を指し示す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=that"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 16,
+    "word": "we",
+    "cores": [
+      "話し手側のまとまりを指す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=we"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 17,
+    "word": "on",
+    "cores": [
+      "対象に接して支えられ、その状態が続く"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=on"
+    ]
+  }
+]

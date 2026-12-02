@@ -1,0 +1,401 @@
+[
+  {
+    "section": "main",
+    "id": 159,
+    "word": "belong",
+    "cores": [
+      "本来の居場所や集団に属する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/be/belong.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 160,
+    "word": "represent",
+    "cores": [
+      "別の形や立場で対象を現前させる",
+      "再び提示する"
+    ],
+    "core_identifiers": [
+      "repraesentō",
+      "re- + present"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/represent.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 161,
+    "word": "base",
+    "cores": [
+      "物事を支える出発点",
+      "低い位置・水準にある",
+      "陣取り遊び",
+      "BASEの別表記"
+    ],
+    "core_identifiers": [
+      "basis",
+      "bassus",
+      "prisoners' bars",
+      "BASE"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/ba/base.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 162,
+    "word": "include",
+    "cores": [
+      "全体の中に組み入れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/include.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 163,
+    "word": "contain",
+    "cores": [
+      "一定の範囲内に収めて保つ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/contain.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 164,
+    "word": "own",
+    "cores": [
+      "自分のものとして持ち引き受ける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/ow/own.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 165,
+    "word": "share",
+    "cores": [
+      "全体を分けて持ち合う",
+      "土を切り分ける刃"
+    ],
+    "core_identifiers": [
+      "sċearu",
+      "sċear"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/share.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 166,
+    "word": "collect",
+    "cores": [
+      "散在するものを取り集める",
+      "集会で唱える祈り"
+    ],
+    "core_identifiers": [
+      "colligere",
+      "教会ラテン語 collēcta"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/collect.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 167,
+    "word": "gather",
+    "cores": [
+      "離れたものを寄せ集める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/ga/gather.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 168,
+    "word": "history",
+    "cores": [
+      "過去の出来事とその記録"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/hi/history.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 169,
+    "word": "subject",
+    "cores": [
+      "ある作用や判断の下に置かれる対象"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/subject.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 170,
+    "word": "education",
+    "cores": [
+      "人を育て知識や能力を引き出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ed/education.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 171,
+    "word": "knowledge",
+    "cores": [
+      "知り理解していること"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/k/kn/knowledge.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 172,
+    "word": "uniform",
+    "cores": [
+      "一つの形や基準にそろう"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/u/un/uniform.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 173,
+    "word": "grade",
+    "cores": [
+      "尺度上の段階や傾きに位置づける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gr/grade.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 174,
+    "word": "senior",
+    "cores": [
+      "年齢や序列が上にある"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/se/senior.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 175,
+    "word": "graduate",
+    "cores": [
+      "一定の段階を修了する・段階づける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gr/graduate.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 176,
+    "word": "decide",
+    "cores": [
+      "選択肢を切り分けて決着をつける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/decide.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 177,
+    "word": "judge",
+    "cores": [
+      "基準に照らして判断を下す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/j/ju/judge.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 178,
+    "word": "quit",
+    "cores": [
+      "関わりや義務から離れて自由になる",
+      "熱帯アメリカの小鳥"
+    ],
+    "core_identifiers": [
+      "quietus",
+      "擬音由来と推定"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/q/qu/quit.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 179,
+    "word": "retire",
+    "cores": [
+      "活動の場から後ろへ退く",
+      "タイヤを付け替える"
+    ],
+    "core_identifiers": [
+      "retirer",
+      "re- + tire"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/retire.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 180,
+    "word": "review",
+    "cores": [
+      "もう一度見渡して吟味する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/review.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 181,
+    "word": "choose",
+    "cores": [
+      "候補の中から選び取る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ch/choose.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 182,
+    "word": "imagine",
+    "cores": [
+      "心の中に像を思い描く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/im/imagine.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 183,
+    "word": "guess",
+    "cores": [
+      "確証なしに答えを見当づける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gu/guess.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 184,
+    "word": "expect",
+    "cores": [
+      "これから来るものを見込んで待つ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/expect.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 185,
+    "word": "predict",
+    "cores": [
+      "先に見通して言い示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/predict.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 186,
+    "word": "remember",
+    "cores": [
+      "記憶にとどめたり呼び戻したりする",
+      "再び一員にする・組み直す（re-member）"
+    ],
+    "core_identifiers": [
+      "rememorari",
+      "re- + member"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/remember.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 187,
+    "word": "remind",
+    "cores": [
+      "再び意識や記憶に呼び戻す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/remind.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 188,
+    "word": "realize",
+    "cores": [
+      "実在するものとして捉えたり形にしたりする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/realize.html"
+    ],
+    "source_status": "reviewed"
+  }
+]

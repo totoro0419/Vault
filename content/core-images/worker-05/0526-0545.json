@@ -1,0 +1,227 @@
+[
+  {
+    "section": "main",
+    "id": 526,
+    "word": "hire",
+    "cores": [
+      "対価を払って人や物を使う"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/hire#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 527,
+    "word": "employ",
+    "cores": [
+      "目的のために人や物を働かせる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/employ#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 528,
+    "word": "resign",
+    "cores": [
+      "握っていた権限や望みを手放す",
+      "再び署名する"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/resign#English"
+    ],
+    "core_disambiguation": [
+      "resignare 系",
+      "re-sign の異綴り"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 529,
+    "word": "qualify",
+    "cores": [
+      "一定の性質や条件を備えさせる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/qualify#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 530,
+    "word": "assign",
+    "cores": [
+      "印をつけて特定の役割に割り当てる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/assign#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 531,
+    "word": "occupation",
+    "cores": [
+      "時間や場所を占めること"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/occupation#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 532,
+    "word": "career",
+    "cores": [
+      "進み続ける道筋"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/career#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 533,
+    "word": "profession",
+    "cores": [
+      "公に表明する信念や専門性"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/profession#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 534,
+    "word": "unemployment",
+    "cores": [
+      "仕事に就いていない状態"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/unemployment#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 535,
+    "word": "document",
+    "cores": [
+      "事実や知識を伝え残す証拠"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/document#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 536,
+    "word": "department",
+    "cores": [
+      "全体から分けられた区画"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/department#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 537,
+    "word": "branch",
+    "cores": [
+      "本流から分かれる枝"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/branch#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 538,
+    "word": "retail",
+    "cores": [
+      "小分けして個々に渡す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/retail#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 539,
+    "word": "colleague",
+    "cores": [
+      "同じ職務を担う仲間"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/colleague#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 540,
+    "word": "system",
+    "cores": [
+      "連動する要素が一つにまとまった仕組み"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/system#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 541,
+    "word": "structure",
+    "cores": [
+      "部分を組み合わせた骨組み"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/structure#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 542,
+    "word": "architecture",
+    "cores": [
+      "全体を成り立たせる設計"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/architecture#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 543,
+    "word": "construction",
+    "cores": [
+      "要素を組み立てて形や意味を作る"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/construction#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 544,
+    "word": "function",
+    "cores": [
+      "所定の働きを果たす"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/function#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 545,
+    "word": "surface",
+    "cores": [
+      "外に現れる面"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/surface#English"
+    ]
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "section": "basic",
+    "id": 635,
+    "word": "easily",
+    "cores": [
+      "負担や抵抗なくすんなりと"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ea/easily.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 636,
+    "word": "dollar",
+    "cores": [
+      "ドルと呼ばれる価値・量の単位"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/do/dollar.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 637,
+    "word": "garden",
+    "cores": [
+      "草木を育てる区画"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/ga/garden.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 638,
+    "word": "ahead",
+    "cores": [
+      "進む方向の先に位置する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ah/ahead.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 639,
+    "word": "cross",
+    "cores": [
+      "一方の線や進路を横切る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cr/cross.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 640,
+    "word": "yeah",
+    "cores": [
+      "うん、と肯定し受け止める",
+      "year の発音表記"
+    ],
+    "core_identifiers": [
+      "yea/yes",
+      "year"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/y/ye/yeah.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 641,
+    "word": "weight",
+    "cores": [
+      "重さとして作用する負荷や比重"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/we/weight.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 642,
+    "word": "proposal",
+    "cores": [
+      "相手に検討を求めて差し出す案"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/proposal.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 643,
+    "word": "conversation",
+    "cores": [
+      "互いに関わり合い、やり取りする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/conversation.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 644,
+    "word": "somebody",
+    "cores": [
+      "誰か一人という不特定の人物"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/so/somebody.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 645,
+    "word": "pound",
+    "cores": [
+      "重さを基準とした単位",
+      "囲いの中に閉じ込める",
+      "強く繰り返し打ちつける"
+    ],
+    "core_identifiers": [
+      "Latin pondō",
+      "Old English *pund",
+      "Old English pūnian"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/pound.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 646,
+    "word": "magazine",
+    "cores": [
+      "多くのものをまとめて蓄える場所や媒体"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/magazine.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 647,
+    "word": "shape",
+    "cores": [
+      "ものを一定の形や状態に整える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/shape.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 648,
+    "word": "sea",
+    "cores": [
+      "広大に広がる水のようなまとまり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/se/sea.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 649,
+    "word": "welcome",
+    "cores": [
+      "喜んで受け入れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/we/welcome.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 650,
+    "word": "smile",
+    "cores": [
+      "口元をほころばせて好意を示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sm/smile.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 651,
+    "word": "communication",
+    "cores": [
+      "隔たりを越えて通じ合い共有する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/communication.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 652,
+    "word": "agent",
+    "cores": [
+      "働きかけて作用をもたらす主体"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ag/agent.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 653,
+    "word": "traditional",
+    "cores": [
+      "以前から受け継がれてきたやり方"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/traditional.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 654,
+    "word": "herself",
+    "cores": [
+      "その女性自身を指す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/herself.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 655,
+    "word": "suddenly",
+    "cores": [
+      "予兆なく急に起こる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/suddenly.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 657,
+    "word": "two",
+    "cores": [
+      "二つを一組として数える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tw/two.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 658,
+    "word": "three",
+    "cores": [
+      "三つを一組として数える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/th/three.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 659,
+    "word": "five",
+    "cores": [
+      "五つを一組として数える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fi/five.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 660,
+    "word": "four",
+    "cores": [
+      "四つを一組として数える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/four.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 661,
+    "word": "laughter",
+    "cores": [
+      "笑いとして表れる声や動き"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/la/laughter.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 662,
+    "word": "hundred",
+    "cores": [
+      "百を基準としたまとまり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/hu/hundred.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 663,
+    "word": "six",
+    "cores": [
+      "六を基準としたまとまり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/si/six.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 664,
+    "word": "twenty",
+    "cores": [
+      "十が二つのまとまり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tw/twenty.html"
+    ],
+    "source_status": "reviewed"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "section": "main",
+    "id": 189,
+    "word": "appreciate",
+    "cores": [
+      "物事の価値を十分に認める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ap/appreciate.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 190,
+    "word": "accept",
+    "cores": [
+      "差し出されたものを受け入れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ac/accept.html"
+    ],
+    "source_status": "reviewed"
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "section": "main",
+    "id": 99,
+    "word": "hurt",
+    "cores": [
+      "衝撃や痛みを与える",
+      "青い円形紋"
+    ],
+    "core_identifiers": [
+      "衝撃・痛み",
+      "紋章"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/hu/hurt.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 100,
+    "word": "injure",
+    "cores": [
+      "本来の健全さや権利を損なう"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/injure.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 101,
+    "word": "damage",
+    "cores": [
+      "完全さや価値を損なう"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/da/damage.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 102,
+    "word": "destroy",
+    "cores": [
+      "成り立ちを壊し去る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/destroy.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 103,
+    "word": "ruin",
+    "cores": [
+      "成り立ちが崩れ落ちる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/ru/ruin.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 104,
+    "word": "danger",
+    "cores": [
+      "害を受けかねない状態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/da/danger.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 106,
+    "word": "audience",
+    "cores": [
+      "聞き手として集まる人々"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/au/audience.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 107,
+    "word": "crowd",
+    "cores": [
+      "押し合うほど密集する",
+      "弓で弾く古い弦楽器"
+    ],
+    "core_identifiers": [
+      "古英語 crūdan",
+      "ウェールズ語 crwth"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cr/crowd.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 108,
+    "word": "author",
+    "cores": [
+      "物事を生み出す主体"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/au/author.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 109,
+    "word": "staff",
+    "cores": [
+      "支えとなる棒や人員",
+      "ブドウ球菌（staphの異綴り）"
+    ],
+    "core_identifiers": [
+      "棒・支援",
+      "staph"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/st/staff.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 110,
+    "word": "clerk",
+    "cores": [
+      "知識を用いて事務や職務を担う人"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cl/clerk.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 111,
+    "word": "customer",
+    "cores": [
+      "取引や支払いに関わる人"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cu/customer.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 112,
+    "word": "passenger",
+    "cores": [
+      "移動するものに乗せられて運ばれる人や物"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pa/passenger.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 113,
+    "word": "elderly",
+    "cores": [
+      "年齢を重ねた"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/el/elderly.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 114,
+    "word": "female",
+    "cores": [
+      "雌・女性に対応する性や受け入れ側"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fe/female.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 115,
+    "word": "head",
+    "cores": [
+      "先頭に立つ主要部分"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/head.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 116,
+    "word": "follow",
+    "cores": [
+      "先行するものの後をたどる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/follow.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 117,
+    "word": "wander",
+    "cores": [
+      "定まった道筋から外れて動き回る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wa/wander.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 118,
+    "word": "travel",
+    "cores": [
+      "ある場所から別の場所へ移動する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/travel.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 119,
+    "word": "pass",
+    "cores": [
+      "ある地点や基準を通り過ぎる",
+      "通行・認証用の暗証語"
+    ],
+    "core_identifiers": [
+      "通過",
+      "password の略"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pa/pass.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 120,
+    "word": "likely",
+    "cores": [
+      "起こりそうなほど適合している"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/li/likely.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 121,
+    "word": "natural",
+    "cores": [
+      "人為を加えない本来のあり方"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/na/natural.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 122,
+    "word": "certain",
+    "cores": [
+      "特定され揺らがない"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ce/certain.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 123,
+    "word": "probably",
+    "cores": [
+      "確からしさが高い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/probably.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 124,
+    "word": "face",
+    "cores": [
+      "外に向いた正面"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/face.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 125,
+    "word": "avoid",
+    "cores": [
+      "接触しないように離れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/av/avoid.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 126,
+    "word": "solve",
+    "cores": [
+      "絡まりをほどいて解き明かす"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/so/solve.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 127,
+    "word": "trouble",
+    "cores": [
+      "平穏をかき乱す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/trouble.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 128,
+    "word": "issue",
+    "cores": [
+      "内から外へ出るもの・事柄"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/is/issue.html"
+    ],
+    "source_status": "reviewed"
+  }
+]

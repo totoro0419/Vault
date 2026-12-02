@@ -1,0 +1,95 @@
+[
+  {
+    "section": "main",
+    "id": 281,
+    "word": "prepare",
+    "cores": [
+      "目的に向けて前もって整える"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=prepare"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 282,
+    "word": "adjust",
+    "cores": [
+      "望ましい状態に近づくよう合わせる"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=adjust"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 303,
+    "word": "spend",
+    "cores": [
+      "手持ちの資源を使って消費する"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=spend"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 304,
+    "word": "delay",
+    "cores": [
+      "物事の進行を後ろへずらす"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=delay"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 305,
+    "word": "borrow",
+    "cores": [
+      "外から取り入れて自分の用途に使う"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=borrow"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 306,
+    "word": "lend",
+    "cores": [
+      "自分のものを相手のために使えるよう差し出す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=lend"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 307,
+    "word": "rent",
+    "cores": [
+      "使用の対価をやり取りする",
+      "引き裂いてできた裂け目"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=rent"
+    ],
+    "etymologies": [
+      "Old French rente",
+      "rend"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 308,
+    "word": "provide",
+    "cores": [
+      "必要なものをあらかじめ使えるようにする"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=provide"
+    ]
+  }
+]

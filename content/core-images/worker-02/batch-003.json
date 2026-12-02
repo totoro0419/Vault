@@ -1,0 +1,561 @@
+[
+  {
+    "section": "basic",
+    "id": 327,
+    "word": "position",
+    "cores": [
+      "ある枠組みの中で占める位置"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/po/position.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 328,
+    "word": "near",
+    "cores": [
+      "隔たりが小さい",
+      "腎臓"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/n/ne/near.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 329,
+    "word": "human",
+    "cores": [
+      "人間という存在とその性質"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/h/hu/human.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 330,
+    "word": "computer",
+    "cores": [
+      "計算や情報処理を担うもの"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/co/computer.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 331,
+    "word": "situation",
+    "cores": [
+      "周囲との関係で決まる置かれた状態"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/si/situation.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 332,
+    "word": "activity",
+    "cores": [
+      "動きや働きが生じていること"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ac/activity.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 333,
+    "word": "film",
+    "cores": [
+      "表面を覆う薄い膜"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fi/film.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 334,
+    "word": "morning",
+    "cores": [
+      "一日の始まりの時間帯"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/m/mo/morning.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 335,
+    "word": "war",
+    "cores": [
+      "対立が続く争い"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/w/wa/war.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 336,
+    "word": "shop",
+    "cores": [
+      "商品や仕事を扱う場"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sh/shop.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 337,
+    "word": "someone",
+    "cores": [
+      "特定しないある一人"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/so/someone.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 338,
+    "word": "above",
+    "cores": [
+      "基準より上に位置する"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ab/above.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 339,
+    "word": "design",
+    "cores": [
+      "意図した形や仕組みを描き定める"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/de/design.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 340,
+    "word": "event",
+    "cores": [
+      "何かが現実に起こる",
+      "空気中へ放出する"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/ev/event.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 341,
+    "word": "special",
+    "cores": [
+      "通常のものから際立つ特定のもの"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sp/special.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 342,
+    "word": "sometimes",
+    "cores": [
+      "ある時々に限って"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/so/sometimes.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 343,
+    "word": "carry",
+    "cores": [
+      "何かを担って運び続ける"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/ca/carry.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 344,
+    "word": "father",
+    "cores": [
+      "父として生み出し育む存在"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fa/father.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 345,
+    "word": "decision",
+    "cores": [
+      "選択肢を切り分けて結論を定める"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/de/decision.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 346,
+    "word": "table",
+    "cores": [
+      "物事を載せ並べる平らな面"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/t/ta/table.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 347,
+    "word": "forward",
+    "cores": [
+      "前方へ向けて進める",
+      "事前に取り決めた約束"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fo/forward.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 348,
+    "word": "main",
+    "cores": [
+      "最も力や重要性を持つ中心",
+      "勝負の賭けや勝負単位",
+      "ブドウを集める籠"
+    ],
+    "coreIdentities": [
+      "etymologies 1–2",
+      "etymology 3 (uncertain)",
+      "etymology 4 (uncertain)"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/m/ma/main.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 349,
+    "word": "die",
+    "cores": [
+      "生命や働きが途絶える",
+      "形を定める小さな立体",
+      "色を染める",
+      "一日につき"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2",
+      "etymology 3 (dye)",
+      "etymology 4"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/di/die.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 350,
+    "word": "cut",
+    "cores": [
+      "連続するものを断ち分ける"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/cu/cut.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 351,
+    "word": "himself",
+    "cores": [
+      "彼という当人に焦点を当てる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/h/hi/himself.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 352,
+    "word": "especially",
+    "cores": [
+      "特定のものを際立たせる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/es/especially.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 353,
+    "word": "strong",
+    "cores": [
+      "力や作用の度合いが大きい"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/st/strong.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 354,
+    "word": "girl",
+    "cores": [
+      "女の子を中心とする呼称"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/g/gi/girl.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 355,
+    "word": "maybe",
+    "cores": [
+      "そうである可能性を残す"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/m/ma/maybe.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 356,
+    "word": "else",
+    "cores": [
+      "すでに示したものとは別のもの"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/el/else.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 357,
+    "word": "difficult",
+    "cores": [
+      "容易には進められない"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/di/difficult.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 358,
+    "word": "please",
+    "cores": [
+      "相手の意にかなう"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pl/please.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 359,
+    "word": "difference",
+    "cores": [
+      "二つを隔てる違い"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/di/difference.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 360,
+    "word": "action",
+    "cores": [
+      "働きかけによって生じる動き"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ac/action.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 361,
+    "word": "health",
+    "cores": [
+      "全体が健やかに機能する状態",
+      "勇士"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/h/he/health.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 362,
+    "word": "eat",
+    "cores": [
+      "取り込んで消費する"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/ea/eat.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 363,
+    "word": "step",
+    "cores": [
+      "足を置いて一段進む",
+      "再婚によってできた家族関係"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/st/step.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  }
+]

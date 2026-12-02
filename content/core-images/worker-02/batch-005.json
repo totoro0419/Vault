@@ -1,0 +1,458 @@
+[
+  {
+    "section": "basic",
+    "id": 398,
+    "word": "field",
+    "cores": [
+      "働きや活動が広がる場"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fi/field.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 399,
+    "word": "security",
+    "cores": [
+      "脅かされないよう確保すること"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/se/security.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 400,
+    "word": "air",
+    "cores": [
+      "周囲を満たし伝わる空気",
+      "存在や状態を示す are"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2 (pronunciation spelling)"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ai/air.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 401,
+    "word": "risk",
+    "cores": [
+      "望ましくない結果を招く可能性"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/r/ri/risk.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 402,
+    "word": "news",
+    "cores": [
+      "新たに知らされる事柄"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/n/ne/news.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 403,
+    "word": "percent",
+    "cores": [
+      "百を基準にした割合"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pe/percent.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 404,
+    "word": "stage",
+    "cores": [
+      "物事が位置づけられる舞台や段階",
+      "現場で実地研修する"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2 (French stage)"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/st/stage.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 405,
+    "word": "space",
+    "cores": [
+      "物事の間や周囲に広がる余地"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sp/space.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 406,
+    "word": "usually",
+    "cores": [
+      "普段のあり方に沿って"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/u/us/usually.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 407,
+    "word": "data",
+    "cores": [
+      "判断の材料として与えられた情報"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/da/data.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 408,
+    "word": "single",
+    "cores": [
+      "他と組まず一つだけ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/si/single.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 409,
+    "word": "performance",
+    "cores": [
+      "実際に働き成果を出すこと"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pe/performance.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 410,
+    "word": "choice",
+    "cores": [
+      "候補の中から選び取る"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/ch/choice.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 411,
+    "word": "listen",
+    "cores": [
+      "耳と意識を向ける"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/l/li/listen.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 412,
+    "word": "wrong",
+    "cores": [
+      "正しい筋道から外れる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/w/wr/wrong.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 413,
+    "word": "foot",
+    "cores": [
+      "立つ・進むための足や基部"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fo/foot.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 414,
+    "word": "attention",
+    "cores": [
+      "特定の対象へ意識を集中する"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/at/attention.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 415,
+    "word": "upon",
+    "cores": [
+      "対象の上に接して重なる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/u/up/upon.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 416,
+    "word": "lie",
+    "cores": [
+      "横たわってその位置にある",
+      "事実と異なることを伝える"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymologies 2–3"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/l/li/lie.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 417,
+    "word": "pick",
+    "cores": [
+      "狙った一点をつまみ取る"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pi/pick.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 418,
+    "word": "personal",
+    "cores": [
+      "特定の個人そのものに関わる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pe/personal.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 419,
+    "word": "animal",
+    "cores": [
+      "息づき感覚をもつ生き物"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/an/animal.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 420,
+    "word": "arrive",
+    "cores": [
+      "目的の地点や状態にたどり着く"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ar/arrive.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 421,
+    "word": "century",
+    "cores": [
+      "百をひとまとまりとする単位"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/ce/century.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 422,
+    "word": "fight",
+    "cores": [
+      "対立する力に抗して争う"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fi/fight.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 423,
+    "word": "leader",
+    "cores": [
+      "先に立ち他を導くもの"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/l/le/leader.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 424,
+    "word": "fine",
+    "cores": [
+      "細部まで整い質が高い",
+      "支払いによって事を決着させる",
+      "終わりを定める"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2",
+      "etymologies 3–4"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fi/fine.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 425,
+    "word": "street",
+    "cores": [
+      "人々が行き交う街の道"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/st/street.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 426,
+    "word": "contact",
+    "cores": [
+      "離れたもの同士が触れ合う"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/co/contact.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 427,
+    "word": "particularly",
+    "cores": [
+      "個別の対象を特に取り上げる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pa/particularly.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 428,
+    "word": "wife",
+    "cores": [
+      "婚姻関係にある女性"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/w/wi/wife.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  }
+]

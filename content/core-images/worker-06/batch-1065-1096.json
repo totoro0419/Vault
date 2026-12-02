@@ -1,0 +1,370 @@
+[
+  {
+    "section": "main",
+    "id": 1065,
+    "word": "region",
+    "cores": [
+      "ひとまとまりとして区切られる広がり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/region.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1066,
+    "word": "proof",
+    "cores": [
+      "試して確かさ・耐性を示す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/proof.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1067,
+    "word": "warranty",
+    "cores": [
+      "約束された状態や履行を保証する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wa/warranty.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1068,
+    "word": "principle",
+    "cores": [
+      "物事の成り立ちや判断を支える根本"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/principle.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1069,
+    "word": "origin",
+    "cores": [
+      "物事が生じ始めるところ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/or/origin.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1070,
+    "word": "setting",
+    "cores": [
+      "物事を特定の位置・状態に据えること"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/se/setting.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1071,
+    "word": "mission",
+    "cores": [
+      "目的を果たすために送り出される任務"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mi/mission.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1072,
+    "word": "project",
+    "cores": [
+      "前方・外部へ向けて投げ出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/project.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1073,
+    "word": "monument",
+    "cores": [
+      "記憶や基準を後世に残す目印"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mo/monument.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1074,
+    "word": "revolution",
+    "cores": [
+      "回って一巡し、状態が大きく転換する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/revolution.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1075,
+    "word": "contract",
+    "cores": [
+      "互いに引き寄せて一つに結ぶ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/contract.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1076,
+    "word": "infrastructure",
+    "cores": [
+      "全体の機能を下から支える基盤"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/infrastructure.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1077,
+    "word": "negotiate",
+    "cores": [
+      "相手や障害に働きかけて物事を取り決め・切り抜ける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/ne/negotiate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1078,
+    "word": "cooperate",
+    "cores": [
+      "共通の目的に向けて共に働く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/cooperate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1079,
+    "word": "restore",
+    "cores": [
+      "元の状態や持ち主に戻す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/restore.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1080,
+    "word": "found",
+    "cores": [
+      "探して見つけた・得た",
+      "土台を据えて立ち上げる",
+      "材料を溶かして型に成形する",
+      "櫛職人用の薄いやすり"
+    ],
+    "core_identifiers": [
+      "find の過去・過去分詞",
+      "Latin fundare",
+      "Latin fundere",
+      "語源記載なし"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/found.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1081,
+    "word": "conservative",
+    "cores": [
+      "既存のものを保ち変化や損失を抑える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/conservative.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1082,
+    "word": "affair",
+    "cores": [
+      "取り扱うべき事柄・出来事"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/af/affair.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1083,
+    "word": "agency",
+    "cores": [
+      "自ら、または他者に代わって働きかける力・機関"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ag/agency.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1084,
+    "word": "council",
+    "cores": [
+      "協議して判断する集まり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/council.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1085,
+    "word": "kingdom",
+    "cores": [
+      "ある存在が支配的な領域"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/k/ki/kingdom.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1086,
+    "word": "republic",
+    "cores": [
+      "公共のものとして統治される国家"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/republic.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1087,
+    "word": "empire",
+    "cores": [
+      "広い領域を一つの権力の下に置く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/em/empire.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1088,
+    "word": "aid",
+    "cores": [
+      "必要な力を補って助ける"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ai/aid.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1089,
+    "word": "reform",
+    "cores": [
+      "形を改めてよりよい状態にする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/reform.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1090,
+    "word": "minister",
+    "cores": [
+      "委ねられた役目を果たし人に仕える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mi/minister.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1091,
+    "word": "parliament",
+    "cores": [
+      "重要事項を話し合う集まり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pa/parliament.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1092,
+    "word": "territory",
+    "cores": [
+      "一定の支配・活動が及ぶ範囲"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/te/territory.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1093,
+    "word": "poll",
+    "cores": [
+      "一人ずつ頭を数え・頭部を扱う",
+      "ペットのオウム",
+      "普通学位のみを目指す学生"
+    ],
+    "core_identifiers": [
+      "Middle English pol",
+      "Polly の短縮とされる",
+      "Greek polloi"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/poll.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1094,
+    "word": "fortune",
+    "cores": [
+      "偶然や運命によって巡ってくるもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/fortune.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1095,
+    "word": "property",
+    "cores": [
+      "あるものに固有に属するもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/property.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1096,
+    "word": "fund",
+    "cores": [
+      "必要に応じて取り出せる蓄え"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fu/fund.html"
+    ]
+  }
+]

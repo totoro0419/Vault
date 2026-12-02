@@ -1,0 +1,223 @@
+[
+  {
+    "section": "main",
+    "id": 1581,
+    "word": "heir",
+    "cores": [
+      "他者の地位や財産を受け継ぐ者"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/heir.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/h/he.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1582,
+    "word": "folk",
+    "cores": [
+      "共通の暮らしやつながりを持つ人々"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/folk.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/f/fo.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1583,
+    "word": "peer",
+    "cores": [
+      "目を凝らして見ようとする",
+      "同じ水準に並ぶ存在",
+      "排尿する人（口語）"
+    ],
+    "core_identifiers": [
+      "Middle English peren",
+      "Latin par",
+      "pee + -er"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pe/peer.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pe.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1584,
+    "word": "recipient",
+    "cores": [
+      "何かを受け取る側"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/recipient.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1585,
+    "word": "navigate",
+    "cores": [
+      "進むべき道筋を見定めて進む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/na/navigate.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/n/na.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1586,
+    "word": "flee",
+    "cores": [
+      "危険やその場から急いで離れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fl/flee.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/f/fl.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1587,
+    "word": "retreat",
+    "cores": [
+      "前の位置から引き下がる",
+      "再び処置する"
+    ],
+    "core_identifiers": [
+      "Latin retractus",
+      "re- + treat"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/retreat.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/r/re.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1588,
+    "word": "crawl",
+    "cores": [
+      "低い姿勢で少しずつ進む",
+      "魚などを囲う柵"
+    ],
+    "core_identifiers": [
+      "Old Norse krafla",
+      "enclosure"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cr/crawl.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/cr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1589,
+    "word": "hover",
+    "cores": [
+      "ある位置の近くに浮かぶように留まる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/ho/hover.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/h/ho.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1590,
+    "word": "drift",
+    "cores": [
+      "何らかの力に押されて一定方向へ移る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/dr/drift.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/dr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1591,
+    "word": "alter",
+    "cores": [
+      "元とは別の状態に変える",
+      "別の自己・人格"
+    ],
+    "core_identifiers": [
+      "Latin alterare",
+      "alter ego"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/al/alter.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/a/al.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1592,
+    "word": "convert",
+    "cores": [
+      "別の形や用途へ転換する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/convert.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1593,
+    "word": "overtake",
+    "cores": [
+      "追いついて相手を越える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/ov/overtake.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/o/ov.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1594,
+    "word": "dispatch",
+    "cores": [
+      "対象を速やかに送り出し処理する"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/dispatch",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/di.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1595,
+    "word": "shrink",
+    "cores": [
+      "縮んで小さくなる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sh/shrink.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/sh.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1596,
+    "word": "wither",
+    "cores": [
+      "水分や活力を失いしぼむ",
+      "四足動物の肩甲部",
+      "逆らう・対抗する"
+    ],
+    "core_identifiers": [
+      "wither (dry up)",
+      "withers",
+      "Old English wiþer"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wi/wither.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/w/wi.json"
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "section": "main",
+    "id": 1098,
+    "word": "labor",
+    "cores": [
+      "負担に抗して力を尽くすこと"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/labour#English",
+      "https://kaikki.org/dictionary/English/meaning/l/la/labour.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/l/la.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1108,
+    "word": "element",
+    "cores": [
+      "全体を成り立たせる基本の一部分"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/element#English",
+      "https://kaikki.org/dictionary/English/meaning/e/el/element.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/e/el.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1112,
+    "word": "unite",
+    "cores": [
+      "別々のものが一つにまとまる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/unite#English",
+      "https://kaikki.org/dictionary/English/meaning/u/un/unite.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/u/un.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1123,
+    "word": "triumph",
+    "cores": [
+      "困難を乗り越えた輝かしい成功"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/triumph#English",
+      "https://kaikki.org/dictionary/English/meaning/t/tr/triumph.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/t/tr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1124,
+    "word": "military",
+    "cores": [
+      "軍隊とその活動に関わるもの"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/military#English",
+      "https://kaikki.org/dictionary/English/meaning/m/mi/military.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/m/mi.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1125,
+    "word": "strategy",
+    "cores": [
+      "目標達成に向けた全体の方針"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/strategy#English",
+      "https://kaikki.org/dictionary/English/meaning/s/st/strategy.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/s/st.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1126,
+    "word": "conquer",
+    "cores": [
+      "立ちはだかるものを克服して手中に収める"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/conquer#English",
+      "https://kaikki.org/dictionary/English/meaning/c/co/conquer.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  }
+]

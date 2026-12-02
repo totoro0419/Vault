@@ -1,0 +1,143 @@
+[
+  {
+    "section": "main",
+    "id": 636,
+    "word": "bury",
+    "cores": [
+      "覆いの下に隠す",
+      "自治の区画"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/bury#English"
+    ],
+    "core_disambiguation": [
+      "埋める系",
+      "borough 系"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 637,
+    "word": "perform",
+    "cores": [
+      "求められた働きを実際に果たす"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/perform#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 638,
+    "word": "adopt",
+    "cores": [
+      "選んで自分のものとして受け入れる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/adopt#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 639,
+    "word": "escape",
+    "cores": [
+      "拘束や枠から抜け出す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/escape#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 640,
+    "word": "scatter",
+    "cores": [
+      "ばらばらに散らす"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/scatter#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 641,
+    "word": "fold",
+    "cores": [
+      "折り重ねてたたむ",
+      "囲いの中にまとめる",
+      "大地"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/fold#English"
+    ],
+    "core_disambiguation": [
+      "折り曲げ系",
+      "家畜の囲い系",
+      "古英語 folde 系"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 642,
+    "word": "hang",
+    "cores": [
+      "支点からぶら下がったままになる",
+      "加工ハム",
+      "ハングという楽器",
+      "わずかな関心"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/hang#English"
+    ],
+    "core_disambiguation": [
+      "懸垂系",
+      "ham のアイルランド俗語",
+      "楽器名 Hang",
+      "dang の変形"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 643,
+    "word": "release",
+    "cores": [
+      "つかんでいたものを解き放つ",
+      "改めて貸し出す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/release#English"
+    ],
+    "core_disambiguation": [
+      "解放系",
+      "re- + lease"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 644,
+    "word": "strike",
+    "cores": [
+      "勢いよく触れて変化を起こす"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/strike#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 645,
+    "word": "beat",
+    "cores": [
+      "打ちつけて動きや結果を生む",
+      "ビート世代の人や文化"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/beat#English"
+    ],
+    "core_disambiguation": [
+      "打撃・拍動系",
+      "beatnik・Beat Generation の短縮"
+    ]
+  }
+]

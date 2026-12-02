@@ -1,0 +1,210 @@
+[
+  {
+    "section": "main",
+    "id": 1645,
+    "word": "browse",
+    "cores": [
+      "あちこちを見て少しずつ取り入れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/br/browse.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/b/br.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1646,
+    "word": "manipulate",
+    "cores": [
+      "手元で扱い意図した方向に動かす"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/manipulate.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/m/ma.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1647,
+    "word": "implement",
+    "cores": [
+      "目的を実現するために手段を働かせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/im/implement.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/i/im.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1648,
+    "word": "execute",
+    "cores": [
+      "定められたことを実行し遂げる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/execute.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/ex.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1649,
+    "word": "host",
+    "cores": [
+      "他者を受け入れ活動の場を提供する",
+      "大勢の集まり",
+      "聖餐のパン"
+    ],
+    "core_identifiers": [
+      "Latin hospes",
+      "Latin hostis",
+      "Latin hostia"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/ho/host.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/h/ho.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1650,
+    "word": "mount",
+    "cores": [
+      "高い位置へ上がる・載せる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mo/mount.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/m/mo.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1651,
+    "word": "discharge",
+    "cores": [
+      "負荷や拘束を取り除いて外へ放つ"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/discharge",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/di.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1652,
+    "word": "drain",
+    "cores": [
+      "中身を外へ流して減らす"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/dr/drain.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/dr.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1653,
+    "word": "soak",
+    "cores": [
+      "内部まで十分に染み込ませる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/so/soak.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/so.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1654,
+    "word": "dip",
+    "cores": [
+      "下へ沈み込む",
+      "愚かな人（口語）",
+      "機器に依存しない画面上の長さの単位",
+      "外交官（口語略称）"
+    ],
+    "core_identifiers": [
+      "Old English dyppan",
+      "informal noun",
+      "device-independent pixel",
+      "diplomat"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/dip.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/di.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1655,
+    "word": "suspend",
+    "cores": [
+      "宙に吊るしたまま進行を止める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/suspend.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/su.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1656,
+    "word": "extract",
+    "cores": [
+      "全体の中から必要なものを引き出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/extract.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/ex.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1657,
+    "word": "slap",
+    "cores": [
+      "ぱっと勢いよく接触させる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sl/slap.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/sl.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1658,
+    "word": "embrace",
+    "cores": [
+      "腕で包むように受け入れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/em/embrace.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/em.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1659,
+    "word": "embark",
+    "cores": [
+      "船に乗るように新しい道へ踏み出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/em/embark.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/e/em.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1660,
+    "word": "intervene",
+    "cores": [
+      "二者や出来事の間に入り込む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/intervene.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/i/in.json"
+    ]
+  }
+]

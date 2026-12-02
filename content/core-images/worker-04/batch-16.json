@@ -1,0 +1,57 @@
+[
+  {
+    "section": "main",
+    "id": 195,
+    "word": "compare",
+    "cores": [
+      "同じ尺度に並べて照らし合わせる"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=compare"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 216,
+    "word": "reflect",
+    "cores": [
+      "受けたものを折り返して映す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=reflect"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 227,
+    "word": "alone",
+    "cores": [
+      "他から切り離された一つだけの存在"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=alone"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 251,
+    "word": "terrible",
+    "cores": [
+      "恐怖を覚えるほど甚だしい"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=terrible"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 252,
+    "word": "awful",
+    "cores": [
+      "圧倒されるほど甚だしい"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=awful"
+    ]
+  }
+]

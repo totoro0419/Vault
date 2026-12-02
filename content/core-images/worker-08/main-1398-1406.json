@@ -1,0 +1,109 @@
+[
+  {
+    "section": "main",
+    "id": 1398,
+    "word": "thus",
+    "cores": [
+      "こういう形で（その成り行きとして）",
+      "香として焚く針葉樹の樹脂"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/thus",
+      "https://en.wiktionary.org/wiki/thuris"
+    ],
+    "core_identifiers": [
+      "adverb: Old English þus",
+      "noun: alternative form of thuris, Greek θύος"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1399,
+    "word": "afterward(s)",
+    "cores": [
+      "基準となる出来事より後の時点"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/afterward",
+      "https://en.wiktionary.org/wiki/afterwards"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1400,
+    "word": "on behalf of ～",
+    "cores": [
+      "～の側に立って行動する"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/on_behalf_of",
+      "https://en.wiktionary.org/wiki/behalf"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1401,
+    "word": "assert",
+    "cores": [
+      "主張や権限を確かなものとして打ち出す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/assert"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1402,
+    "word": "defy",
+    "cores": [
+      "従うことを拒んで立ち向かう"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/defy"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1403,
+    "word": "condemn",
+    "cores": [
+      "対象に不利な判断を下す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/condemn"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1404,
+    "word": "cite",
+    "cores": [
+      "人や言葉・事実を名指しして呼び出す"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/cite"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1405,
+    "word": "illustrate",
+    "cores": [
+      "光を当てて見える形にする"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/illustrate"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1406,
+    "word": "refute",
+    "cores": [
+      "主張を誤りとして退ける"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/refute"
+    ]
+  }
+]

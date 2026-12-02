@@ -1,0 +1,446 @@
+[
+  {
+    "section": "basic",
+    "id": 429,
+    "word": "sport",
+    "cores": [
+      "遊びとして興じたり腕を競ったりする"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sp/sport.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 430,
+    "word": "response",
+    "cores": [
+      "働きかけに応じて返すもの"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/r/re/response.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 431,
+    "word": "voice",
+    "cores": [
+      "声として外に表す"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/v/vo/voice.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 432,
+    "word": "piece",
+    "cores": [
+      "全体から分けられる一まとまり"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pi/piece.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 433,
+    "word": "finish",
+    "cores": [
+      "終点まで進めて仕上げる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fi/finish.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 434,
+    "word": "president",
+    "cores": [
+      "人々の前に座り統括する者",
+      "先例"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2 (precedent)"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pr/president.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 435,
+    "word": "fire",
+    "cores": [
+      "炎のようにエネルギーを放つ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fi/fire.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 436,
+    "word": "court",
+    "cores": [
+      "囲われた場に人や関心が集まる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/co/court.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 437,
+    "word": "police",
+    "cores": [
+      "共同体の秩序を保つ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/po/police.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 438,
+    "word": "store",
+    "cores": [
+      "必要なときのために蓄える"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/st/store.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 439,
+    "word": "poor",
+    "cores": [
+      "必要なものや質が足りない"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/po/poor.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 440,
+    "word": "laugh",
+    "cores": [
+      "おかしさを笑いに表す"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/l/la/laugh.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 441,
+    "word": "arm",
+    "cores": [
+      "本体から伸びて働く腕",
+      "貧しく恵まれない",
+      "働くための装備を備える"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2",
+      "etymology 3"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ar/arm.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 442,
+    "word": "heart",
+    "cores": [
+      "生命や感情を支える中心"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/h/he/heart.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 443,
+    "word": "source",
+    "cores": [
+      "物事が湧き出てくる起点"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/so/source.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 444,
+    "word": "employee",
+    "cores": [
+      "雇われて労働を提供する人"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/em/employee.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 445,
+    "word": "simply",
+    "cores": [
+      "余分なものを加えずそのまま"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/si/simply.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 446,
+    "word": "bank",
+    "cores": [
+      "資産や物を預かり蓄える場",
+      "盛り上がった縁や斜面",
+      "横に並ぶ一列の台"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2",
+      "etymologies 3–4"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/b/ba/bank.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 447,
+    "word": "fast",
+    "cores": [
+      "力を緩めずしっかり保つ・進む"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fa/fast.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 448,
+    "word": "attack",
+    "cores": [
+      "対象に向けて勢いよく働きかける"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/at/attack.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 449,
+    "word": "foreign",
+    "cores": [
+      "自分の属する範囲の外から来る"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fo/foreign.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 450,
+    "word": "surprise",
+    "cores": [
+      "予想の外から不意に訪れる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/su/surprise.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 451,
+    "word": "pretty",
+    "cores": [
+      "巧みに整い好ましく感じられる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pr/pretty.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 452,
+    "word": "drop",
+    "cores": [
+      "支えから離れて下へ落ちる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/dr/drop.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 453,
+    "word": "recent",
+    "cores": [
+      "今から時間的に近い過去のもの"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/r/re/recent.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 454,
+    "word": "campaign",
+    "cores": [
+      "目標に向けて一定期間展開する活動"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/ca/campaign.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 455,
+    "word": "private",
+    "cores": [
+      "公の領域から切り離された個人の領域"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pr/private.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 456,
+    "word": "everyone",
+    "cores": [
+      "一人も残さずすべての人"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/ev/everyone.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 457,
+    "word": "forget",
+    "cores": [
+      "意識や記憶から取り落とす"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fo/forget.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 458,
+    "word": "page",
+    "cores": [
+      "情報を載せる一枚・一区画",
+      "人に仕え用を取り次ぐ者"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pa/page.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  }
+]

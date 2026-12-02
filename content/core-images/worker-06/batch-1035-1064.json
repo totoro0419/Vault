@@ -1,0 +1,362 @@
+[
+  {
+    "section": "main",
+    "id": 1035,
+    "word": "physician",
+    "cores": [
+      "人体の病気を診断し治療する専門家"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/ph/physician.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1036,
+    "word": "disorder",
+    "cores": [
+      "本来の秩序や正常な働きが乱れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/disorder.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1037,
+    "word": "pregnant",
+    "cores": [
+      "新たに生まれるものを内に宿す",
+      "強く迫るほど明白な"
+    ],
+    "core_identifiers": [
+      "Latin praegnans",
+      "Latin premere"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/pregnant.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1038,
+    "word": "clinical",
+    "cores": [
+      "実際の診療に即して客観的かつ精密に扱う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cl/clinical.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1039,
+    "word": "heal",
+    "cores": [
+      "損なわれた状態を元の健全な状態に戻す",
+      "覆い隠す"
+    ],
+    "core_identifiers": [
+      "Old English hælan",
+      "hele の異形"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/heal.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1040,
+    "word": "infect",
+    "cores": [
+      "外から入り込んだものが内部に広がり作用する",
+      "まだ完了していない"
+    ],
+    "core_identifiers": [
+      "Latin inficio",
+      "Latin infectus (in- + factus)"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/infect.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1041,
+    "word": "ankle",
+    "cores": [
+      "足と脚をつなぐ関節"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/an/ankle.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1042,
+    "word": "thumb",
+    "cores": [
+      "手の短く太い指で扱う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/th/thumb.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1043,
+    "word": "forehead",
+    "cores": [
+      "頭・顔の正面上部"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fo/forehead.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1044,
+    "word": "chin",
+    "cores": [
+      "顔の下端の突き出た部分",
+      "チンチラ"
+    ],
+    "core_identifiers": [
+      "Old English cinn",
+      "chinchilla の短縮"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ch/chin.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1045,
+    "word": "chest",
+    "cores": [
+      "大切なものを内部に収める箱状の部分",
+      "争い・対立"
+    ],
+    "core_identifiers": [
+      "Latin cista",
+      "Old English ceast"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ch/chest.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1046,
+    "word": "breast",
+    "cores": [
+      "胸を中心とする前面"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/br/breast.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1047,
+    "word": "lung",
+    "cores": [
+      "呼吸を担うもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/lu/lung.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1048,
+    "word": "organ",
+    "cores": [
+      "特定の働きを担う器官・機構"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/or/organ.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1049,
+    "word": "vision",
+    "cores": [
+      "目や心に映る像"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/vi/vision.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1050,
+    "word": "skeleton",
+    "cores": [
+      "余分なものを除いた構造の骨組み"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sk/skeleton.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1051,
+    "word": "sensation",
+    "cores": [
+      "感覚を刺激して生じる反応"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/se/sensation.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1052,
+    "word": "code",
+    "cores": [
+      "情報や行動を一定の規則・記号で表す体系",
+      "cod の異形"
+    ],
+    "core_identifiers": [
+      "Latin codex",
+      "cod の異形"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/code.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1053,
+    "word": "agenda",
+    "cores": [
+      "取り組むべき事柄をまとめた計画"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ag/agenda.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1054,
+    "word": "liberty",
+    "cores": [
+      "拘束なく自由に行動できる状態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/li/liberty.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1055,
+    "word": "committee",
+    "cores": [
+      "特定の任務を委ねられた人・集団"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/committee.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1056,
+    "word": "humanity",
+    "cores": [
+      "人間全体と人間らしさ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/hu/humanity.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1057,
+    "word": "mankind",
+    "cores": [
+      "人間という種の全体"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/ma/mankind.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1058,
+    "word": "authority",
+    "cores": [
+      "判断や命令を正当なものとして通す力"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/au/authority.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1059,
+    "word": "justice",
+    "cores": [
+      "正当な基準に沿って公平に扱うこと"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/j/ju/justice.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1060,
+    "word": "insurance",
+    "cores": [
+      "不確かな損失に備える保障"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/insurance.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1061,
+    "word": "hardship",
+    "cores": [
+      "容易には乗り越えられない負担"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/ha/hardship.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1062,
+    "word": "poverty",
+    "cores": [
+      "必要なものが乏しい状態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/poverty.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1063,
+    "word": "chaos",
+    "cores": [
+      "秩序や予測可能性が失われた状態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ch/chaos.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1064,
+    "word": "isolation",
+    "cores": [
+      "周囲とのつながりを断ち分離する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/is/isolation.html"
+    ]
+  }
+]
