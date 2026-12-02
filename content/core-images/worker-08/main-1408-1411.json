@@ -1,0 +1,46 @@
+[
+  {
+    "section": "main",
+    "id": 1408,
+    "word": "articulate",
+    "cores": [
+      "区切りを明確にしてつなぐ"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/articulate"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1409,
+    "word": "version",
+    "cores": [
+      "向きや形を変えた一つの姿"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/version"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1410,
+    "word": "advocate",
+    "cores": [
+      "対象のために声を上げ、判断を求める"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/advocate"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1411,
+    "word": "breakthrough",
+    "cores": [
+      "行く手を阻む壁を突き抜ける"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/breakthrough"
+    ]
+  }
+]
