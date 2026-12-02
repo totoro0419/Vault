@@ -1,0 +1,408 @@
+[
+  {
+    "section": "main",
+    "id": 69,
+    "word": "ancestor",
+    "cores": [
+      "後に続くものより先に存在した源"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/an/ancestor.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 70,
+    "word": "population",
+    "cores": [
+      "ある範囲に属する個体の総体"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/population.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 71,
+    "word": "native",
+    "cores": [
+      "その土地や仕組みにもともと属する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/na/native.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 72,
+    "word": "abroad",
+    "cores": [
+      "いつもの範囲を出て広く外へ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ab/abroad.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 73,
+    "word": "local",
+    "cores": [
+      "特定の場所や限られた範囲に属する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/lo/local.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 74,
+    "word": "survey",
+    "cores": [
+      "全体を見渡して実態を調べる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/survey.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 75,
+    "word": "value",
+    "cores": [
+      "対象が持つ価値や重要さを見定める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/va/value.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 76,
+    "word": "treasure",
+    "cores": [
+      "大切なものとして蓄え守る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/treasure.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 77,
+    "word": "fashion",
+    "cores": [
+      "一定の様式や形に作り上げる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/fashion.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 78,
+    "word": "public",
+    "cores": [
+      "特定の個人に限らず広く開かれている"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pu/public.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 79,
+    "word": "evidence",
+    "cores": [
+      "事実を明らかにする根拠"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ev/evidence.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 80,
+    "word": "vote",
+    "cores": [
+      "自らの意思を正式に表明する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/vo/vote.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 81,
+    "word": "government",
+    "cores": [
+      "集団や仕組みを統治・管理する機構"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/go/government.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 82,
+    "word": "nation",
+    "cores": [
+      "共通の背景を持つ人々のまとまり",
+      "強調を表す省略語"
+    ],
+    "core_identifiers": [
+      "Latin nātiō",
+      "damnation/tarnation の略"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/na/nation.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 83,
+    "word": "capital",
+    "cores": [
+      "全体の頭となる主要なもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/ca/capital.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 84,
+    "word": "state",
+    "cores": [
+      "ある時点で成り立っている状態を確定する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/st/state.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 85,
+    "word": "political",
+    "cores": [
+      "集団内の権力や統治に関わる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/po/political.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 86,
+    "word": "price",
+    "cores": [
+      "何かを得るための対価"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pr/price.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 87,
+    "word": "sum",
+    "cores": [
+      "すべてを合わせた総体",
+      "中央アジアの貨幣単位",
+      "some/something の発音表記",
+      "モンゴルなどの行政区画"
+    ],
+    "core_identifiers": [
+      "Latin summa",
+      "som",
+      "some/something",
+      "Mongolian sum"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/sum.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 88,
+    "word": "budget",
+    "cores": [
+      "限られた資源を用途ごとに配分する計画"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/bu/budget.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 89,
+    "word": "fee",
+    "cores": [
+      "権利やサービスと引き換えに支払うもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fe/fee.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 90,
+    "word": "fare",
+    "cores": [
+      "旅や生活を進めていく"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/fare.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 91,
+    "word": "bill",
+    "cores": [
+      "内容や金額を記した文書",
+      "突き出したくちばし状の部分",
+      "鉤状の刃物",
+      "鳥の鳴き声",
+      "build の発音表記"
+    ],
+    "core_identifiers": [
+      "Medieval Latin bulla",
+      "Old English bile",
+      "Old English bil",
+      "擬音",
+      "build"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/bi/bill.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 92,
+    "word": "trade",
+    "cores": [
+      "一定の仕事や取引の道筋をたどる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/trade.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 93,
+    "word": "wealth",
+    "cores": [
+      "価値あるものが豊かにある状態"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/we/wealth.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 94,
+    "word": "economy",
+    "cores": [
+      "限られた資源を配分して運営する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ec/economy.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 95,
+    "word": "cost",
+    "cores": [
+      "何かのために負担する代償",
+      "選び得るやり方や性質",
+      "側面や肋骨"
+    ],
+    "core_identifiers": [
+      "Latin cōnstō",
+      "Old Norse kostr",
+      "Latin costa"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/cost.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 96,
+    "word": "company",
+    "cores": [
+      "一緒に活動する仲間の集まり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/company.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 97,
+    "word": "task",
+    "cores": [
+      "引き受けて果たすべき仕事",
+      "taisch の異形"
+    ],
+    "core_identifiers": [
+      "Medieval Latin tasca",
+      "taisch"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/ta/task.html"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 98,
+    "word": "earn",
+    "cores": [
+      "働きや功績によって得る",
+      "液体が凝固する",
+      "強く願い恋しがる",
+      "erne の異形"
+    ],
+    "core_identifiers": [
+      "Old English earnian",
+      "rinnan 系の可能性",
+      "yearn の異形",
+      "erne"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ea/earn.html"
+    ],
+    "source_status": "reviewed"
+  }
+]
