@@ -1,4 +1,4 @@
-# Vault 出典・根拠・著作権基準 v1.0-rc1
+# Vault 出典・根拠・著作権基準 v1.0-rc2
 ## 資料の役割と優先度
 - D: Cambridge Dictionary（https://dictionary.cambridge.org/dictionary/english/）、Oxford Advanced Learner's Dictionary（https://www.oxfordlearnersdictionaries.com/）、Longman（https://www.ldoceonline.com/）、Merriam-Webster（https://www.merriam-webster.com/）。語義・品詞・活用・IPA・構文・使用域は学習辞書を優先。米英差は対象地域の辞書で照合。
 - G: Cambridge English Grammar Today（https://dictionary.cambridge.org/grammar/british-grammar/）。文型・機能語・誤用の確認。記述文法も必要に応じ利用。
@@ -20,3 +20,6 @@
 ## v1.0-rc1 実際の取得障害への対処
 2026-12-02、Cambridgeの一部直接取得でHTTP 403を確認。代わりにMerriam-Websterの本文を取得し、Word History欄を参照した。検索抜粋のみは本文確認に昇格させない。情報不足のある語は未確認のまま記録する。information、I の語史は Etymonline の検索抜粋で確認した段階。I のMerriam-Webster本文は未取得。Cambridgeの文法・IPAの検索抜粋は限定的な補助に使用。個別語義・IPA・自然さの網羅的な照合は独立レビューで別途行う。
 ソース記録には (1) URL (2) 取得日 (3) 本文/特定欄/抜粋/未取得 (4) 対象の主張 (5) 残る不確実性を残す。同じURLを複数語で利用する場合も確認範囲を個別に示す。未確認を自動合格にしない。
+
+## 全面再制作の出典管理
+旧試作の出典記録は履歴に保持。新たな主張まで確認済みとは扱わない。検索結果の抜粋は対象主張だけの限定証拠とし、リンクだけでは確認済みとしない。歴史的説明を現代の理解に接続する際は、説明モデルと史実を区別する。語史が不確かな場合は明示する。今回の再取得検査と限定出典照合の範囲はPILOT30-REVIEW.mdを参照。
