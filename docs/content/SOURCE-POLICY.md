@@ -1,4 +1,7 @@
 # Vault 出典・根拠・著作権基準 v1.0-rc2
+
+> **2026-12-02 最新方針：** [教材設計思想・掲載形式](DESIGN-PHILOSOPHY.md) を優先する。採用した辞書の見出し全体を確認し、低頻度を含む全語義・下位語義・用法の対応表を作る。独自の概念構造と例文を作成するため、辞書の定義・順序・例文の転載を求めるものではない。既存の出典・権利基準は維持する。
+
 ## 資料の役割と優先度
 - D: Cambridge Dictionary（https://dictionary.cambridge.org/dictionary/english/）、Oxford Advanced Learner's Dictionary（https://www.oxfordlearnersdictionaries.com/）、Longman（https://www.ldoceonline.com/）、Merriam-Webster（https://www.merriam-webster.com/）。語義・品詞・活用・IPA・構文・使用域は学習辞書を優先。米英差は対象地域の辞書で照合。
 - G: Cambridge English Grammar Today（https://dictionary.cambridge.org/grammar/british-grammar/）。文型・機能語・誤用の確認。記述文法も必要に応じ利用。
