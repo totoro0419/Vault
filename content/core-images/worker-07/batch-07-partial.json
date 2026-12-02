@@ -1,0 +1,86 @@
+[
+  {
+    "section": "main",
+    "id": 1155,
+    "word": "confirm",
+    "cores": [
+      "不確かなものを確かな状態にする"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/confirm.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1204,
+    "word": "concept",
+    "cores": [
+      "個々の事象を頭の中でひとまとまりに捉えたもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/concept.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1290,
+    "word": "conventional",
+    "cores": [
+      "一般に定着した取り決めや方式に沿う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/conventional.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1293,
+    "word": "contrary",
+    "cores": [
+      "基準となるものに逆らう向き"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/contrary.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1348,
+    "word": "context",
+    "cores": [
+      "対象を取り巻いて一体をなすつながり"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/context.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1350,
+    "word": "command",
+    "cores": [
+      "自らの意志どおりに対象を動かせる支配力"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/command.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1378,
+    "word": "consequence",
+    "cores": [
+      "ある原因に続いて生じる影響"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/consequence.html",
+      "https://github.com/mhollingshead/open-dictionary/blob/main/api/c/co.json"
+    ]
+  }
+]
