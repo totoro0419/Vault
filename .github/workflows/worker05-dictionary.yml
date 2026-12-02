@@ -1,0 +1,56 @@
+name: Worker 05 dictionary source extraction
+on:
+  push:
+    branches: [content/core-images-worker-05]
+    paths: ['.github/workflows/worker05-dictionary.yml']
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve English entries
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, time, urllib.request, urllib.parse
+          words=pathlib.Path('data/wordlist.txt').read_text().splitlines()[505:794]
+          root=pathlib.Path('content/core-images/worker-05/source')
+          root.mkdir(parents=True, exist_ok=True)
+          for offset in range(0,len(words),20):
+              batch=words[offset:offset+20]
+              params={'action':'query','prop':'revisions','rvprop':'content','rvslots':'main','titles':'|'.join(batch),'format':'json','formatversion':'2','redirects':'1'}
+              url='https://en.wiktionary.org/w/api.php?'+urllib.parse.urlencode(params)
+              req=urllib.request.Request(url,headers={'User-Agent':'VaultVocabularyResearch/1.0 (https://github.com/totoro0419/Vault)'})
+              try:
+                  with urllib.request.urlopen(req,timeout=45) as r:
+                      payload=json.load(r)
+                  pages={p['title']:p for p in payload['query']['pages']}
+                  redirects={p['from']:p['to'] for p in payload['query'].get('redirects',[])}
+                  entries=[]
+                  for i,w in enumerate(batch,506+offset):
+                      p=pages.get(redirects.get(w,w),{})
+                      raw=p.get('revisions',[{}])[0].get('slots',{}).get('main',{}).get('content','')
+                      english=re.search(r'(?ms)^==English==\s*\n(.*?)(?=^==[^=\n]+==\s*$|\Z)',raw)
+                      lines=[]
+                      if english:
+                          mode=''
+                          for line in english.group(1).splitlines():
+                              if re.match(r'^={3,}[^=]+={3,}\s*$',line):
+                                  mode=line.strip('= ').strip()
+                                  if mode.startswith('Etymology') or mode in ('Noun','Verb','Adjective','Adverb','Pronoun','Preposition','Conjunction','Interjection','Determiner','Proper noun','Numeral','Particle','Article','Prefix','Suffix','Phrase','Idiom','Symbol','Letter'):
+                                      lines.append(line)
+                              elif re.match(r'^#+\s',line) or (mode.startswith('Etymology') and line.strip() and not line.startswith(('[[Category','{{root','{{PIE root'))):
+                                  lines.append(line)
+                      entries.append({'id':i,'word':w,'revision':p.get('revisions',[{}])[0].get('revid'),'english':lines,'error':None if lines else 'English entry unavailable'})
+                  (root/f'{506+offset:04d}-{505+offset+len(batch):04d}.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2))
+              except Exception as e:
+                  (root/f'{506+offset:04d}-{505+offset+len(batch):04d}.error.json').write_text(json.dumps({'words':batch,'error':str(e)},ensure_ascii=False))
+              time.sleep(1)
+          PY
+      - name: Save extracted data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/core-images/worker-05/source
+          git commit -m 'content: extract worker 05 dictionary source' && git push
