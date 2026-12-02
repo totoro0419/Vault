@@ -1,0 +1,365 @@
+[
+  {
+    "section": "main",
+    "id": 885,
+    "word": "nap",
+    "cores": [
+      "短時間眠って休む",
+      "布などの表面の細かな毛羽",
+      "Napoleon に由来する競技用語",
+      "つまんで捕らえる",
+      "ソースで表面を覆う",
+      "小さな椀・杯"
+    ],
+    "core_identifiers": [
+      "1–2: Old English hnappian",
+      "3: Middle Dutch noppe",
+      "4: Napoleon",
+      "5: Old Swedish nappa (probable)",
+      "6: French napper",
+      "7: Old English hnæpp"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/na/nap.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 886,
+    "word": "wake",
+    "cores": [
+      "眠りや休止から覚めて活動する",
+      "通り過ぎたものが後方に残す跡"
+    ],
+    "core_identifiers": [
+      "1–2: Old English wacan/wacian/wacu",
+      "3: Old Norse vǫk 系"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wa/wake.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 887,
+    "word": "vending machine",
+    "cores": [
+      "代金と引き換えに品物を自動で渡す装置"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/v/ve/vending%20machine.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 888,
+    "word": "grocery",
+    "cores": [
+      "日々の暮らしに必要な小売品"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gr/grocery.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 889,
+    "word": "appointment",
+    "cores": [
+      "役割・日時・取り決めを正式に定める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ap/appointment.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 890,
+    "word": "consult",
+    "cores": [
+      "判断のために意見や情報を参照する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/consult.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 891,
+    "word": "register",
+    "cores": [
+      "所定の位置に記録・対応させる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/r/re/register.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 892,
+    "word": "dye",
+    "cores": [
+      "物に色を染み込ませる",
+      "さいころ"
+    ],
+    "core_identifiers": [
+      "1–2: Old English dēag",
+      "3: die の古い綴り"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/dy/dye.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 893,
+    "word": "subscribe",
+    "cores": [
+      "署名などで同意・参加を表明する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/subscribe.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 894,
+    "word": "guarantee",
+    "cores": [
+      "結果や履行を確かなものとして請け負う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gu/guarantee.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 895,
+    "word": "wipe",
+    "cores": [
+      "表面をこすって拭い去る",
+      "タゲリ"
+    ],
+    "core_identifiers": [
+      "1,3: Old English wīpian / wipe out",
+      "2: Scandinavian vipa/vibe と比較"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/w/wi/wipe.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 896,
+    "word": "sweep",
+    "cores": [
+      "長いひと動きで広い範囲をなぞり払う"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sw/sweep.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 897,
+    "word": "transfer",
+    "cores": [
+      "ある場所・主体から別の場所・主体へ移す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/transfer.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 898,
+    "word": "divorce",
+    "cores": [
+      "結びついていたものを切り離す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/divorce.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 899,
+    "word": "fate",
+    "cores": [
+      "結果を不可避のものとして定める力"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/fate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 900,
+    "word": "destiny",
+    "cores": [
+      "いずれ行き着く先として定まったもの"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/de/destiny.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 901,
+    "word": "flavor",
+    "cores": [
+      "味や香りのように感じ取られる固有の性質"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fl/flavor.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 902,
+    "word": "perfume",
+    "cores": [
+      "心地よい香りを漂わせる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pe/perfume.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 903,
+    "word": "ingredient",
+    "cores": [
+      "全体の中に入って構成する要素"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/ingredient.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 904,
+    "word": "bitter",
+    "cores": [
+      "噛みつくように刺激がきつい",
+      "指定されたビット数を単位とする装置"
+    ],
+    "core_identifiers": [
+      "1: Old English bitter / bite",
+      "2: bit + -er"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/b/bi/bitter.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 905,
+    "word": "aisle",
+    "cores": [
+      "並んだものの間を通る細長い空間"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ai/aisle.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 906,
+    "word": "track",
+    "cores": [
+      "移動の道筋やそこに残る跡"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tr/track.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 907,
+    "word": "district",
+    "cores": [
+      "一定の境界で区切った区域"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/district.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 908,
+    "word": "facility",
+    "cores": [
+      "容易に行えること・そのための手段"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/facility.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 909,
+    "word": "height",
+    "cores": [
+      "基準から上方へ達した程度"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/h/he/height.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 910,
+    "word": "distant",
+    "cores": [
+      "距離や隔たりが大きい"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/distant.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 911,
+    "word": "locate",
+    "cores": [
+      "場所を定める・突き止める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/l/lo/locate.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 912,
+    "word": "occupy",
+    "cores": [
+      "場所や時間などを取って満たす"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/oc/occupy.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 913,
+    "word": "surround",
+    "cores": [
+      "四方から取り囲む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/su/surround.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 914,
+    "word": "classical",
+    "cores": [
+      "長く権威・規範とされる伝統的な型"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/cl/classical.html"
+    ]
+  }
+]
