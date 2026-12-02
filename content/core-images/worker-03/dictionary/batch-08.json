@@ -1,0 +1,4897 @@
+[
+  {
+    "section": "main",
+    "id": 99,
+    "word": "hurt",
+    "source": "https://kaikki.org/dictionary/English/meaning/h/hu/hurt.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English hurten, hirten, hertan (âto injure, scathe, knock togetherâ), from Old Northern French hurter (\"to ram into, strike, collide with\"; > Modern French heurter), perhaps from Frankish *hÅ«rt (âa battering ramâ), cognate with Welsh hwrdd (âramâ) and Cornish hordh (âramâ). Compare Proto-Germanic *hrÅ«tanÄ, *hreutanÄ (âto fall, beatâ), from Proto-Indo-European *krew- (âto fall, beat, smash, strike, breakâ); however, the earliest instances of the verb in Middle English are as old as those found in Old French, which leads to the possibility that the Middle English word may instead be a reflex of an unrecorded Old English *hyrtan, which later merged with the Old French verb. Germanic cognates include Dutch horten (âto push against, strikeâ), Middle Low German hurten (âto run at, collide withâ), Middle High German hurten (âto push, bump, attack, storm, invadeâ), Old Norse hrÃºtr (âbattering ramâ).\nAlternate etymology traces Old Northern French hurter rather to Old Norse hrÃºtr (âram (male sheep)â), lengthened-grade variant of hjÇ«rtr (âstagâ), from Proto-Germanic *herutuz, *herutaz (âhart, male deerâ), which would relate it to English hart (âmale deerâ). See hart.",
+        "senses": [
+          {
+            "glosses": [
+              "To cause (a person or animal) physical pain and/or injury."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To cause (somebody) emotional pain."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be painful."
+            ],
+            "tags": [
+              "intransitive",
+              "stative"
+            ]
+          },
+          {
+            "glosses": [
+              "To damage, harm, impair, undermine, impede."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English hurten, hirten, hertan (âto injure, scathe, knock togetherâ), from Old Northern French hurter (\"to ram into, strike, collide with\"; > Modern French heurter), perhaps from Frankish *hÅ«rt (âa battering ramâ), cognate with Welsh hwrdd (âramâ) and Cornish hordh (âramâ). Compare Proto-Germanic *hrÅ«tanÄ, *hreutanÄ (âto fall, beatâ), from Proto-Indo-European *krew- (âto fall, beat, smash, strike, breakâ); however, the earliest instances of the verb in Middle English are as old as those found in Old French, which leads to the possibility that the Middle English word may instead be a reflex of an unrecorded Old English *hyrtan, which later merged with the Old French verb. Germanic cognates include Dutch horten (âto push against, strikeâ), Middle Low German hurten (âto run at, collide withâ), Middle High German hurten (âto push, bump, attack, storm, invadeâ), Old Norse hrÃºtr (âbattering ramâ).\nAlternate etymology traces Old Northern French hurter rather to Old Norse hrÃºtr (âram (male sheep)â), lengthened-grade variant of hjÇ«rtr (âstagâ), from Proto-Germanic *herutuz, *herutaz (âhart, male deerâ), which would relate it to English hart (âmale deerâ). See hart.",
+        "senses": [
+          {
+            "glosses": [
+              "Wounded, physically injured."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Feeling physical or emotional pain."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English hurten, hirten, hertan (âto injure, scathe, knock togetherâ), from Old Northern French hurter (\"to ram into, strike, collide with\"; > Modern French heurter), perhaps from Frankish *hÅ«rt (âa battering ramâ), cognate with Welsh hwrdd (âramâ) and Cornish hordh (âramâ). Compare Proto-Germanic *hrÅ«tanÄ, *hreutanÄ (âto fall, beatâ), from Proto-Indo-European *krew- (âto fall, beat, smash, strike, breakâ); however, the earliest instances of the verb in Middle English are as old as those found in Old French, which leads to the possibility that the Middle English word may instead be a reflex of an unrecorded Old English *hyrtan, which later merged with the Old French verb. Germanic cognates include Dutch horten (âto push against, strikeâ), Middle Low German hurten (âto run at, collide withâ), Middle High German hurten (âto push, bump, attack, storm, invadeâ), Old Norse hrÃºtr (âbattering ramâ).\nAlternate etymology traces Old Northern French hurter rather to Old Norse hrÃºtr (âram (male sheep)â), lengthened-grade variant of hjÇ«rtr (âstagâ), from Proto-Germanic *herutuz, *herutaz (âhart, male deerâ), which would relate it to English hart (âmale deerâ). See hart.",
+        "senses": [
+          {
+            "glosses": [
+              "An emotional or psychological humiliation or bad experience."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A bodily injury causing pain; a wound or bruise."
+            ],
+            "tags": [
+              "archaic",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Injury; damage; detriment; harm"
+            ],
+            "tags": [
+              "archaic",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A band on a trip hammer's helve, bearing the trunnions."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A husk."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "Unclear. Suggestions include: from its resemblance to a blue hurtleberry, or from French heurt (a blow, leaving a blue bruise), the latter of which would make it a doublet of hurt Etymology 1; compare the theories about golpe (âpurple roundelâ)).",
+        "senses": [
+          {
+            "glosses": [
+              "A roundel azure (blue circular spot)."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 100,
+    "word": "injure",
+    "source": "https://kaikki.org/dictionary/English/meaning/i/in/injure.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "A back-formation from injury, from Middle English injurie, from Anglo-Norman injurie, from Latin iniÅ«ria (âinjustice; wrong; offenseâ), from in- (ânotâ) + iÅ«s, iÅ«ris (âright, lawâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To wound or cause physical harm to a living creature."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To damage or impair."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To do injustice to."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 101,
+    "word": "damage",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/da/damage.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English damage, from Old French damage, from Vulgar Latin *damnÄticum from Classical Latin damnum. Compare modern French dommage. Largely displaced native Middle English scath (whence unscathed). Cognate with Spanish daÃ±o, Portuguese dano, Italian danno, French dam, Romanian daunÄ.",
+        "senses": [
+          {
+            "glosses": [
+              "Injury or harm; the condition or measure of something not being intact."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Cost or expense."
+            ],
+            "tags": [
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English damage, from Old French damage, from Vulgar Latin *damnÄticum from Classical Latin damnum. Compare modern French dommage. Largely displaced native Middle English scath (whence unscathed). Cognate with Spanish daÃ±o, Portuguese dano, Italian danno, French dam, Romanian daunÄ.",
+        "senses": [
+          {
+            "glosses": [
+              "To impair the soundness, goodness, or value of; to harm or cause destruction."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To undergo damage; to take damage."
+            ],
+            "tags": [
+              "intransitive",
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "To remove a damaged or unsalable item from the sales floor for processing."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 102,
+    "word": "destroy",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/de/destroy.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English destroyen, from Old French destruire, Vulgar Latin *destrugÅ, from Classical Latin dÄstruÅ, from dÄ- (âun-, de-â) + struÅ (âto buildâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To damage beyond use or repair; to damage (something) to the point that it effectively ceases to exist."
+            ],
+            "tags": [
+              "ambitransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To neutralize, undo a property or condition."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To put down or euthanize."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To severely disrupt the well-being of (a person); ruin."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To utterly defeat; to crush."
+            ],
+            "tags": [
+              "informal",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To remove data."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To exhaust completely and thus recreate or build up."
+            ],
+            "tags": [
+              "slang",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To penetrate sexually in an aggressive way."
+            ],
+            "tags": [
+              "slang",
+              "transitive",
+              "vulgar"
+            ]
+          },
+          {
+            "glosses": [
+              "To sing a song extremely poorly."
+            ],
+            "tags": [
+              "US",
+              "slang",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To eat food quickly, hungrily or completely."
+            ],
+            "tags": [
+              "slang",
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 103,
+    "word": "ruin",
+    "source": "https://kaikki.org/dictionary/English/meaning/r/ru/ruin.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ruyne, ruine, from Old French ruine, from Latin ruÄ«na (âoverthrow, ruinâ), from ruÅ (âto fall down, tumble, sink in ruin, rushâ).",
+        "senses": [
+          {
+            "glosses": [
+              "The remains of a destroyed or dilapidated construction, such as a house or castle."
+            ],
+            "tags": [
+              "countable",
+              "in-plural",
+              "sometimes"
+            ]
+          },
+          {
+            "glosses": [
+              "The state of being a ruin, destroyed or decayed."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Something that leads to serious trouble or destruction."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The act of ruining something."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The act of ruining something.",
+              "Clipping of ruined orgasm"
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "clipping",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A fall or tumble."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A change that destroys or defeats something; destruction; overthrow."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Complete financial loss; bankruptcy."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ruyne, ruine, from Old French ruine, from Latin ruÄ«na (âoverthrow, ruinâ), from ruÅ (âto fall down, tumble, sink in ruin, rushâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To cause the fiscal ruin of; to bankrupt or drive out of business."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To destroy or render something no longer usable or operable."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To destroy (e.g. a city) so as to leave ruins."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To upset or overturn the plans or progress of, or to have a disastrous effect on something."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To make something less enjoyable or likeable."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To make (someone) have a ruined orgasm."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To reveal the ending of (a story); to spoil."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To fall into a state of decay."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "To seduce or debauch, and thus harm the social standing of."
+            ],
+            "tags": [
+              "historical",
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 104,
+    "word": "danger",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/da/danger.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English daunger (âpower, dominion, perilâ), from Anglo-Norman dangier, from Old French dangier, alteration of Old French dongier (due to association with Latin damnum (âdamageâ)) from Vulgar Latin *dominiÄrium (âauthority, powerâ) from Latin dominus (âlord, masterâ). Displaced native Old English frÄcennes.",
+        "senses": [
+          {
+            "glosses": [
+              "Exposure to likely harm; risk of death or serious injury."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An instance or cause of likely serious harm."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Mischief."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The stop indication of a signal (usually in the phrase \"at danger\")."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Ability to harm; someone's dominion or power to harm or penalise. See in one's danger, below."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Liability."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Difficulty; sparingness; hesitation."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A contemptible person, especially one seen as perverted or mentally ill."
+            ],
+            "tags": [
+              "UK",
+              "countable",
+              "derogatory",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English daunger (âpower, dominion, perilâ), from Anglo-Norman dangier, from Old French dangier, alteration of Old French dongier (due to association with Latin damnum (âdamageâ)) from Vulgar Latin *dominiÄrium (âauthority, powerâ) from Latin dominus (âlord, masterâ). Displaced native Old English frÄcennes.",
+        "senses": [
+          {
+            "glosses": [
+              "To claim liability."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "To imperil; to endanger."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "To run the risk."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 105,
+    "word": "neighbor",
+    "source": "https://kaikki.org/dictionary/English/meaning/n/ne/neighbor.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": null,
+        "senses": [
+          {
+            "glosses": [
+              "US standard spelling of neighbour."
+            ],
+            "tags": [
+              "US",
+              "alt-of",
+              "standard"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": null,
+        "senses": [
+          {
+            "glosses": [
+              "US standard spelling of neighbour."
+            ],
+            "tags": [
+              "US",
+              "alt-of",
+              "standard"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 106,
+    "word": "audience",
+    "source": "https://kaikki.org/dictionary/English/meaning/a/au/audience.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English audience, from Middle French audience, from Old French audience, from Latin audientia, from present participle audiÄns (âhearingâ), from verb audiÅ (âto hearâ). Doublet of audiencia.",
+        "senses": [
+          {
+            "glosses": [
+              "A group of people within hearing; specifically, a large gathering of people listening to or watching a performance, speech, etc."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Hearing; the condition or state of hearing or listening."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "A widespread or nationwide viewing or listening public, as of a TV or radio network or program."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A formal meeting with a state or religious dignitary."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The readership of a book or other written publication."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A following."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An audiencia (judicial court of the Spanish empire), or the territory administered by it."
+            ],
+            "tags": [
+              "historical"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 107,
+    "word": "crowd",
+    "source": "https://kaikki.org/dictionary/English/meaning/c/cr/crowd.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Indo-European *grewt-der.\nProto-Germanic *krÅ«danÄ\nProto-West Germanic *krÅ«dan\nOld English crÅ«dan\nMiddle English crouden\nEnglish crowd\nFrom Middle English crouden, from Old English crÅ«dan, from Proto-West Germanic *krÅ«dan, from Proto-Germanic *krÅ«danÄ, *kreudanÄ, ultimately from Proto-Indo-European *grewt- (âto push; pressâ). Cognate with German Low German kroden (âto push, shoveâ), Dutch kruien (âto push, shoveâ).\n(group of people, mob): Compare typologically throng (<<~ Proto-Germanic *Ã¾rinhwanÄ); Czech dav (akin to Russian Ð´Ð°Ð²Ð¸ÌÑÑ (davÃ­tÊ¹), Ð´Ð°ÌÐ²ÐºÐ° (dÃ¡vka)); Polish ciÅ¼ba, Åcisk (<~ ciskaÄ, akin to ÑÐ¸ÌÑÐºÐ°ÑÑ (tÃ­skatÊ¹)); Polish tÅok, Russian ÑÐ¾Ð»ÑÐµÑÌ (tolÄejÃ¡) (akin to ÑÐ¾Ð»ÐºÐ°ÌÑÑ (tolkÃ¡tÊ¹)).",
+        "senses": [
+          {
+            "glosses": [
+              "To press forward; to advance by pushing."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To press together or collect in numbers."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To press or drive together, especially into a small space; to cram."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To fill by pressing or thronging together"
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To push, to press, to shove."
+            ],
+            "tags": [
+              "often",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To approach another ship too closely when it has right of way."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To carry excessive sail in the hope of moving faster."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To press by solicitation; to urge; to dun; hence, to treat discourteously or unreasonably."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Indo-European *grewt-der.\nProto-Germanic *krÅ«danÄ\nProto-West Germanic *krÅ«dan\nOld English crÅ«dan\nMiddle English crouden\nEnglish crowd\nFrom Middle English crouden, from Old English crÅ«dan, from Proto-West Germanic *krÅ«dan, from Proto-Germanic *krÅ«danÄ, *kreudanÄ, ultimately from Proto-Indo-European *grewt- (âto push; pressâ). Cognate with German Low German kroden (âto push, shoveâ), Dutch kruien (âto push, shoveâ).\n(group of people, mob): Compare typologically throng (<<~ Proto-Germanic *Ã¾rinhwanÄ); Czech dav (akin to Russian Ð´Ð°Ð²Ð¸ÌÑÑ (davÃ­tÊ¹), Ð´Ð°ÌÐ²ÐºÐ° (dÃ¡vka)); Polish ciÅ¼ba, Åcisk (<~ ciskaÄ, akin to ÑÐ¸ÌÑÐºÐ°ÑÑ (tÃ­skatÊ¹)); Polish tÅok, Russian ÑÐ¾Ð»ÑÐµÑÌ (tolÄejÃ¡) (akin to ÑÐ¾Ð»ÐºÐ°ÌÑÑ (tolkÃ¡tÊ¹)).",
+        "senses": [
+          {
+            "glosses": [
+              "A group of people congregated or collected into a close body without order."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Several things collected or closely pressed together; also, some things adjacent to each other."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The so-called lower orders of people; the populace; the vulgar."
+            ],
+            "tags": [
+              "with-definite-article"
+            ]
+          },
+          {
+            "glosses": [
+              "A group of people united or at least characterised by a common interest."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "Inherited from Middle English crowde, from Welsh crwth or a Celtic cognate.",
+        "senses": [
+          {
+            "glosses": [
+              "Alternative form of crwth."
+            ],
+            "tags": [
+              "alt-of",
+              "alternative",
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "A fiddle."
+            ],
+            "tags": [
+              "dialectal"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "2",
+        "etymology_text": "Inherited from Middle English crowde, from Welsh crwth or a Celtic cognate.",
+        "senses": [
+          {
+            "glosses": [
+              "To play on a crowd; to fiddle."
+            ],
+            "tags": [
+              "intransitive",
+              "obsolete"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 108,
+    "word": "author",
+    "source": "https://kaikki.org/dictionary/English/meaning/a/au/author.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâewg-der.\nProto-Indo-European *hâowg-Ã©ye-ti\nProto-Italic *augejÅ\nProto-Italic *augeÅ\nLatin augeÅ\nProto-Indo-European *-tÅr\nProto-Italic *-tÅr\nLatin -tor\nLatin auctor\nAnglo-Norman autourbor.\nMiddle English auctour\nEnglish author\nFrom Middle English auctour, from Anglo-Norman autour, from Old French autor, from Latin auctor, from augeÅ (âto increase, originateâ). The h, also found in Middle French autheur, is unetymological as there is no h in the original Latin spelling. The OED attributes the h to contamination by authentic. Doublet of auteur.",
+        "senses": [
+          {
+            "glosses": [
+              "The originator or creator of a work, especially of a literary composition; or, one of the creators of a collaborative work."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The initial owner of the copyright to a work, especially a work made for hire or a work of corporate authorship."
+            ],
+            "tags": [
+              "US"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone who writes books for a living."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Principal; the primary participant in a crime."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "One's authority for something: an informant."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "The creator or cause of anything."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâewg-der.\nProto-Indo-European *hâowg-Ã©ye-ti\nProto-Italic *augejÅ\nProto-Italic *augeÅ\nLatin augeÅ\nProto-Indo-European *-tÅr\nProto-Italic *-tÅr\nLatin -tor\nLatin auctor\nAnglo-Norman autourbor.\nMiddle English auctour\nEnglish author\nFrom Middle English auctour, from Anglo-Norman autour, from Old French autor, from Latin auctor, from augeÅ (âto increase, originateâ). The h, also found in Middle French autheur, is unetymological as there is no h in the original Latin spelling. The OED attributes the h to contamination by authentic. Doublet of auteur.",
+        "senses": [
+          {
+            "glosses": [
+              "To create a work as its author."
+            ],
+            "tags": [
+              "US",
+              "proscribed",
+              "sometimes"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 109,
+    "word": "staff",
+    "source": "https://kaikki.org/dictionary/English/meaning/s/st/staff.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English staf, from Old English stÃ¦f (âletter of the alphabetâ), from Proto-West Germanic *stab, from Proto-Germanic *stabaz. Cognate with Dutch staf, German Stab, Danish stav, Swedish stav.\nSense of \"group of military officers that assists a commander\" and similar meanings, attested from 1702, is influenced by or is even from German Stab.",
+        "senses": [
+          {
+            "glosses": [
+              "A long, straight, thick wooden rod or stick, especially one used to assist in walking."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A series of horizontal lines on which musical notes are written; a stave."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "People employed by a business or other organisation."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A mixture of plaster and fibre used as a temporary exterior wall covering."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A pole, stick, or wand borne as an ensign of authority; a badge of office."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A pole upon which a flag is supported and displayed."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The rung of a ladder."
+            ],
+            "tags": [
+              "archaic",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A series of verses so disposed that, when it is concluded, the same order begins again; a stanza; a stave."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An arbor, as of a wheel or a pinion of a watch."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The grooved director for the gorget, or knife, used in cutting for stone in the bladder."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An establishment of officers in various departments attached to an army, to a section of an army, or to the commander of an army. The general's staff consists of those officers about his person who are employed in carrying his commands into execution."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A form of token once used, in combination with a ticket, for safe train movements between two points on a single line."
+            ],
+            "tags": [
+              "archaic",
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English staf, from Old English stÃ¦f (âletter of the alphabetâ), from Proto-West Germanic *stab, from Proto-Germanic *stabaz. Cognate with Dutch staf, German Stab, Danish stav, Swedish stav.\nSense of \"group of military officers that assists a commander\" and similar meanings, attested from 1702, is influenced by or is even from German Stab.",
+        "senses": [
+          {
+            "glosses": [
+              "To supply (a business, volunteer organization, etc.) with employees or staff members."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": null,
+        "senses": [
+          {
+            "glosses": [
+              "Misspelling of staph."
+            ],
+            "tags": [
+              "alt-of",
+              "misspelling"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 110,
+    "word": "clerk",
+    "source": "https://kaikki.org/dictionary/English/meaning/c/cl/clerk.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English clerc, from Old English clerc, from Late Latin clÄricus (âpriest, clergyman, clericâ, also generally âlearned man, clerkâ), from Ancient Greek ÎºÎ»Î·ÏÎ¹ÎºÏÏ (klÄrikÃ³s, âof the clergyâ, adj. in church jargon), from ÎºÎ»á¿ÏÎ¿Ï (klÃªros, âlot, inheritanceâ, originally âshard used in casting lotsâ). Doublet of cleric.\nCompare typologically Russian Ð´ÑÑÐº (dÊ¹jak) (akin to Ð´ÑÑÌÐºÐ¾Ð½ (dÊ¹jÃ¡kon)).",
+        "senses": [
+          {
+            "glosses": [
+              "One who occupationally provides assistance by working with records, accounts, letters, etc.; an office worker."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One who occupationally provides assistance by working with records, accounts, letters, etc.; an office worker.",
+              "A salesclerk; a person who serves customers in a store or market."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One who occupationally provides assistance by working with records, accounts, letters, etc.; an office worker.",
+              "A law clerk."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One who occupationally provides assistance by working with records, accounts, letters, etc.; an office worker.",
+              "An employee at a hotel who deals with guests."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One who occupationally provides assistance by working with records, accounts, letters, etc.; an office worker.",
+              "The chief legal advisor of a legislature or legislative chamber, who is usually also responsible for keeping minutes of sittings."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A facilitator of a Quaker meeting for business affairs."
+            ],
+            "tags": [
+              "Quakerism"
+            ]
+          },
+          {
+            "glosses": [
+              "In the Church of England, the layman that assists in the church service, especially in reading the responses (also called parish clerk and Bible clerk)."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "A cleric or clergyman (the legal title for clergy of the Church of England is \"Clerk in Holy Orders\", still used in legal documents and cherished by some of their number)."
+            ],
+            "tags": [
+              "dated"
+            ]
+          },
+          {
+            "glosses": [
+              "A scholar."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English clerc, from Old English clerc, from Late Latin clÄricus (âpriest, clergyman, clericâ, also generally âlearned man, clerkâ), from Ancient Greek ÎºÎ»Î·ÏÎ¹ÎºÏÏ (klÄrikÃ³s, âof the clergyâ, adj. in church jargon), from ÎºÎ»á¿ÏÎ¿Ï (klÃªros, âlot, inheritanceâ, originally âshard used in casting lotsâ). Doublet of cleric.\nCompare typologically Russian Ð´ÑÑÐº (dÊ¹jak) (akin to Ð´ÑÑÌÐºÐ¾Ð½ (dÊ¹jÃ¡kon)).",
+        "senses": [
+          {
+            "glosses": [
+              "To act as a clerk, to perform the duties or functions of a clerk."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To assemble information about a patient during their initial assessment by actions such as a taking a detailed medical history and performing a physical examination."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 111,
+    "word": "customer",
+    "source": "https://kaikki.org/dictionary/English/meaning/c/cu/customer.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English custumer, from Old French coustumier, costumier (compare modern French coutumier), from Medieval Latin custumarius (âa toll-gatherer, tax-collectorâ, noun), from custumarius (âpertaining to custom or customsâ, adjective), from custuma (âcustom, taxâ). More at custom. By surface analysis, custom + -er.",
+        "senses": [
+          {
+            "glosses": [
+              "A habitual patron, regular purchaser, returning client; a person or company who has a custom of buying from a particular business."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "A person or company who purchases or receives a product or service from a business or merchant or intends to do so."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A person, especially one engaging in some sort of interaction with others."
+            ],
+            "tags": [
+              "informal"
+            ]
+          },
+          {
+            "glosses": [
+              "A native official who exacted customs duties."
+            ],
+            "tags": [
+              "India",
+              "historical"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 112,
+    "word": "passenger",
+    "source": "https://kaikki.org/dictionary/English/meaning/p/pa/passenger.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Old French passagier with intrusive n (see etymology of messenger).",
+        "senses": [
+          {
+            "glosses": [
+              "One who rides or travels in a vehicle, but who does not operate it and is not a member of the crew."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Somebody in a team who does not do their fair share of the work."
+            ],
+            "tags": [
+              "UK",
+              "informal"
+            ]
+          },
+          {
+            "glosses": [
+              "A young hunting bird that can fly and is taken while it is still in its first year."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A migratory bird, a bird of passage."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "A passer-by; a wayfarer."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "A ship carrying passengers, a ferryboat."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "A moth, Dysgonia algira"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Any of the individual warheads of a MIRV missile."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Old French passagier with intrusive n (see etymology of messenger).",
+        "senses": [
+          {
+            "glosses": [
+              "To ride as a passenger in a vehicle."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 113,
+    "word": "elderly",
+    "source": "https://kaikki.org/dictionary/English/meaning/e/el/elderly.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nMiddle English eldre\nEnglish elder\nProto-Indo-European *leyg-der.\nProto-Germanic *lÄ«kÄder.\nProto-Germanic *-lÄ«kaz\nProto-West Germanic *-lÄ«k\nOld English -lÄ«Ä\nMiddle English -ly\nEnglish -ly\nEnglish elderly\nFrom elder + -ly.",
+        "senses": [
+          {
+            "glosses": [
+              "old; having lived for relatively many years."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Of an object, being old-fashioned or frail due to aging."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nMiddle English eldre\nEnglish elder\nProto-Indo-European *leyg-der.\nProto-Germanic *lÄ«kÄder.\nProto-Germanic *-lÄ«kaz\nProto-West Germanic *-lÄ«k\nOld English -lÄ«Ä\nMiddle English -ly\nEnglish -ly\nEnglish elderly\nFrom elder + -ly.",
+        "senses": [
+          {
+            "glosses": [
+              "Older people as a whole."
+            ],
+            "tags": [
+              "collective",
+              "plural",
+              "plural-only",
+              "singular",
+              "with-definite-article"
+            ]
+          },
+          {
+            "glosses": [
+              "An elderly person."
+            ],
+            "tags": [
+              "countable",
+              "plural",
+              "singular",
+              "uncommon"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 114,
+    "word": "female",
+    "source": "https://kaikki.org/dictionary/English/meaning/f/fe/female.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°ehâ(y)-der.\nProto-Indo-European *dÊ°ehâ-mÌ¥hân-Ã©hâ\nProto-Italic *Î¸ÄmanÄ\nProto-Italic *fÄmanÄ\nLatin fÄmina\nProto-Indo-European *-lÃ³s\nProto-Indo-European *-elÃ³s\nProto-Italic *-elos\nLatin -lus\nLatin fÄmella\nOld French femelebor.\nMiddle English femele\nMiddle English female\nEnglish female\nFrom Middle English female, an alteration of Middle English femele, from Old French femele, femelle (âfemaleâ), from Medieval Latin fÄmella (âa femaleâ), from Latin fÄmella (âa girl, a young female, a young womanâ), diminutive of fÄmina (âa womanâ). The English spelling and pronunciation were remodelled under the influence of male, which is otherwise not etymologically related. Contrast woman, which is etymologically built on man (as in, âpersonâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Belonging to the sex which typically produces eggs (ova), or to the gender which is typically associated with it."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Characteristic of this sex/gender. (Compare feminine, womanly.)"
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Tending to lead to or regulate the development of sexual characteristics typical of this sex."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Feminine; of the feminine grammatical gender."
+            ],
+            "tags": [
+              "feminine",
+              "form-of",
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Lacking the F factor, and able to receive DNA from another bacterium which does have this factor (a male)."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Having an internal socket, as in a connector or pipe fitting."
+            ],
+            "tags": [
+              "figuratively",
+              "not-comparable",
+              "usually"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°ehâ(y)-der.\nProto-Indo-European *dÊ°ehâ-mÌ¥hân-Ã©hâ\nProto-Italic *Î¸ÄmanÄ\nProto-Italic *fÄmanÄ\nLatin fÄmina\nProto-Indo-European *-lÃ³s\nProto-Indo-European *-elÃ³s\nProto-Italic *-elos\nLatin -lus\nLatin fÄmella\nOld French femelebor.\nMiddle English femele\nMiddle English female\nEnglish female\nFrom Middle English female, an alteration of Middle English femele, from Old French femele, femelle (âfemaleâ), from Medieval Latin fÄmella (âa femaleâ), from Latin fÄmella (âa girl, a young female, a young womanâ), diminutive of fÄmina (âa womanâ). The English spelling and pronunciation were remodelled under the influence of male, which is otherwise not etymologically related. Contrast woman, which is etymologically built on man (as in, âpersonâ).",
+        "senses": [
+          {
+            "glosses": [
+              "One of the female (feminine) sex or gender.",
+              "An animal of the sex that produces eggs."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One of the female (feminine) sex or gender.",
+              "A human of feminine gender; a girl or woman."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One of the female (feminine) sex or gender.",
+              "A plant which produces only that kind of reproductive organ capable of developing into fruit after impregnation or fertilization; a pistillate plant."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A bacterium which lacks the F factor, and is able to receive DNA from another bacterium which has that factor."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A female connector, pipe fitting, etc."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 115,
+    "word": "head",
+    "source": "https://kaikki.org/dictionary/English/meaning/h/he/head.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nsubstratebor.?\nProto-Indo-European *kap-?\nProto-Indo-European *kap-\nProto-Indo-European *kÃ¡put\nProto-Germanic *haubudÄ\nOld English hÄafod\nMiddle English heed\nEnglish head\nFrom Middle English efd, had, hafd, heafd, hed, heed, hefet, heid, het, hevd, heved, hevid, hiede, hÃ¦fd, hÃ¦fedd, from Old English hÄafod (âhead; top; leader; originâ), from Proto-West Germanic *haubud, from Proto-Germanic *haubudÄ (âheadâ), from Proto-Indo-European *kÃ¡put (âheadâ), from *kap- (âhead; bowl, cupâ).\nThe modern word comes from Old English oblique stem hÄafd-; the expected Modern English outcome for hÄafod would be *heaved (similar to the Middle English word). Doublet of cape, capo, caput, chef, chief, and Howth.\nCognates\nCognate with Scots heid (âheadâ), Yola haade, hade, heade (âheadâ), North Frisian Haur, hood (âheadâ), Saterland Frisian Haud, HÃ¶Ã¶ft (âheadâ), West Frisian haad (âheadâ), Alemannic German Haupt (âheadâ), Dutch hoofd (âheadâ), German Haupt, HÃ¤upt (âheadâ), Vilamovian hiÃ¶et, hiÃ¶t, huÃ¶t, huÃ¸Ìt (âheadâ), Yiddish ××××¤Ö¼× (hoypt, âheadâ), Danish hode, hoved (âheadâ), Elfdalian ovuÃ° (âheadâ), Faroese hÃ¸vd, hÃ¸vur (âheadâ), Icelandic hÃ¶fuÃ° (âheadâ), Jamtish huvu (âheadâ), Norwegian BokmÃ¥l hode, hue (âheadâ), Norwegian Nynorsk haud, hauv, hove, hovu, hovud, hue, huggu, hugu, hugud, huvu, huvud (âheadâ), Scanian huweÃ° (âheadâ), Swedish hufvud, hufwud, huve, huvud, hÃ¶vve (âheadâ), Crimean Gothic hoef (âheadâ), Gothic ð·ð°ð¿ð±ð¹ð³ (haubid), ð·ð°ð¿ð±ð¹ð¸ (haubiÃ¾, âheadâ); also Irish and Scottish Gaelic cuach (âbowl; dome (of head)â), Welsh cawg (âbasin, bowl, vesselâ), Latin capud, capus, caput (âheadâ), Greek ÎºÎµÏÎ¬Î»Î¹ (kefÃ¡li), ÎºÎµÏÎ±Î»Î® (kefalÃ­, âheadâ), Central Kurdish Ú©Ø§Ù¾ÛÚµ (kapoll, âskullâ), Sanskrit à¤à¤ªà¤¾à¤² (kapÄla, âskull; bowlâ).",
+        "senses": [
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs."
+            ],
+            "tags": [
+              "countable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "Mental or emotional aptitude or skill."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "Mind; one's own thoughts."
+            ],
+            "tags": [
+              "countable",
+              "figuratively",
+              "metonymically",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "A headache; especially one resulting from intoxication."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "A headdress; a covering for the head."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "An individual person."
+            ],
+            "tags": [
+              "countable",
+              "figuratively",
+              "metonymically",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "A single animal; measure word for livestock and game."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "The population of game."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+              "To do with heads.",
+              "The antlers of a deer."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part."
+            ],
+            "tags": [
+              "countable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The end of a table.",
+              "The end of a rectangular table furthest from the entrance; traditionally considered a seat of honor."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The end of a table.",
+              "The end of a pool table opposite the end where the balls have been racked."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "The end of a hammer, axe, golf club, or similar implement used for striking other objects."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "The end of a nail, screw, bolt, or similar fastener which is opposite the point; usually blunt and relatively wide."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "The larger-diameter end of an unused rivet, properly the factory head or ambiguously the shop head, as opposed to the bucktail which is passed through the items to be fastened and then upset into an appropriate shape, generally pancake-shaped for a solid rivet or doughnut-shaped for a blind rivet, called the field head or ambiguously the shop head."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "Either, or in plural both, ends of a used rivet, the factory head and the field head."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "The sharp end of an arrow, spear, or pointer."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "The top part of a lacrosse stick that holds the ball."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "A drum head, the membrane which is hit to produce sound."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "A machine element which reads or writes electromagnetic signals to or from a storage medium."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "The part of a disk drive responsible for reading and writing data."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "The cylinder head, a platform above the cylinders in an internal combustion engine, containing the valves and spark plugs."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The principal operative part of a machine, tool or fastener.",
+              "A milling head, a part of a milling machine that houses the spindle."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The foam that forms on top of beer or other carbonated beverages."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The end cap of a cylindrically-shaped pressure vessel."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The end cap of a cask or other barrel."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The uppermost part of a valley."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "Deposits near the top of a geological succession."
+            ],
+            "tags": [
+              "UK",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "Synonym of tidal bore."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "Ellipsis of headline."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "countable",
+              "ellipsis",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The end of an abscess where pus collects."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "The headstock of a guitar."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "A leading component.",
+              "The top edge of a sail."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "A leading component.",
+              "The bow of a vessel."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "A headland."
+            ],
+            "tags": [
+              "UK",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The topmost, foremost, or leading part.",
+              "A title or heading in a book or other document."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A leader or expert."
+            ],
+            "tags": [
+              "countable",
+              "metonymically"
+            ]
+          },
+          {
+            "glosses": [
+              "A leader or expert.",
+              "The place of honor or command; the most important or foremost position; the front."
+            ],
+            "tags": [
+              "countable",
+              "metonymically",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A leader or expert.",
+              "A headteacher."
+            ],
+            "tags": [
+              "Ireland",
+              "UK",
+              "countable",
+              "metonymically",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A leader or expert.",
+              "A person with an extensive knowledge of hip hop."
+            ],
+            "tags": [
+              "countable",
+              "figuratively",
+              "metonymically",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A leader or expert.",
+              "An old head."
+            ],
+            "tags": [
+              "countable",
+              "metonymically",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A beginning or end, a protuberance.",
+              "The source of a river; the end of a lake where a river flows into it."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A beginning or end, a protuberance.",
+              "A clump of seeds, leaves or flowers; a capitulum."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A beginning or end, a protuberance.",
+              "A clump of seeds, leaves or flowers; a capitulum.",
+              "An ear of wheat, barley, or other small cereal."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A beginning or end, a protuberance.",
+              "A clump of seeds, leaves or flowers; a capitulum.",
+              "The leafy top part of a tree."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A beginning or end, a protuberance.",
+              "The rounded part of a bone fitting into a depression in another bone to form a ball-and-socket joint."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A beginning or end, a protuberance.",
+              "The toilet of a ship."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A beginning or end, a protuberance.",
+              "Tiles laid at the eaves of a house."
+            ],
+            "tags": [
+              "countable",
+              "in-plural",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A component.",
+              "The principal melody or theme of a piece."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A component.",
+              "A morpheme that determines the category of a compound or the word that determines the syntactic type of the phrase of which it is a member."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A significant or important part.",
+              "A component.",
+              "The first fraction of a distillation run, having a low boiling point."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Headway; progress."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Topic; subject."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Denouement; crisis."
+            ],
+            "tags": [
+              "countable",
+              "singular",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Pressure and energy.",
+              "A buildup of fluid pressure, often quantified as pressure head."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Pressure and energy.",
+              "The difference in elevation between two points in a column of fluid, and the resulting pressure of the fluid at the lower point."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Pressure and energy.",
+              "More generally, energy in a mass of fluid divided by its weight."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Fellatio or cunnilingus; oral sex."
+            ],
+            "tags": [
+              "slang",
+              "uncountable",
+              "vulgar"
+            ]
+          },
+          {
+            "glosses": [
+              "The glans penis."
+            ],
+            "tags": [
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A heavy or habitual user of illicit drugs."
+            ],
+            "tags": [
+              "countable",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "Power; armed force."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nsubstratebor.?\nProto-Indo-European *kap-?\nProto-Indo-European *kap-\nProto-Indo-European *kÃ¡put\nProto-Germanic *haubudÄ\nOld English hÄafod\nMiddle English heed\nEnglish head\nFrom Middle English efd, had, hafd, heafd, hed, heed, hefet, heid, het, hevd, heved, hevid, hiede, hÃ¦fd, hÃ¦fedd, from Old English hÄafod (âhead; top; leader; originâ), from Proto-West Germanic *haubud, from Proto-Germanic *haubudÄ (âheadâ), from Proto-Indo-European *kÃ¡put (âheadâ), from *kap- (âhead; bowl, cupâ).\nThe modern word comes from Old English oblique stem hÄafd-; the expected Modern English outcome for hÄafod would be *heaved (similar to the Middle English word). Doublet of cape, capo, caput, chef, chief, and Howth.\nCognates\nCognate with Scots heid (âheadâ), Yola haade, hade, heade (âheadâ), North Frisian Haur, hood (âheadâ), Saterland Frisian Haud, HÃ¶Ã¶ft (âheadâ), West Frisian haad (âheadâ), Alemannic German Haupt (âheadâ), Dutch hoofd (âheadâ), German Haupt, HÃ¤upt (âheadâ), Vilamovian hiÃ¶et, hiÃ¶t, huÃ¶t, huÃ¸Ìt (âheadâ), Yiddish ××××¤Ö¼× (hoypt, âheadâ), Danish hode, hoved (âheadâ), Elfdalian ovuÃ° (âheadâ), Faroese hÃ¸vd, hÃ¸vur (âheadâ), Icelandic hÃ¶fuÃ° (âheadâ), Jamtish huvu (âheadâ), Norwegian BokmÃ¥l hode, hue (âheadâ), Norwegian Nynorsk haud, hauv, hove, hovu, hovud, hue, huggu, hugu, hugud, huvu, huvud (âheadâ), Scanian huweÃ° (âheadâ), Swedish hufvud, hufwud, huve, huvud, hÃ¶vve (âheadâ), Crimean Gothic hoef (âheadâ), Gothic ð·ð°ð¿ð±ð¹ð³ (haubid), ð·ð°ð¿ð±ð¹ð¸ (haubiÃ¾, âheadâ); also Irish and Scottish Gaelic cuach (âbowl; dome (of head)â), Welsh cawg (âbasin, bowl, vesselâ), Latin capud, capus, caput (âheadâ), Greek ÎºÎµÏÎ¬Î»Î¹ (kefÃ¡li), ÎºÎµÏÎ±Î»Î® (kefalÃ­, âheadâ), Central Kurdish Ú©Ø§Ù¾ÛÚµ (kapoll, âskullâ), Sanskrit à¤à¤ªà¤¾à¤² (kapÄla, âskull; bowlâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Of, relating to, or intended for the head."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nsubstratebor.?\nProto-Indo-European *kap-?\nProto-Indo-European *kap-\nProto-Indo-European *kÃ¡put\nProto-Germanic *haubudÄ\nOld English hÄafod\nMiddle English heed\nEnglish head\nFrom Middle English efd, had, hafd, heafd, hed, heed, hefet, heid, het, hevd, heved, hevid, hiede, hÃ¦fd, hÃ¦fedd, from Old English hÄafod (âhead; top; leader; originâ), from Proto-West Germanic *haubud, from Proto-Germanic *haubudÄ (âheadâ), from Proto-Indo-European *kÃ¡put (âheadâ), from *kap- (âhead; bowl, cupâ).\nThe modern word comes from Old English oblique stem hÄafd-; the expected Modern English outcome for hÄafod would be *heaved (similar to the Middle English word). Doublet of cape, capo, caput, chef, chief, and Howth.\nCognates\nCognate with Scots heid (âheadâ), Yola haade, hade, heade (âheadâ), North Frisian Haur, hood (âheadâ), Saterland Frisian Haud, HÃ¶Ã¶ft (âheadâ), West Frisian haad (âheadâ), Alemannic German Haupt (âheadâ), Dutch hoofd (âheadâ), German Haupt, HÃ¤upt (âheadâ), Vilamovian hiÃ¶et, hiÃ¶t, huÃ¶t, huÃ¸Ìt (âheadâ), Yiddish ××××¤Ö¼× (hoypt, âheadâ), Danish hode, hoved (âheadâ), Elfdalian ovuÃ° (âheadâ), Faroese hÃ¸vd, hÃ¸vur (âheadâ), Icelandic hÃ¶fuÃ° (âheadâ), Jamtish huvu (âheadâ), Norwegian BokmÃ¥l hode, hue (âheadâ), Norwegian Nynorsk haud, hauv, hove, hovu, hovud, hue, huggu, hugu, hugud, huvu, huvud (âheadâ), Scanian huweÃ° (âheadâ), Swedish hufvud, hufwud, huve, huvud, hÃ¶vve (âheadâ), Crimean Gothic hoef (âheadâ), Gothic ð·ð°ð¿ð±ð¹ð³ (haubid), ð·ð°ð¿ð±ð¹ð¸ (haubiÃ¾, âheadâ); also Irish and Scottish Gaelic cuach (âbowl; dome (of head)â), Welsh cawg (âbasin, bowl, vesselâ), Latin capud, capus, caput (âheadâ), Greek ÎºÎµÏÎ¬Î»Î¹ (kefÃ¡li), ÎºÎµÏÎ±Î»Î® (kefalÃ­, âheadâ), Central Kurdish Ú©Ø§Ù¾ÛÚµ (kapoll, âskullâ), Sanskrit à¤à¤ªà¤¾à¤² (kapÄla, âskull; bowlâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To be in command of. (See also head up.)"
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To come at the beginning or front of; to commence."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To strike with the head"
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move in a specified direction."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To remove the head from (a fish)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To originate; to spring; to have its course, as a river."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To form a head."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To form a head (on or to); to fit or furnish (something) with a head."
+            ],
+            "tags": [
+              "transitive",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "To cut off the top of; to lop off."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To behead; to decapitate."
+            ],
+            "tags": [
+              "obsolete",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To go in front of."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To get in the front of, so as to hinder or stop; to oppose."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To check or restrain."
+            ],
+            "tags": [
+              "broadly"
+            ]
+          },
+          {
+            "glosses": [
+              "To set on the head."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English heed, from Old English hÄafod- (âmainâ), from Proto-West Germanic *haubida-, derived from the noun *haubid (âheadâ).\nCognate with Saterland Frisian hÃ¶Ã¶ft-, West Frisian haad-, Dutch hoofd-, German Low German hÃ¶Ã¶vd-, German haupt-.",
+        "senses": [
+          {
+            "glosses": [
+              "Foremost in rank or importance."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Placed at the top or the front."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Coming from in front."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 116,
+    "word": "follow",
+    "source": "https://kaikki.org/dictionary/English/meaning/f/fo/follow.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English folwen, folÈen, folgen, from Old English folgian (âto follow, pursueâ), from Proto-West Germanic *folgÄn, from Proto-Germanic *fulgÄnÄ (âto followâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To go after; to pursue; to move behind in the same path or direction, especially with the intent of catching."
+            ],
+            "tags": [
+              "ambitransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To go or come after in a sequence."
+            ],
+            "tags": [
+              "ambitransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To carry out (orders, instructions, etc.)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To live one's life according to (religion, teachings, etc)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To understand, to pay attention to."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To watch, to keep track of (reports of) some event or person."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be a supporter of (a sports team)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To subscribe to see content from an account on a social media platform."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be a logical consequence of something."
+            ],
+            "tags": [
+              "ambitransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To walk in, as a road or course; to attend upon closely, as a profession or calling."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English folwen, folÈen, folgen, from Old English folgian (âto follow, pursueâ), from Proto-West Germanic *folgÄn, from Proto-Germanic *fulgÄnÄ (âto followâ).",
+        "senses": [
+          {
+            "glosses": [
+              "In billiards and similar games, a stroke causing a ball to follow another ball after hitting it."
+            ],
+            "tags": [
+              "attributive",
+              "sometimes"
+            ]
+          },
+          {
+            "glosses": [
+              "The act of following another user's online activity."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 117,
+    "word": "wander",
+    "source": "https://kaikki.org/dictionary/English/meaning/w/wa/wander.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English wandren, from Old English wandrian (âto wander, roam, fly around, hover; change; stray, errâ), from Proto-West Germanic *wandarÅn (âto wanderâ), from *wandÅn (âto turn, changeâ) + *-rÅn (frequentative suffix). Cognate with Scots wander (âto wanderâ), German wandern (âto wander, roam, hike, migrateâ), Dutch wandelen (âto wander, roam, hike, migrateâ), Danish vandre (âto wander, roam, hike, migrateâ), Swedish vandra (âto wander, hikeâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To move without purpose or specified destination; often in search of livelihood."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To stray; stray from one's course; err."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To commit adultery."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To go somewhere indirectly or at varying speeds; to move in a curved path."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "Of the mind, to lose focus or clarity of argument or attention."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English wandren, from Old English wandrian (âto wander, roam, fly around, hover; change; stray, errâ), from Proto-West Germanic *wandarÅn (âto wanderâ), from *wandÅn (âto turn, changeâ) + *-rÅn (frequentative suffix). Cognate with Scots wander (âto wanderâ), German wandern (âto wander, roam, hike, migrateâ), Dutch wandelen (âto wander, roam, hike, migrateâ), Danish vandre (âto wander, roam, hike, migrateâ), Swedish vandra (âto wander, hikeâ).",
+        "senses": [
+          {
+            "glosses": [
+              "An act or instance of wandering."
+            ],
+            "tags": [
+              "countable"
+            ]
+          },
+          {
+            "glosses": [
+              "Deviation from a correct or normal value."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 118,
+    "word": "travel",
+    "source": "https://kaikki.org/dictionary/English/meaning/t/tr/travel.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "PIE word\n *trÃ©yes\nFrom Middle English travelen (âto make a laborious journey, travelâ) from Middle Scots travailen (âto toil, work, travelâ), alteration of Middle English travaillen (âto toil, workâ), from Old French travailler (âto trouble, suffer, be worn outâ). See the doublets travail and travois.\nCompare typologically routine << Latin rupta via. Note the inverse semantic vectors: travel moves from a subjective state (toil) to an objective action (journey), while routine moves from an objective object (beaten path) to a subjective pattern (habit).\nLargely displaced native fare, from Old English faran (âto go [a long distance], to travelâ). More at fare.",
+        "senses": [
+          {
+            "glosses": [
+              "To be on a journey, often for pleasure or business and with luggage; to go from one place to another."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To pass from one place to another; to move or transmit."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move illegally by walking or running without dribbling the ball."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To travel throughout (a place)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To force to journey."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To labour; to travail."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English travail, travell, from Old French travail, travaille, travaillie, traval, travalle, traveaul, traveil, traveille, travel. Doublet of travail.",
+        "senses": [
+          {
+            "glosses": [
+              "The act of traveling; passage from place to place."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A series of journeys."
+            ],
+            "tags": [
+              "countable",
+              "in-plural",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An account of one's travels."
+            ],
+            "tags": [
+              "countable",
+              "in-plural",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The activity or traffic along a route or through a given point."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The working motion of a piece of machinery; the length of a mechanical stroke."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Labour; parturition; travail."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Distance that a keyboard's key moves vertically when depressed."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 119,
+    "word": "pass",
+    "source": "https://kaikki.org/dictionary/English/meaning/p/pa/pass.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Indo-European *pethâ-der.\nProto-Italic *pattus\nLatin passus\nProto-Italic *-Äzi\nâ²\nLatin -ereinflu.\nLatin -Äre\nVulgar Latin *passÄre\nOld French passerbor.\nMiddle English passen\nEnglish pass\nFrom Middle English passen, from Old French passer (âto step, walk, passâ), from Vulgar Latin *passÄre (âstep, walk, passâ), derived from Latin passus (âa stepâ), from Proto-Italic *pat-s-tus, from Proto-Indo-European *pethâ- (âto spread, stretch outâ). Cognate with Old English fÃ¦Ã¾m (âarmful, fathomâ). More at fathom.\nDisplaced native Old English genÄ¡an.",
+        "senses": [
+          {
+            "glosses": [
+              "To change place.",
+              "To move or be moved from one place to another."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To go past, by, over, or through; to proceed from one side to the other of; to move past."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To cause to move or go; to send; to transfer from one person, place, or condition to another."
+            ],
+            "tags": [
+              "ditransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To eliminate (something) from the body by natural processes."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To take a turn with (a line, gasket, etc.), as around a sail in furling, and make secure."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To make various kinds of movement.",
+              "To kick (the ball) with precision rather than at full force."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To make various kinds of movement.",
+              "To move (the ball or puck) to a teammate."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To make various kinds of movement.",
+              "To make a lunge or swipe."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To make various kinds of movement.",
+              "To throw the ball, generally downfield, towards a teammate."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To go from one person to another."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To put in circulation; to give currency to."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To cause to obtain entrance, admission, or conveyance."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change place.",
+              "To put through a sieve."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To progress from one state to another; to advance."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To depart, to cease, to come to an end."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To die."
+            ],
+            "tags": [
+              "euphemistic",
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To achieve a successful outcome from."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To advance through all the steps or stages necessary to become valid or effective; to obtain the formal sanction of (a legislative body)."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To be conveyed or transferred by will, deed, or other instrument of conveyance."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To cause to advance by stages of progress; to carry on with success through an ordeal, examination, or action; specifically, to give legal or official sanction to; to ratify; to enact; to approve as valid and just."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To make a judgment on or upon a person or case."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To utter; to pronounce; to pledge."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To change in state or status",
+              "To change from one state to another (without the implication of progression)."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move through time.",
+              "To elapse, to be spent."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move through time.",
+              "To spend."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move through time.",
+              "To allow to go by without noticing; to omit attention to; to take no note of; to disregard."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move through time.",
+              "To continue."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move through time.",
+              "To proceed without hindrance or opposition."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move through time.",
+              "To live through; to have experience of; to undergo; to suffer."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move through time.",
+              "To happen."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be accepted.",
+              "To be tolerated as a substitute for something else, to \"do\"."
+            ],
+            "tags": [
+              "intransitive",
+              "stative"
+            ]
+          },
+          {
+            "glosses": [
+              "To be accepted.",
+              "To be accepted by others as a member of a race, sex, or other group to which one does not belong or would not have originally appeared to belong; especially to be considered white although one has black ancestry, or a woman although one was assigned male at birth or vice versa."
+            ],
+            "tags": [
+              "intransitive",
+              "stative"
+            ]
+          },
+          {
+            "glosses": [
+              "To refrain from doing something.",
+              "To decline something that is offered or available."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To refrain from doing something.",
+              "To reject; to pass up."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To refrain from doing something.",
+              "To decline or not attempt to answer a question."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To refrain from doing something.",
+              "In turn-based games, to decline to play in one's turn."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To refrain from doing something.",
+              "In euchre, to decline to make the trump."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To do or be better.",
+              "To go beyond bounds; to surpass; to be in excess."
+            ],
+            "tags": [
+              "intransitive",
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "To do or be better.",
+              "To transcend; to surpass; to excel; to exceed."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To take heed, to have an interest, to care."
+            ],
+            "tags": [
+              "intransitive",
+              "obsolete"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English pas, pase, pace, from passen (âto passâ).",
+        "senses": [
+          {
+            "glosses": [
+              "An opening, road, or track, available for passing; especially, one through or over some dangerous or otherwise impracticable barrier such as a mountain range; a passageway; a defile; a ford."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A channel connecting a river or body of water to the sea, for example at the mouth (delta) of a river."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A single movement, especially of a hand, at, over, or along anything."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A single passage of a tool over something, or of something over a tool."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An attempt."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An attempt.",
+              "A sexual advance (often in the phrase make a pass)."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Success in an examination or similar test."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A thrust or push; an attempt to stab or strike an adversary."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A thrust; a sally of wit."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "The act of moving the ball or puck from one player to another."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A passing of two trains in the same direction on a single track, when one is put into a siding to let the other overtake it."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Permission or license to pass, or to go and come."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A document granting permission to pass or to go and come; a passport; a ticket permitting free transit or admission"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An intentional walk."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The act of overtaking; an overtaking manoeuvre."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The state of things; condition; predicament; impasse."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Estimation; character."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "The area in a restaurant kitchen where the finished dishes are passed from the chefs to the waiting staff."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An act of declining to play one's turn in a game, often by saying the word \"pass\"."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A run through a document as part of a translation, compilation or reformatting process."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "3",
+        "etymology_text": "Clipping of password.",
+        "senses": [
+          {
+            "glosses": [
+              "A password (especially one for a restricted-access website)."
+            ],
+            "tags": [
+              "slang"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 120,
+    "word": "likely",
+    "source": "https://kaikki.org/dictionary/English/meaning/l/li/likely.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English likely, likly, lykly, likliche, from Old English Ä¡elÄ«clÄ«Ä (âsuitableâ) and Old Norse lÃ­kligr (âlikelyâ) (probably independent formations), equivalent to like + -ly (adjectival suffix).",
+        "senses": [
+          {
+            "glosses": [
+              "Probable; having a greater-than-even chance of occurring."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Reasonably to be expected; apparently destined, probable."
+            ],
+            "tags": [
+              "infinitive",
+              "with-to"
+            ]
+          },
+          {
+            "glosses": [
+              "Appropriate, suitable; believable; promising, having a good potential."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Plausible; within the realm of credibility."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Leading with high probability to some specified outcome."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Attractive; pleasant."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "Similar; like; alike."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English likely, likly, lykly, likliche, from Old English Ä¡elÄ«clÄ«Ä (âsuitableâ) and Old Norse lÃ­kligr (âlikelyâ) (probably independent formations), equivalent to like + -ly (adjectival suffix).",
+        "senses": [
+          {
+            "glosses": [
+              "Something or somebody considered likely."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English likely, likly, lykly, likliche, from Old English Ä¡elÄ«clÄ«Äe (âequallyâ) and Old Norse lÃ­kliga, glÃ­kliga (âlikelyâ), both from Proto-Germanic *lÄ«kalÄ«ka, equivalent to like + -ly (adverbial suffix).",
+        "senses": [
+          {
+            "glosses": [
+              "Probably."
+            ],
+            "tags": [
+              "Canada",
+              "US",
+              "often"
+            ]
+          },
+          {
+            "glosses": [
+              "Similarly."
+            ],
+            "tags": [
+              "Canada",
+              "US",
+              "obsolete",
+              "often"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 121,
+    "word": "natural",
+    "source": "https://kaikki.org/dictionary/English/meaning/n/na/natural.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "Inherited from Middle English natural, borrowed from Old French natural, naturel, from Latin nÄtÅ«rÄlis, from nÄtus, the perfect participle of nÄscor (âbe bornâ, verb). Displaced native Old English Ä¡ecynde. By surface analysis, natur(e) + -al.",
+        "senses": [
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Existing in the nature of a person or thing; innate, not acquired or learned."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Normally associated with a particular person or thing; inherently related to the nature of a thing or creature."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "As expected; reasonable, normal; naturally arising from the given circumstances."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Formed by nature; not manufactured or created by artificial processes."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Pertaining to death brought about by disease or old age, rather than by violence, accident etc."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Having an innate ability to fill a given role or profession, or display a specified character."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Designating a standard trigonometric function of an angle, as opposed to the logarithmic function."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Closed under submodules, direct sums, and injective hulls."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Neither sharp nor flat. Denoted â®."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Containing no artificial or man-made additives; especially (of food) containing no colourings, flavourings or preservatives."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Pertaining to a decoration that preserves or enhances the appearance of the original material; not stained or artificially coloured."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Pertaining to a fabric still in its undyed state, or to the colour of undyed fabric."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Pertaining to a dice roll before bonuses or penalties have been applied to the result."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Not having used anabolic steroids or other performance-enhancing drugs."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Uncircumcised; intact."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Existing in nature.",
+              "Bidding in an intuitive way that reflects one's actual hand."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Pertaining to birth or descent; native.",
+              "Having a given status (especially of authority) by virtue of birth."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Pertaining to birth or descent; native.",
+              "Related genetically but not legally to one's father; born out of wedlock, illegitimate."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Pertaining to birth or descent; native.",
+              "Related by birth; genetically related."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Inherited from Middle English natural, borrowed from Old French natural, naturel, from Latin nÄtÅ«rÄlis, from nÄtus, the perfect participle of nÄscor (âbe bornâ, verb). Displaced native Old English Ä¡ecynde. By surface analysis, natur(e) + -al.",
+        "senses": [
+          {
+            "glosses": [
+              "A native inhabitant of a place, country, etc."
+            ],
+            "tags": [
+              "archaic",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A note that is not or is no longer to be modified by an accidental."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The symbol â® used to indicate such a natural note."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "One with an innate talent at or for something."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An almost white colour, with tints of grey, yellow or brown; originally that of natural fabric."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "One with a simple mind; a fool or idiot."
+            ],
+            "tags": [
+              "archaic",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "One's life."
+            ],
+            "tags": [
+              "UK",
+              "colloquial",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A hairstyle for people with Afro-textured hair in which the hair is not straightened or otherwise treated."
+            ],
+            "tags": [
+              "US",
+              "colloquial",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A breast which has not been modified by plastic surgery."
+            ],
+            "tags": [
+              "countable",
+              "in-plural",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone who has not used anabolic steroids or other performance-enhancing substances."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A roll of two dice with a score of 7 or 11 on the comeout roll."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A deal of cards totalling 8 or 9."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Synonym of pontoon (âhand totalling 21 pointsâ)."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": null,
+        "etymology_text": "Inherited from Middle English natural, borrowed from Old French natural, naturel, from Latin nÄtÅ«rÄlis, from nÄtus, the perfect participle of nÄscor (âbe bornâ, verb). Displaced native Old English Ä¡ecynde. By surface analysis, natur(e) + -al.",
+        "senses": [
+          {
+            "glosses": [
+              "Naturally; in a natural manner."
+            ],
+            "tags": [
+              "colloquial",
+              "dialectal"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 122,
+    "word": "certain",
+    "source": "https://kaikki.org/dictionary/English/meaning/c/ce/certain.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "From Middle English certeyn, certein, certain, borrowed from Old French certain, from a Vulgar Latin unattested form *certÄnus, extended form of Latin certus (âfixed, resolved, certainâ), of the same origin as cretus, past participle of cernere (âto separate, perceive, decideâ). Displaced native Middle English wis, iwis (âcertain, sureâ) (from Old English Ä¡ewiss (âcertain, sureâ)) and alternative Middle English spelling sertane (âsome, certainâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Sure in one's mind, positive; absolutely confident in the truth of something."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Not to be doubted or denied; established as a fact."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Sure to happen, inevitable; assured."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Unfailing; infallible."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Fixed; regular; determinate."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Particular and definite, but unspecified or unnamed; used to introduce someone or something without going into further detail."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Used to denote that the speaker is referring to a specific person or thing that they do not want to name directly, implying that the listener should infer the identity of the referent."
+            ],
+            "tags": [
+              "euphemistic"
+            ]
+          },
+          {
+            "glosses": [
+              "Named but not previously mentioned."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Used before the name of someone famous that people are expected to know."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Determined; resolved."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "det",
+        "etymology_number": null,
+        "etymology_text": "From Middle English certeyn, certein, certain, borrowed from Old French certain, from a Vulgar Latin unattested form *certÄnus, extended form of Latin certus (âfixed, resolved, certainâ), of the same origin as cretus, past participle of cernere (âto separate, perceive, decideâ). Displaced native Middle English wis, iwis (âcertain, sureâ) (from Old English Ä¡ewiss (âcertain, sureâ)) and alternative Middle English spelling sertane (âsome, certainâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Having been determined but not specified."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "pron",
+        "etymology_number": null,
+        "etymology_text": "From Middle English certeyn, certein, certain, borrowed from Old French certain, from a Vulgar Latin unattested form *certÄnus, extended form of Latin certus (âfixed, resolved, certainâ), of the same origin as cretus, past participle of cernere (âto separate, perceive, decideâ). Displaced native Middle English wis, iwis (âcertain, sureâ) (from Old English Ä¡ewiss (âcertain, sureâ)) and alternative Middle English spelling sertane (âsome, certainâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Unnamed or undescribed members (of)."
+            ],
+            "tags": [
+              "with-of"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 123,
+    "word": "probably",
+    "source": "https://kaikki.org/dictionary/English/meaning/p/pr/probably.html",
+    "entries": [
+      {
+        "pos": "adv",
+        "etymology_number": null,
+        "etymology_text": "From Middle English probably, probabily, equivalent to probable + -ly.",
+        "senses": [
+          {
+            "glosses": [
+              "In all likelihood."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 124,
+    "word": "face",
+    "source": "https://kaikki.org/dictionary/English/meaning/f/fa/face.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°ehâ-\nProto-Indo-European *dÊ°ehâk-\nProto-Indo-European *-yÃ©ti\nProto-Indo-European *dÊ°hâkyÃ©ti\nProto-Italic *Î¸akjÅ\nProto-Italic *fakjÅ\nLatin faciÅ\nProto-Indo-European *-yá¸hâs\nProto-Italic *-jÄs\nLatin -iÄs\nLatin faciÄs\nLate Latin facia\nOld French facebor.\nMiddle English face\nEnglish face\nFrom Middle English face, from Old French face, from Late Latin facia, from Latin faciÄs (âform, appearanceâ). Doublet of facies. Displaced native onlete (âface, countenance, appearanceâ), anleth (âfaceâ), from Old English anwlite, andwlita, compare German Antlitz; Old English ansÄ«en (âfaceâ), Middle English neb (âface, noseâ) (from Old English nebb), Middle English ler, leor, leer (âface, cheek, countenanceâ) (from Old English hlÄor), and non-native Middle English vis (âface, appearance, lookâ) (from Old French vis) and Middle English chere (âfaceâ) from Old French chere.\nIn the sense of face as in reputation, influenced by Chinese é¢å­ (miÃ nzi) or èï¼è¸ (liÇn), both of which mean literally the front of the head and metaphorically one's public image. See lose face.",
+        "senses": [
+          {
+            "glosses": [
+              "The front part of the head of a human or other animal, featuring the eyes, nose, and mouth, and the surrounding area."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One's facial expression."
+            ],
+            "tags": [
+              "informal",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "A distorted facial expression; an expression of displeasure, insult, etc."
+            ],
+            "tags": [
+              "informal",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "The amount expressed on a bill, note, bond, etc., without any interest or discount; face value."
+            ],
+            "tags": [
+              "informal",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "The mouth."
+            ],
+            "tags": [
+              "informal",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "Makeup; one's complete facial cosmetic application."
+            ],
+            "tags": [
+              "informal",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "Public image; outward appearance."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Good reputation; standing, in the eyes of others; dignity; prestige."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Shameless confidence; boldness; effrontery."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "An aspect of the character or nature of someone or something."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Presence; sight; front."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "A person; the self; (reflexively) oneself."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "A familiar or well-known person; a member of a particular scene, such as the music or fashion scene."
+            ],
+            "tags": [
+              "figuratively",
+              "informal"
+            ]
+          },
+          {
+            "glosses": [
+              "A headlining wrestler with a persona embodying heroic or virtuous traits and who is regarded as a \"good guy\", especially one who is handsome and well-conditioned; a baby face."
+            ],
+            "tags": [
+              "figuratively",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "The frontal aspect of something."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The frontal aspect of something.",
+              "The numbered dial of a clock or watch; the clock face."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The directed force of something."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Any surface, especially a front or outer one."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Any of the flat bounding surfaces of a polyhedron; more generally, any of the bounding pieces of a polytope of any dimension."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The front surface of a bat."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The part of a golf club that hits the ball."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The head of a lion, shown face-on and cut off immediately behind the ears."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The side of the card that shows its value (as opposed to the back side, which looks the same on all cards of the deck)."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The player character, especially as opposed to minions or other entities which might absorb damage instead of the player character."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The width of a pulley, or the length of a cog from end to end."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The exposed surface of the mineral deposit where it is being mined. Also the exposed end surface of a tunnel where digging may still be in progress."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A typeface."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A mode of regard, whether favourable or unfavourable; favour or anger."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°ehâ-\nProto-Indo-European *dÊ°ehâk-\nProto-Indo-European *-yÃ©ti\nProto-Indo-European *dÊ°hâkyÃ©ti\nProto-Italic *Î¸akjÅ\nProto-Italic *fakjÅ\nLatin faciÅ\nProto-Indo-European *-yá¸hâs\nProto-Italic *-jÄs\nLatin -iÄs\nLatin faciÄs\nLate Latin facia\nOld French facebor.\nMiddle English face\nEnglish face\nFrom Middle English face, from Old French face, from Late Latin facia, from Latin faciÄs (âform, appearanceâ). Doublet of facies. Displaced native onlete (âface, countenance, appearanceâ), anleth (âfaceâ), from Old English anwlite, andwlita, compare German Antlitz; Old English ansÄ«en (âfaceâ), Middle English neb (âface, noseâ) (from Old English nebb), Middle English ler, leor, leer (âface, cheek, countenanceâ) (from Old English hlÄor), and non-native Middle English vis (âface, appearance, lookâ) (from Old French vis) and Middle English chere (âfaceâ) from Old French chere.\nIn the sense of face as in reputation, influenced by Chinese é¢å­ (miÃ nzi) or èï¼è¸ (liÇn), both of which mean literally the front of the head and metaphorically one's public image. See lose face.",
+        "senses": [
+          {
+            "glosses": [
+              "To position oneself or itself so as to have one's face closest to (something)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To have its front closest to, or in the direction of (something else)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To cause (something) to turn or present a face or front, as in a particular direction."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To improve the display of stock by ensuring items aren't upside down or back to front and are pulled forwards."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be presented or confronted with; to have in prospect."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To deal with (a difficult situation or person); to accept (facts, reality, etc.) even when undesirable."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To have the front in a certain direction."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To have as an opponent."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be the batsman on strike."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To confront impudently; to bully."
+            ],
+            "tags": [
+              "dialectal",
+              "obsolete",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To cover in front, for ornament, protection, etc.; to put a facing upon."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To line near the edge, especially with a different material."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To cover with better, or better appearing, material than the mass consists of, for purpose of deception, as the surface of a box of tea, a barrel of sugar, etc."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To make the surface of (anything) flat or smooth; to dress the face of (a stone, a casting, etc.); especially, in turning, to shape or smooth the flat (transverse) surface of, as distinguished from the cylindrical (axial) surface."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To smoke (as, a joint or blunt) entirely by oneself."
+            ],
+            "tags": [
+              "slang",
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°ehâ-\nProto-Indo-European *dÊ°ehâk-\nProto-Indo-European *-yÃ©ti\nProto-Indo-European *dÊ°hâkyÃ©ti\nProto-Italic *Î¸akjÅ\nProto-Italic *fakjÅ\nLatin faciÅ\nProto-Indo-European *-yá¸hâs\nProto-Italic *-jÄs\nLatin -iÄs\nLatin faciÄs\nLate Latin facia\nOld French facebor.\nMiddle English face\nEnglish face\nFrom Middle English face, from Old French face, from Late Latin facia, from Latin faciÄs (âform, appearanceâ). Doublet of facies. Displaced native onlete (âface, countenance, appearanceâ), anleth (âfaceâ), from Old English anwlite, andwlita, compare German Antlitz; Old English ansÄ«en (âfaceâ), Middle English neb (âface, noseâ) (from Old English nebb), Middle English ler, leor, leer (âface, cheek, countenanceâ) (from Old English hlÄor), and non-native Middle English vis (âface, appearance, lookâ) (from Old French vis) and Middle English chere (âfaceâ) from Old French chere.\nIn the sense of face as in reputation, influenced by Chinese é¢å­ (miÃ nzi) or èï¼è¸ (liÇn), both of which mean literally the front of the head and metaphorically one's public image. See lose face.",
+        "senses": [
+          {
+            "glosses": [
+              "Intensely."
+            ],
+            "tags": [
+              "not-comparable",
+              "slang"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 125,
+    "word": "avoid",
+    "source": "https://kaikki.org/dictionary/English/meaning/a/av/avoid.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English avoiden, from Anglo-Norman avoider, Old French esvuidier (âto empty outâ), from es- + vuidier, from Vulgar Latin *vocitÄre < Vulgar Latin *vocitum, ultimately related to Latin vacuus. Displaced native Old English forbÅ«gan (literally âto bend away fromâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To try not to meet or communicate with (a person); to shun."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To stay out of the way of (something harmful)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To keep away from; to keep clear of; to stay away from."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To try not to do something or to have something happen."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make empty; to clear."
+            ],
+            "tags": [
+              "obsolete",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make void, to annul; to refute (especially a contract)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To defeat or evade; to invalidate."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To emit or throw out; to void."
+            ],
+            "tags": [
+              "obsolete",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To leave, evacuate; to leave as empty, to withdraw or come away from."
+            ],
+            "tags": [
+              "obsolete",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To get rid of."
+            ],
+            "tags": [
+              "obsolete",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To retire; to withdraw, depart, go away."
+            ],
+            "tags": [
+              "intransitive",
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "To become void or vacant."
+            ],
+            "tags": [
+              "intransitive",
+              "obsolete"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 126,
+    "word": "solve",
+    "source": "https://kaikki.org/dictionary/English/meaning/s/so/solve.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English solven, from Latin solvÅ.",
+        "senses": [
+          {
+            "glosses": [
+              "To find an answer or solution to a problem or question; to work out."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "to find out the perpetrator, the motive etc (of crime)"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To find the values of variables that satisfy a system of equations and/or inequalities."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To algebraically manipulate an equation or inequality into a form that isolates a chosen variable on one side, so that the other side consists of an expression that may be used to generate solutions."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To loosen or separate the parts of."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To loosen or separate the parts of.",
+              "To dissolve"
+            ],
+            "tags": [
+              "archaic",
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English solven, from Latin solvÅ.",
+        "senses": [
+          {
+            "glosses": [
+              "A solution; an explanation."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 127,
+    "word": "trouble",
+    "source": "https://kaikki.org/dictionary/English/meaning/t/tr/trouble.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Verb is from Middle English troublen, trouble, borrowed from Old French troubler, trobler, trubler, metathetic variants of tourbler, torbler, turbler, from Vulgar Latin *turbulÅ, from Latin turbula (âdisorderly group, a little crowd or peopleâ), diminutive of turba (âstir; crowdâ). The noun is from Middle English trouble, troble, from Old French troble, from the verb.",
+        "senses": [
+          {
+            "glosses": [
+              "A distressing or dangerous situation."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A difficulty, problem, condition, or action contributing to such a situation."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A person liable to place others or themselves in such a situation."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The state of being troubled, disturbed, or distressed mentally; unease, disquiet."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Objectionable feature of something or someone; problem, drawback, weakness, failing, or shortcoming."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Violent or turbulent occurrence or event; unrest, disturbance."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Efforts taken or expended, typically beyond the normal required."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Difficulty in doing something."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Health problems, ailment, generally of some particular part of the body."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A malfunction."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Liability to punishment; conflict with authority."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A fault or interruption in a stratum."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Wife. Clipping of trouble and strife."
+            ],
+            "tags": [
+              "Cockney",
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An unplanned, unwanted or undesired pregnancy."
+            ],
+            "tags": [
+              "countable",
+              "dated",
+              "slang",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "Verb is from Middle English troublen, trouble, borrowed from Old French troubler, trobler, trubler, metathetic variants of tourbler, torbler, turbler, from Vulgar Latin *turbulÅ, from Latin turbula (âdisorderly group, a little crowd or peopleâ), diminutive of turba (âstir; crowdâ). The noun is from Middle English trouble, troble, from Old French troble, from the verb.",
+        "senses": [
+          {
+            "glosses": [
+              "To disturb, stir up, agitate (a medium, especially water)."
+            ],
+            "tags": [
+              "archaic",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To mentally distress; to cause (someone) to be anxious or perplexed."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "In weaker sense: to bother or inconvenience."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To physically afflict."
+            ],
+            "tags": [
+              "transitive",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "To take pains (to do something); to bother."
+            ],
+            "tags": [
+              "intransitive",
+              "reflexive"
+            ]
+          },
+          {
+            "glosses": [
+              "To worry; to be anxious."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 128,
+    "word": "issue",
+    "source": "https://kaikki.org/dictionary/English/meaning/i/is/issue.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâÃ©ÇµÊ°\nProto-Indo-European *-s\nProto-Indo-European *hâÃ©ÇµÊ°s\nProto-Italic *eks\nLatin ex\nLatin ex-\nLatin eÅ\nLatin exeÅ\nOld French issir\nOld French issuebor.\nMiddle English issue\nEnglish issue\nFrom Middle English issue, from Old French issue (âan exit, a way outâ), feminine past participle of issir (âto exitâ), from Latin exeÅ (âgo out, exitâ), from prefix ex- (âoutâ) + eÅ (âgoâ).\nThe legal meaning originated from the concept of \"the end or result of pleadings in a suit (by presenting the point to be determined by trial),\" leading to the sense of \"the controversy over facts in a trial\" (early 14th century, Anglo-French). This later extended to mean \"a point of contention between two parties\" (early 15th century) and more generally, \"an important point to be decided\" (1836). Consequently, the verbal phrase take issue with emerged in 1797 (preceded by join issue in the 1690s), meaning \"to adopt an affirmative or negative stance in a dispute with another.\" The expression to have issues, meaning \"to have unresolved conflicts,\" dates to 1990.",
+        "senses": [
+          {
+            "glosses": [
+              "The action or an instance of flowing or coming out, an outflow",
+              "A movement of soldiers towards an enemy, a sortie."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "The action or an instance of flowing or coming out, an outflow",
+              "The outflow of a bodily fluid, particularly (now rare) in abnormal amounts."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "The bodily fluid drained through a natural or artificial issue."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "Offspring: one's natural child or children."
+            ],
+            "tags": [
+              "historical",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "Progeny: all one's lineal descendants."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "A race of people considered as the descendants of some common ancestor."
+            ],
+            "tags": [
+              "figuratively",
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "The produce or income derived from farmland or rental properties."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "Income derived from fines levied by a court or law-enforcement officer; the fines themselves."
+            ],
+            "tags": [
+              "historical",
+              "rare"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "The entrails of a slaughtered animal."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "Any action or deed performed by a person."
+            ],
+            "tags": [
+              "obsolete",
+              "rare"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "Luck considered as the favor or disfavor of nature, the gods, or God."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "A single edition of a newspaper or other periodical publication."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "The entire set of some item printed and disseminated during a certain period, particularly (publishing) a single printing of a particular edition of a work when contrasted with other print runs."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "The entire set of something; all of something."
+            ],
+            "tags": [
+              "figuratively",
+              "usually",
+              "with-definite-article"
+            ]
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "Any financial instrument issued by a company."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Someone or something that flows out or comes out",
+              "The loan of a book etc. from a library to a patron; all such loans by a given library during a given period."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The means or opportunity by which something flows or comes out, particularly"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The means or opportunity by which something flows or comes out",
+              "A sewer."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "The place where something flows or comes out, an outlet",
+              "An exit from a room or building."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "The place where something flows or comes out, an outlet",
+              "A confluence: the mouth of a river; the outlet of a lake or other body of water."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "The action or an instance of sending something out, particularly"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The action or an instance of sending something out",
+              "A small incision, tear, or artificial ulcer, used to drain fluid and usually held open with a pea or other small object."
+            ],
+            "tags": [
+              "historical"
+            ]
+          },
+          {
+            "glosses": [
+              "The action or an instance of sending something out",
+              "The production or distribution of something for general use."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The action or an instance of sending something out",
+              "The distribution of something (particularly rations or standardized provisions) to someone or some group."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The action or an instance of sending something out",
+              "The action or an instance of a company selling bonds, stock, or other securities."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Any question or situation to be resolved, particularly"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Any question or situation to be resolved",
+              "A point of law or fact in dispute or question in a legal action presented for resolution by the court."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Any question or situation to be resolved",
+              "Anything in dispute, an area of disagreement whose resolution is being debated or decided."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Any question or situation to be resolved",
+              "A difficult choice between two alternatives, a dilemma."
+            ],
+            "tags": [
+              "obsolete",
+              "rare"
+            ]
+          },
+          {
+            "glosses": [
+              "Any question or situation to be resolved",
+              "A psychological or emotional difficulty, (now informal, figurative and usually euphemistic) any problem or concern considered as a vague and intractable difficulty."
+            ],
+            "tags": [
+              "US",
+              "plural-normally"
+            ]
+          },
+          {
+            "glosses": [
+              "The action or an instance of concluding something",
+              "The end of any action or process."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "The action or an instance of concluding something",
+              "The end of any period of time."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "The end result of an event or events, any result or outcome, particularly"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The end result of an event or events, any result or outcome",
+              "The result of a discussion or negotiation, an agreement."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "The end result of an event or events, any result or outcome",
+              "The result of an investigation or consideration, a conclusion."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "The action or an instance of feeling some emotion."
+            ],
+            "tags": [
+              "archaic",
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "The action or an instance of leaving any state or condition."
+            ],
+            "tags": [
+              "archaic",
+              "figuratively"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâÃ©ÇµÊ°\nProto-Indo-European *-s\nProto-Indo-European *hâÃ©ÇµÊ°s\nProto-Italic *eks\nLatin ex\nLatin ex-\nLatin eÅ\nLatin exeÅ\nOld French issir\nOld French issuebor.\nMiddle English issue\nEnglish issue\nFrom Middle English issue, from Old French issue (âan exit, a way outâ), feminine past participle of issir (âto exitâ), from Latin exeÅ (âgo out, exitâ), from prefix ex- (âoutâ) + eÅ (âgoâ).\nThe legal meaning originated from the concept of \"the end or result of pleadings in a suit (by presenting the point to be determined by trial),\" leading to the sense of \"the controversy over facts in a trial\" (early 14th century, Anglo-French). This later extended to mean \"a point of contention between two parties\" (early 15th century) and more generally, \"an important point to be decided\" (1836). Consequently, the verbal phrase take issue with emerged in 1797 (preceded by join issue in the 1690s), meaning \"to adopt an affirmative or negative stance in a dispute with another.\" The expression to have issues, meaning \"to have unresolved conflicts,\" dates to 1990.",
+        "senses": [
+          {
+            "glosses": [
+              "To flow out, to proceed from, to come out or from."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To rush out, to sally forth."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To extend into, to open onto."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To turn out in a certain way, to result in."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To end up as, to turn out being, to become as a result."
+            ],
+            "tags": [
+              "archaic",
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To come to a point in fact or law on which the parties join issue."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To send out; to put into circulation."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To deliver for use."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To deliver by authority."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

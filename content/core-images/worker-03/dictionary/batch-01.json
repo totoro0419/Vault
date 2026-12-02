@@ -1,0 +1,4642 @@
+[
+  {
+    "section": "basic",
+    "id": 605,
+    "word": "restaurant",
+    "source": "https://kaikki.org/dictionary/English/meaning/r/re/restaurant.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Italic *wre-\nLatin re-\nProto-Indo-European *stehâ-\nProto-Indo-European *sthâu-ro-der.\nProto-Italic *stauros\nLatin *staurÅ\nLatin restaurÄrelbor.\nOld French restorer\nFrench restaurer\nFrench restaurantbor.\nEnglish restaurant\nBorrowed from French restaurant, present participle of the verb restaurer, corresponding to Latin restaurans, restaurantis, present participle of restauro (âto restoreâ), from the name of the 'restorative' soup served in the first establishments.",
+        "senses": [
+          {
+            "glosses": [
+              "An eating establishment in which diners are served food, usually by waiters at their tables but sometimes (as in a fast food restaurant) at a counter."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 606,
+    "word": "dark",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/da/dark.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English derk, from Old English deorc, from Proto-West Germanic *derk (âdarkâ), of uncertain origin, but possibly from Proto-Indo-European *dÊ°erg- (âdim, dullâ), from Proto-Indo-European *dÊ°er- (âdull, dirtyâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Having an absolute or (more often) relative lack of light."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Having an absolute or (more often) relative lack of light.",
+              "Extinguished."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Having an absolute or (more often) relative lack of light.",
+              "Deprived of sight; blind."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Transmitting, reflecting, or receiving inadequate light to render timely discernment or comprehension"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Dull or deeper in hue; not bright or light."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Ambiguously or unclearly expressed."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Marked by or conducted with secrecy."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Marked by or conducted with secrecy.",
+              "Having racing capability not widely known."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Without moral or spiritual light; sinister, malevolent, malign."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Conducive to hopelessness; depressing or bleak."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Lacking progress in science or the arts."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Extremely sad, depressing, or somber, typically due to, or marked by, a tragic or undesirable event."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "With emphasis placed on the unpleasant and macabre aspects of life; said of a work of fiction, a work of nonfiction presented in narrative form, or a portion of either."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Off the air; not transmitting."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English derk, derke, dirke, dyrke, from the adjective (see above), or possibly from an unrecorded Old English *dierce, *diercu (âdark, darknessâ).",
+        "senses": [
+          {
+            "glosses": [
+              "A complete or (more often) partial absence of light."
+            ],
+            "tags": [
+              "uncountable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Ignorance."
+            ],
+            "tags": [
+              "uncountable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Nightfall."
+            ],
+            "tags": [
+              "uncountable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "A dark shade or dark passage in a painting, engraving, etc."
+            ],
+            "tags": [
+              "uncountable",
+              "usually"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "3",
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°erg-\nProto-Indo-European *dÊ°erg-o-s\nProto-Germanic *derkaz?\nProto-West Germanic *derk\nProto-Indo-European *-hâ\nProto-Indo-European *-Ã©hâ\nProto-Indo-European *-yÃ©ti\nProto-Indo-European *-ehâyÃ©ti\nProto-Indo-European *-hâti\nProto-Germanic *-ÅnÄ\nProto-West Germanic *-Ån\nProto-West Germanic *derkÅn\nOld English deorcian\nMiddle English derken\nEnglish dark\nInherited from Middle English derken, from Old English deorcian, from Proto-West Germanic *derkÅn, from *derk (âdirty, darkâ) + *-Ån.",
+        "senses": [
+          {
+            "glosses": [
+              "To grow or become dark, darken."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To remain in the dark, lurk, lie hidden or concealed."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make dark, darken; to obscure."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 607,
+    "word": "okay",
+    "source": "https://kaikki.org/dictionary/English/meaning/o/ok/okay.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "A respelling of OK.",
+        "senses": [
+          {
+            "glosses": [
+              "Alternative spelling of OK."
+            ],
+            "tags": [
+              "alt-of",
+              "alternative"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "A respelling of OK.",
+        "senses": [
+          {
+            "glosses": [
+              "Alternative spelling of OK."
+            ],
+            "tags": [
+              "alt-of",
+              "alternative"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "A respelling of OK.",
+        "senses": [
+          {
+            "glosses": [
+              "Alternative spelling of OK."
+            ],
+            "tags": [
+              "alt-of",
+              "alternative"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": null,
+        "etymology_text": "A respelling of OK.",
+        "senses": [
+          {
+            "glosses": [
+              "Alternative spelling of OK."
+            ],
+            "tags": [
+              "alt-of",
+              "alternative"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "intj",
+        "etymology_number": null,
+        "etymology_text": "A respelling of OK.",
+        "senses": [
+          {
+            "glosses": [
+              "Alternative spelling of OK."
+            ],
+            "tags": [
+              "alt-of",
+              "alternative"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 608,
+    "word": "daughter",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/da/daughter.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English doghter, doughter, from Old English dohtor (âdaughterâ), from Proto-West Germanic *dohter, from Proto-Germanic *duhtÄr, from Proto-Indo-European *dÊ°ughâtá¸r.",
+        "senses": [
+          {
+            "glosses": [
+              "Oneâs female offspring."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A female descendant."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A daughter language."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A nuclide left over from radioactive decay."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A descendant."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A female character of a creator."
+            ],
+            "tags": [
+              "broadly"
+            ]
+          },
+          {
+            "glosses": [
+              "A familiar address to a female person from an older or otherwise more authoritative person."
+            ],
+            "tags": [
+              "derogatory",
+              "informal",
+              "sometimes",
+              "uncommon"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 609,
+    "word": "post",
+    "source": "https://kaikki.org/dictionary/English/meaning/p/po/post.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Indo-European *per-der.?\nProto-Indo-European *per-der.?\nProto-Indo-European *pÃ©r\nProto-Indo-European *-o\nProto-Indo-European *prÃ³\nProto-Indo-European *stehâ-\nProto-Indo-European *-is\nProto-Indo-European *prÌ¥-sthâ-i-s\nProto-Italic *porstis\nProto-Indo-European *hâep\nProto-Indo-European *-o\nProto-Indo-European *hâepÃ³\nProto-Indo-European *hâpÃ³\nProto-Indo-European *stehâ-\nProto-Indo-European *-is\nProto-Indo-European *hâpÃ³-sthâ-i-s\nProto-Italic *postis\nLatin postisbor.\nOld English post\nâ²\nLatin postisder.\nOld French postbor.\nMiddle English post\nEnglish post\nInherited from Middle English post, from Old English post (âpillar, door-postâ) and Old French post (âpost, upright beamâ), both from Latin postis (âdoor, post, doorpostâ).",
+        "senses": [
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost.",
+              "A pole erected to mark a spot."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost.",
+              "The stakes that mark the beginning or end of a horse race"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost.",
+              "The doorpost of a victualler's shop or inn, on which were chalked the scores of customers; hence, a score; a debt."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost.",
+              "A goalpost."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost.",
+              "A long, narrow piece inserted into a root canal to provide retention for a crown."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost.",
+              "A stud; a two-by-four."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A long dowel or plank protruding from the ground; a fencepost; a lightpost.",
+              "The wire-like core of metal in an earring."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A pole in a battery."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A prolonged final melody note, among moving harmony notes."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A printing paper size measuring 19.25 inches x 15.5 inches."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The vertical part of a crochet stitch."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Indo-European *per-der.?\nProto-Indo-European *per-der.?\nProto-Indo-European *pÃ©r\nProto-Indo-European *-o\nProto-Indo-European *prÃ³\nProto-Indo-European *stehâ-\nProto-Indo-European *-is\nProto-Indo-European *prÌ¥-sthâ-i-s\nProto-Italic *porstis\nProto-Indo-European *hâep\nProto-Indo-European *-o\nProto-Indo-European *hâepÃ³\nProto-Indo-European *hâpÃ³\nProto-Indo-European *stehâ-\nProto-Indo-European *-is\nProto-Indo-European *hâpÃ³-sthâ-i-s\nProto-Italic *postis\nLatin postisbor.\nOld English post\nâ²\nLatin postisder.\nOld French postbor.\nMiddle English post\nEnglish post\nInherited from Middle English post, from Old English post (âpillar, door-postâ) and Old French post (âpost, upright beamâ), both from Latin postis (âdoor, post, doorpostâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To hang (a notice) in a conspicuous manner for general review."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To announce publicly; to publish."
+            ],
+            "tags": [
+              "broadly",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To hold up to public blame or reproach; to advertise opprobriously; to denounce by public proclamation."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To carry (an account) from the journal to the ledger."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To inform; to give the news to; to make acquainted with the details of a subject; often with up."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To deposit a payment that may or may not be returned.",
+              "To pay (a stake or blind)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To deposit a payment that may or may not be returned.",
+              "To pay bail."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâep\nProto-Indo-European *-o\nProto-Indo-European *hâepÃ³\nProto-Indo-European *hâpÃ³\nProto-Italic *po\nProto-Indo-European *teá¸±-\nProto-Indo-European *-Ã©yti\nProto-Indo-European *tá¸±Ã©ytibf.\nProto-Indo-European *tá¸±ey-\nProto-Indo-European *-nÃ©-\nProto-Indo-European *-ti\nProto-Indo-European *tá¸±inÃ©ti\nProto-Italic *sinÅ\nProto-Italic *pozinÅ\nLatin pÅnÅ\nLatin posita\nItalian postader.\nMiddle French postebor.\nEnglish post\nBorrowed from Middle French poste, from Italian posta (âstopping-place for coachesâ), feminine of posto (âplaced, situatedâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Each of a series of men stationed at specific places along a postroad, with responsibility for relaying letters and dispatches of the monarch (and later others) along the route."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "A station, or one of a series of stations, established for the refreshment and accommodation of travellers on some recognized route."
+            ],
+            "tags": [
+              "dated"
+            ]
+          },
+          {
+            "glosses": [
+              "A military base; the place at which a soldier or a body of troops is stationed; also, the troops at such a station."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Someone who travels express along a set route carrying letters and dispatches; a courier."
+            ],
+            "tags": [
+              "historical"
+            ]
+          },
+          {
+            "glosses": [
+              "An organisation for delivering letters, parcels etc., or the service provided by such an organisation."
+            ],
+            "tags": [
+              "Australia",
+              "India",
+              "Ireland",
+              "New-Zealand",
+              "UK"
+            ]
+          },
+          {
+            "glosses": [
+              "A single delivery of letters; the letters or deliveries that make up a single batch delivered to one person or one address."
+            ],
+            "tags": [
+              "Australia",
+              "India",
+              "Ireland",
+              "New-Zealand",
+              "UK"
+            ]
+          },
+          {
+            "glosses": [
+              "A message posted in an electronic or Internet forum, or on a blog, etc."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A moderate to deep passing route in which a receiver runs 10-20 yards from the line of scrimmage straight down the field, then cuts toward the middle of the field (towards the facing goalposts) at a 45-degree angle."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Haste or speed, like that of a messenger or mail carrier."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          },
+          {
+            "glosses": [
+              "One who has charge of a station, especially a postal station."
+            ],
+            "tags": [
+              "obsolete"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "2",
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâep\nProto-Indo-European *-o\nProto-Indo-European *hâepÃ³\nProto-Indo-European *hâpÃ³\nProto-Italic *po\nProto-Indo-European *teá¸±-\nProto-Indo-European *-Ã©yti\nProto-Indo-European *tá¸±Ã©ytibf.\nProto-Indo-European *tá¸±ey-\nProto-Indo-European *-nÃ©-\nProto-Indo-European *-ti\nProto-Indo-European *tá¸±inÃ©ti\nProto-Italic *sinÅ\nProto-Italic *pozinÅ\nLatin pÅnÅ\nLatin posita\nItalian postader.\nMiddle French postebor.\nEnglish post\nBorrowed from Middle French poste, from Italian posta (âstopping-place for coachesâ), feminine of posto (âplaced, situatedâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To travel with relays of horses; to travel by post horses, originally as a courier."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To travel quickly; to hurry."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To send (an item of mail etc.) through the postal service."
+            ],
+            "tags": [
+              "Australia",
+              "India",
+              "Ireland",
+              "New-Zealand",
+              "UK"
+            ]
+          },
+          {
+            "glosses": [
+              "To rise and sink in the saddle, in accordance with the motion of the horse, especially in trotting."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To publish (a message) to a newsgroup, forum, blog, etc."
+            ],
+            "tags": [
+              "Internet"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": "2",
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâep\nProto-Indo-European *-o\nProto-Indo-European *hâepÃ³\nProto-Indo-European *hâpÃ³\nProto-Italic *po\nProto-Indo-European *teá¸±-\nProto-Indo-European *-Ã©yti\nProto-Indo-European *tá¸±Ã©ytibf.\nProto-Indo-European *tá¸±ey-\nProto-Indo-European *-nÃ©-\nProto-Indo-European *-ti\nProto-Indo-European *tá¸±inÃ©ti\nProto-Italic *sinÅ\nProto-Italic *pozinÅ\nLatin pÅnÅ\nLatin posita\nItalian postader.\nMiddle French postebor.\nEnglish post\nBorrowed from Middle French poste, from Italian posta (âstopping-place for coachesâ), feminine of posto (âplaced, situatedâ).",
+        "senses": [
+          {
+            "glosses": [
+              "With the post, on post-horses; by a relay of horses (changing at every staging-post); hence, express, with speed, quickly."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Sent via the postal service."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "3",
+        "etymology_text": "Probably from French poste.",
+        "senses": [
+          {
+            "glosses": [
+              "An assigned station; a guard post."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An appointed position in an organization, job."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "3",
+        "etymology_text": "Probably from French poste.",
+        "senses": [
+          {
+            "glosses": [
+              "To enter (a name) on a list, as for service, promotion, etc."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To assign to a station; to set; to place."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "prep",
+        "etymology_number": "4",
+        "etymology_text": "Etymology tree\nProto-Indo-European *pÃ³s\nProto-Indo-European *-ti\nProto-Indo-European *pÃ³sti\nProto-Italic *posti\nOld Latin poste\nLatin postlbor.\nEnglish post\nLearned borrowing from Latin post.",
+        "senses": [
+          {
+            "glosses": [
+              "Synonym of after, particularly used with historical dating."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "5",
+        "etymology_text": "Clipping of post-production.",
+        "senses": [
+          {
+            "glosses": [
+              "Post-production."
+            ],
+            "tags": [
+              "informal",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "6",
+        "etymology_text": "Clipping of post mortem.",
+        "senses": [
+          {
+            "glosses": [
+              "A post mortem (an investigation of a body's cause of death)."
+            ],
+            "tags": [
+              "informal"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 610,
+    "word": "newspaper",
+    "source": "https://kaikki.org/dictionary/English/meaning/n/ne/newspaper.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From news + paper.",
+        "senses": [
+          {
+            "glosses": [
+              "A publication, usually published daily or weekly, containing news and other articles. Traditionally a print publication typically printed on cheap, low-quality paper; today usually digital and often also available in print."
+            ],
+            "tags": [
+              "countable"
+            ]
+          },
+          {
+            "glosses": [
+              "The news organization that produces such a publication."
+            ],
+            "tags": [
+              "countable",
+              "metonymically"
+            ]
+          },
+          {
+            "glosses": [
+              "A quantity of or one of the types of paper on which newspapers are printed."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From news + paper.",
+        "senses": [
+          {
+            "glosses": [
+              "To cover with newspaper."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To engage in the business of journalism"
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To harass somebody through newspaper articles."
+            ],
+            "tags": [
+              "obsolete",
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 611,
+    "word": "conclusion",
+    "source": "https://kaikki.org/dictionary/English/meaning/c/co/conclusion.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English, borrowed from Old French conclusion, from Latin conclÅ«siÅ, from the past participle stem of conclÅ«dere (âto concludeâ), from con- + claudÅ, ultimately from Proto-Indo-European *klehâu- (âkey, hook, nailâ). By surface analysis, conclude + -sion.",
+        "senses": [
+          {
+            "glosses": [
+              "The end, finish, close or last part of something."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The outcome or result of a process or act."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A decision reached after careful thought."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "In an argument or syllogism, the proposition that follows as a necessary consequence of the premises."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An experiment, or something from which a conclusion may be drawn."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The end or close of a pleading, for example, the formal ending of an indictment, \"against the peace\", etc."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An estoppel or bar by which a person is held to a particular position."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "arrangement; settlement."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 612,
+    "word": "clock",
+    "source": "https://kaikki.org/dictionary/English/meaning/c/cl/clock.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Celtic *klokkosder.?\nEarly Medieval Latin cloccader.\nOld Northern French cloquebor.\nOld Dutch *klokka\nMiddle Dutch clockebor.\nMiddle English clokke\nEnglish clock\nFirst use appears c. 1370. From Middle English clokke, clok, cloke (âclockâ), from Middle Dutch clocke (âbell, clockâ), from Old Dutch *klokka, from Medieval Latin clocca (âbell, clock, cloakâ), probably of Celtic origin, from Proto-Celtic *klokkos (âbellâ) (compare Welsh cloch (âbellâ), Old Irish cloc (âbell, clockâ)), either onomatopoeic or from Proto-Indo-European *klek- (âto laugh, cackleâ) (compare Proto-Germanic *hlahjanÄ (âto laughâ)). Cognate with Old English clucge (âbellâ), Saterland Frisian Klokke (âbell, clockâ), Dutch klok (âclock, bellâ), Low German Klock (âbell, clockâ), German Glocke (âbellâ), Danish and Norwegian klokke (âclock, bellâ), Faroese klokka (âclock, bellâ), Icelandic klukka (âclock, bellâ), Swedish klocka (âclock, bellâ), Asturian llueca (âcowbellâ), Galician and Portuguese choca (âcowbellâ), Doublet of cloak and cloche.\n\"Seed head of a dandelion\" sense from a children's game in which one supposedly tells the time by counting the number of puffs taken to blow away all the seeds, each puff representing one hour of the day.",
+        "senses": [
+          {
+            "glosses": [
+              "Any device or mechanism that enables time to be measured or regulated."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any device or mechanism that enables time to be measured or regulated.",
+              "In particular, a mechanical or electronic device that indicates the time of day through hands or a numeric display, and sometimes also through chimes."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any device or mechanism that enables time to be measured or regulated.",
+              "A time clock."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any device or mechanism that enables time to be measured or regulated.",
+              "An electrical signal that synchronizes timing among digital circuits of semiconductor chips or modules."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any device or mechanism that enables time to be measured or regulated.",
+              "A CPU clock cycle, or T-state."
+            ],
+            "tags": [
+              "countable",
+              "informal",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any device or mechanism that enables time to be measured or regulated.",
+              "A watch (timepiece)."
+            ],
+            "tags": [
+              "UK",
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A common noun relating to an instrument that measures or keeps track of time."
+            ],
+            "tags": [
+              "attributive",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The odometer of a motor vehicle."
+            ],
+            "tags": [
+              "UK",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The seed head of a dandelion."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A luck-based patience or solitaire card game with the cards laid out to represent the face of a clock."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A face; the head."
+            ],
+            "tags": [
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Celtic *klokkosder.?\nEarly Medieval Latin cloccader.\nOld Northern French cloquebor.\nOld Dutch *klokka\nMiddle Dutch clockebor.\nMiddle English clokke\nEnglish clock\nFirst use appears c. 1370. From Middle English clokke, clok, cloke (âclockâ), from Middle Dutch clocke (âbell, clockâ), from Old Dutch *klokka, from Medieval Latin clocca (âbell, clock, cloakâ), probably of Celtic origin, from Proto-Celtic *klokkos (âbellâ) (compare Welsh cloch (âbellâ), Old Irish cloc (âbell, clockâ)), either onomatopoeic or from Proto-Indo-European *klek- (âto laugh, cackleâ) (compare Proto-Germanic *hlahjanÄ (âto laughâ)). Cognate with Old English clucge (âbellâ), Saterland Frisian Klokke (âbell, clockâ), Dutch klok (âclock, bellâ), Low German Klock (âbell, clockâ), German Glocke (âbellâ), Danish and Norwegian klokke (âclock, bellâ), Faroese klokka (âclock, bellâ), Icelandic klukka (âclock, bellâ), Swedish klocka (âclock, bellâ), Asturian llueca (âcowbellâ), Galician and Portuguese choca (âcowbellâ), Doublet of cloak and cloche.\n\"Seed head of a dandelion\" sense from a children's game in which one supposedly tells the time by counting the number of puffs taken to blow away all the seeds, each puff representing one hour of the day.",
+        "senses": [
+          {
+            "glosses": [
+              "To measure the duration of."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To measure the speed of."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To hit (someone) heavily."
+            ],
+            "tags": [
+              "slang",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To notice; to take notice of (someone or something)."
+            ],
+            "tags": [
+              "informal",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To recognize; to assess, register."
+            ],
+            "tags": [
+              "informal",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To identify (someone) as having some attribute (for example, being trans or gay)."
+            ],
+            "tags": [
+              "informal",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To falsify the reading of the odometer of a vehicle."
+            ],
+            "tags": [
+              "UK",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "To beat a video game."
+            ],
+            "tags": [
+              "Australia",
+              "New-Zealand",
+              "UK",
+              "slang",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To expose or attack someone, typically in a targeted and insulting manner."
+            ],
+            "tags": [
+              "ambitransitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "Uncertain; designs may have originally been bell-shaped and thus related to Etymology 1, above.",
+        "senses": [
+          {
+            "glosses": [
+              "A pattern near the heel of a sock or stocking."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "2",
+        "etymology_text": "Uncertain; designs may have originally been bell-shaped and thus related to Etymology 1, above.",
+        "senses": [
+          {
+            "glosses": [
+              "To ornament (e.g. the side of a stocking) with figured work."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "3",
+        "etymology_text": null,
+        "senses": [
+          {
+            "glosses": [
+              "A large beetle, especially the European dung beetle (Geotrupes stercorarius)."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "4",
+        "etymology_text": "From Middle English clokken, from Old English cloccian, ultimately imitative; compare Dutch klokken, English cluck.",
+        "senses": [
+          {
+            "glosses": [
+              "To make the sound of a hen; to cluck."
+            ],
+            "tags": [
+              "Scotland",
+              "dated",
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To hatch."
+            ],
+            "tags": [
+              "Scotland",
+              "dated",
+              "intransitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 613,
+    "word": "everybody",
+    "source": "https://kaikki.org/dictionary/English/meaning/e/ev/everybody.html",
+    "entries": [
+      {
+        "pos": "pron",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâey-\nProto-Indo-European *-u\nProto-Indo-European *hâÃ³yu\nProto-Indo-European *-osinflu.\nProto-Germanic *aiwaz\nProto-West Germanic *aiwder.\nOld English Ä\nProto-Indo-European *hâÃ©n\nProto-Germanic *in\nProto-West Germanic *in\nOld English in\nProto-Indo-European *perkÊ·-\nProto-Indo-European *-us\nProto-Indo-European *pÃ©rkus\nProto-Germanic *ferhuzder.?\nProto-Germanic *ferhwÄ\nProto-West Germanic *ferh\nOld English feorh\n?\nOld English Ç£fre\nProto-West Germanic *aiwgahwalÄ«k\nOld English Ç£Ä¡hwelÄ\nOld English Ç£lÄ\nMiddle English every\nEnglish every\nProto-Indo-European *bÊ°ewdÊ°-der.?\nProto-Germanic *budagÄ\nProto-West Germanic *bodag\nOld English bodiÄ¡\nMiddle English bodi\nEnglish body\nEnglish everybody\nFrom every + body.",
+        "senses": [
+          {
+            "glosses": [
+              "Every individual in a set; all people."
+            ],
+            "tags": [
+              "indefinite",
+              "pronoun"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 614,
+    "word": "weekend",
+    "source": "https://kaikki.org/dictionary/English/meaning/w/we/weekend.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From week + end. Originally a Northern England regionalism (see 1903 quotation), in more general use from late 19th century. Compare Saterland Frisian Wiekeneende (âweekendâ), West Frisian wykein (âweekendâ), Dutch weekeinde (âweekendâ), German Low German Wekenenn (âweekendâ), German Wochenende (âweekendâ).",
+        "senses": [
+          {
+            "glosses": [
+              "The break in the working week, usually two days including the traditional holy or sabbath day. Thus in Western countries, Saturday and Sunday."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From week + end. Originally a Northern England regionalism (see 1903 quotation), in more general use from late 19th century. Compare Saterland Frisian Wiekeneende (âweekendâ), West Frisian wykein (âweekendâ), Dutch weekeinde (âweekendâ), German Low German Wekenenn (âweekendâ), German Wochenende (âweekendâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To spend the weekend."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "From week + end. Originally a Northern England regionalism (see 1903 quotation), in more general use from late 19th century. Compare Saterland Frisian Wiekeneende (âweekendâ), West Frisian wykein (âweekendâ), Dutch weekeinde (âweekendâ), German Low German Wekenenn (âweekendâ), German Wochenende (âweekendâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Of, relating to or for the weekend."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Occurring at the weekend."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 615,
+    "word": "professional",
+    "source": "https://kaikki.org/dictionary/English/meaning/p/pr/professional.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English professhennalle, professhynalle; equivalent to profession + -al.",
+        "senses": [
+          {
+            "glosses": [
+              "A person who belongs to a profession."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A white-collar worker, especially one with a specialized, high-earning job such as a doctor or engineer."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A person who earns their living from a specified activity."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A prostitute."
+            ],
+            "tags": [
+              "euphemistic"
+            ]
+          },
+          {
+            "glosses": [
+              "A reputation known by name."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An expert."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "One of four categories of sociologist propounded by Horowitz: a sociologist who is actively concerned with promoting the profession of sociology."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "From Middle English professhennalle, professhynalle; equivalent to profession + -al.",
+        "senses": [
+          {
+            "glosses": [
+              "Of, pertaining to, or in accordance with the (usually high) standards of a profession."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Expert."
+            ],
+            "tags": [
+              "broadly"
+            ]
+          },
+          {
+            "glosses": [
+              "Of an occupation, paid, especially so as to provide a livelihood."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Engaging in persistent behaviour that is exaggeratedly implied to be a full-time, paid occupation."
+            ],
+            "tags": [
+              "often",
+              "pejorative"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 616,
+    "word": "memory",
+    "source": "https://kaikki.org/dictionary/English/meaning/m/me/memory.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Anglo-Norman memorie, Old French memoire etc., from Latin memoria (âthe faculty of remembering, remembrance, memory, a historical accountâ), from memor (âmindful, rememberingâ), from Proto-Indo-European *(s)mer- (to remember), related to Ancient Greek Î¼Î½Î®Î¼Î· (mná¸mÄ, âmemoryâ) Î¼Î­ÏÎ¼ÎµÏÎ¿Ï (mÃ©rmeros, âanxiousâ), Î¼Î­ÏÎ¹Î¼Î½Î± (mÃ©rimna, âcare, thoughtâ), Old English Ä¡emimor (âmindful, rememberingâ). More at mimmer. Doublet of memoir and memoria. Displaced native Old English myne (whence English min) and Old English Ä¡emynd, which took on a different meaning as modern mind.",
+        "senses": [
+          {
+            "glosses": [
+              "The ability of the brain to record information or impressions with the facility of recalling them later, usually at will."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A record of a thing or an event stored and available for later use by an organism."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The part of a computer that stores variable executable code or data (RAM) or unalterable executable code or default data (ROM)."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The time within which past events can be or are remembered."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Of a material, which returns to its original shape when heated."
+            ],
+            "tags": [
+              "attributive",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A memorial."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Synonym of pelmanism (âmemory card gameâ)."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A term of venery for a social group of elephants, normally called a herd."
+            ],
+            "tags": [
+              "collective",
+              "countable",
+              "rare",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 617,
+    "word": "green",
+    "source": "https://kaikki.org/dictionary/English/meaning/g/gr/green.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Indo-European *gÊ°rehâ-der.\nProto-Indo-European *grÃ³hânis\nProto-Germanic *grÅniz\nProto-West Germanic *grÅnÄ«\nOld English grÄne\nMiddle English grene\nEnglish green\nFrom Middle English grene, from Old English grÄne, from Proto-West Germanic *grÅnÄ«, from Proto-Germanic *grÅniz, from Proto-Indo-European *gÊ°rehâ- (âto growâ). More at grow. Doublet of Gruen.\nSee also North Frisian green, West Frisian grien, Dutch groen, Low German grÃ¶n, green, greun, German grÃ¼n, Danish and Norwegian Nynorsk grÃ¸n, Swedish grÃ¶n, Norwegian BokmÃ¥l grÃ¸nn, Faroese grÃ¸nur, Icelandic grÃ¦nn.\nThe sense of obscene, pornographic, or sexual in the Philippines is a semantic loan from Spanish verde. In other varieties of English, blue is the color instead associated with obscenity or pornography.",
+        "senses": [
+          {
+            "glosses": [
+              "The color of grass and leaves; a primary additive color midway between yellow and blue which is evoked by light between roughly 495â570 nm."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A member of a green party; an environmentalist."
+            ],
+            "tags": [
+              "capitalized",
+              "countable",
+              "sometimes",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A putting green, the part of a golf course near the hole."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The surface upon which bowls is played."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "One of the color balls used in snooker, with a value of 3 points."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A public patch of land in the middle of a settlement."
+            ],
+            "tags": [
+              "UK",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A grassy plain; a piece of ground covered with verdant herbage."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Fresh leaves or branches of trees or other plants; wreaths."
+            ],
+            "tags": [
+              "countable",
+              "in-plural",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any substance or pigment of a green color."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A green light used as a signal."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Marijuana."
+            ],
+            "tags": [
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Money."
+            ],
+            "tags": [
+              "US",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "One of the three color charges for quarks."
+            ],
+            "tags": [
+              "countable",
+              "particle",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Ellipsis of green room."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "countable",
+              "ellipsis",
+              "informal",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nProto-Indo-European *gÊ°rehâ-der.\nProto-Indo-European *grÃ³hânis\nProto-Germanic *grÅniz\nProto-West Germanic *grÅnÄ«\nOld English grÄne\nMiddle English grene\nEnglish green\nFrom Middle English grene, from Old English grÄne, from Proto-West Germanic *grÅnÄ«, from Proto-Germanic *grÅniz, from Proto-Indo-European *gÊ°rehâ- (âto growâ). More at grow. Doublet of Gruen.\nSee also North Frisian green, West Frisian grien, Dutch groen, Low German grÃ¶n, green, greun, German grÃ¼n, Danish and Norwegian Nynorsk grÃ¸n, Swedish grÃ¶n, Norwegian BokmÃ¥l grÃ¸nn, Faroese grÃ¸nur, Icelandic grÃ¦nn.\nThe sense of obscene, pornographic, or sexual in the Philippines is a semantic loan from Spanish verde. In other varieties of English, blue is the color instead associated with obscenity or pornography.",
+        "senses": [
+          {
+            "glosses": [
+              "Of a green hue."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Sickly, unwell."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Unripe, said of certain fruits that change color when they ripen."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Inexperienced."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Islamist."
+            ],
+            "tags": [
+              "capitalized",
+              "sometimes"
+            ]
+          },
+          {
+            "glosses": [
+              "Full of life and vigour; fresh and vigorous; new; recent; young."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Naive or unaware of obvious facts."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Overcome with envy."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Environmentally friendly."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "Of a green party, environmentalism-oriented."
+            ],
+            "tags": [
+              "capitalized",
+              "sometimes"
+            ]
+          },
+          {
+            "glosses": [
+              "Describing a pitch which, even if there is no visible grass, still contains a significant amount of moisture."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Of bacon or similar smallgoods: unprocessed, raw, unsmoked; not smoked or spiced."
+            ],
+            "tags": [
+              "dated"
+            ]
+          },
+          {
+            "glosses": [
+              "Not fully roasted; half raw."
+            ],
+            "tags": [
+              "dated"
+            ]
+          },
+          {
+            "glosses": [
+              "Of film: freshly processed by the laboratory and not yet fully physically hardened."
+            ],
+            "tags": [
+              "historical"
+            ]
+          },
+          {
+            "glosses": [
+              "Of freshly cut wood or lumber that has not been dried: containing moisture and therefore relatively more flexible or springy."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "High or too high in acidity."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Having a sexual connotation; indecent; lewd; risquÃ©; obscene; profane."
+            ],
+            "tags": [
+              "Philippines",
+              "informal"
+            ]
+          },
+          {
+            "glosses": [
+              "Having a color charge of green."
+            ],
+            "tags": [
+              "particle"
+            ]
+          },
+          {
+            "glosses": [
+              "Being or relating to the green currencies of the European Union."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Subject to or involving a model of open access in which a published article is only available to read for free after an embargo period."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Of or pertaining to a part formed from compacted metal powder which has not yet undergone sintering to improve its strength."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Having a status (as correct, ready, or safe) denoted or coded by the color green."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English grenen, from Old English grÄnian (âto become green, flourishâ), from Proto-West Germanic *grÅnijan, from Proto-Germanic *grÅnijÅnÄ, *grÅnijanÄ (âto become greenâ), from the adjective (see above).\nCognate with Saterland Frisian grÃ¤inje, German Low German grÃ¶nen, German grÃ¼nen, Swedish grÃ¶na, Icelandic grÃ³na.",
+        "senses": [
+          {
+            "glosses": [
+              "To make or turn (something) green or greener."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To become or grow green in color."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To add greenspaces to (a town, etc.)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To become environmentally aware."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make (something) environmentally friendly."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "intj",
+        "etymology_number": "3",
+        "etymology_text": "From the colors used on traffic lights; green being the one that allows vehicles to move on.",
+        "senses": [
+          {
+            "glosses": [
+              "Used to indicate that the speaker wishes to commence (or to continue a previously stopped) sexual activity."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 618,
+    "word": "song",
+    "source": "https://kaikki.org/dictionary/English/meaning/s/so/song.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *sengÊ·Ê°-\nProto-Indo-European *sÃ©ngÊ·Ê°-e-ti\nProto-Germanic *singwanÄ\nProto-Germanic *sangwaz\nProto-West Germanic *sangu\nOld English sang\nMiddle English song\nEnglish song\nFrom Middle English song, sang, from Old English sang, from Proto-West Germanic *sangu, from Proto-Germanic *sangwaz (âsinging, songâ), from Proto-Indo-European *sengÊ·Ê°- (âto singâ). Cognate with Scots sang, song (âsinging, songâ), Saterland Frisian Song (âsongâ), West Frisian sang (âsongâ), Dutch zang (âsongâ), Low German sang (âsongâ), German Sang (âsinging, songâ), Swedish sÃ¥ng (âsongâ), Norwegian BokmÃ¥l sang (âsongâ), Norwegian Nynorsk song (âsongâ), Icelandic sÃ¶ngur (âsongâ), Ancient Greek á½Î¼ÏÎ® (omphá¸, âvoice, oracleâ). More at sing.",
+        "senses": [
+          {
+            "glosses": [
+              "A musical composition with lyrics for voice or voices, performed by singing."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any musical composition."
+            ],
+            "tags": [
+              "broadly",
+              "colloquial",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Poetical composition; poetry; verse."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The act or art of singing."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A melodious sound made by a bird, insect, whale or other animal."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The distinctive sound that a male bird utters to attract a mate or to protect his territory; contrasts with call; also, similar vocalisations made by female birds."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A low price, especially one under the expected value; chiefly in for a song."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An object of derision; a laughing stock."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 619,
+    "word": "ring",
+    "source": "https://kaikki.org/dictionary/English/meaning/r/ri/ring.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English ryng, from Old English hring (âring, circleâ), from Proto-West Germanic *hring, from Proto-Germanic *hringaz (âringâ), from Proto-Indo-European *(s)krengÊ°-, extended nasalized form of *(s)ker- (âto turn, bendâ). Doublet of rank and rink, as well as indirectly range.\nCognates\n* West Frisian ring\n* Low German Ring\n* Dutch ring\n* German Ring\n* Swedish ring\n* Finnish rengas\nMore distantly cognate with Proto-Slavic *krÇ«gÑ (whence Bulgarian ÐºÑÑÐ³ (krÄg), Polish krÄg, Russian ÐºÑÑÐ³ (krug)).",
+        "senses": [
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "A circumscribing object, (roughly) circular and hollow, looking like an annual ring, earring, finger ring etc."
+            ],
+            "tags": [
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "A round piece of (precious) metal worn around the finger or through the ear, nose, etc."
+            ],
+            "tags": [
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "A bird band, a round piece of metal put around a bird's leg used for identification and studies of migration."
+            ],
+            "tags": [
+              "UK",
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "A burner on a kitchen stove, hob, or cooktop."
+            ],
+            "tags": [
+              "UK",
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "A piece of food in the shape of a ring."
+            ],
+            "tags": [
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "In a jack plug, the connector between the tip and the sleeve."
+            ],
+            "tags": [
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "The rectum, anus, or anal sphincters."
+            ],
+            "tags": [
+              "physical",
+              "vulgar"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "An instrument, formerly used for taking the sun's altitude, consisting of a brass ring suspended by a swivel, with a hole at one side through which a solar ray entering indicated the altitude on the graduated inner surface opposite."
+            ],
+            "tags": [
+              "historical",
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A solid object in the shape of a circle.",
+              "A flexible band partly or wholly encircling the spore cases of ferns."
+            ],
+            "tags": [
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A group of objects arranged in a circle.",
+              "A circular group of people or objects."
+            ],
+            "tags": [
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A group of objects arranged in a circle.",
+              "A formation of various pieces of material orbiting around a planet or young star."
+            ],
+            "tags": [
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A group of objects arranged in a circle.",
+              "A large circular prehistoric stone construction such as Stonehenge."
+            ],
+            "tags": [
+              "UK",
+              "physical"
+            ]
+          },
+          {
+            "glosses": [
+              "A long stripe of contrastive material, colour, etc, that encircles something."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Ellipsis of webring."
+            ],
+            "tags": [
+              "Internet",
+              "abbreviation",
+              "alt-of",
+              "ellipsis"
+            ]
+          },
+          {
+            "glosses": [
+              "A place where some sports or exhibitions take place; notably a circular or comparable arena, such as a boxing ring or a circus ring; hence the field of a political contest."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A place where some sports or exhibitions take place; notably a circular or comparable arena, such as a boxing ring or a circus ring; hence the field of a political contest.",
+              "The open space in front of a racecourse stand, used for betting purposes."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An exclusive group of people, usually involving some unethical or illegal practices."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A group of atoms linked by bonds to form a closed chain in a molecule."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A planar geometrical figure included between two concentric circles."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A diacritical mark in the shape of a hollow circle placed above or under the letter; a krouÅ¾ek."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An old English measure of corn equal to the coomb or half a quarter."
+            ],
+            "tags": [
+              "historical"
+            ]
+          },
+          {
+            "glosses": [
+              "A hierarchical level of privilege in a computer system, usually at hardware level, used to protect data and functionality (also protection ring)."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Either of the pair of clamps used to hold a telescopic sight to a rifle."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The twenty-fifth Lenormand card."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A network topology where connected devices form a circular data channel. All computers on the ring can see every message, and there are no collisions, and a single point of failure will occur if any part of the ring breaks."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Clipping of ringpiece"
+            ],
+            "tags": [
+              "UK",
+              "abbreviation",
+              "alt-of",
+              "clipping",
+              "slang"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English ryng, from Old English hring (âring, circleâ), from Proto-West Germanic *hring, from Proto-Germanic *hringaz (âringâ), from Proto-Indo-European *(s)krengÊ°-, extended nasalized form of *(s)ker- (âto turn, bendâ). Doublet of rank and rink, as well as indirectly range.\nCognates\n* West Frisian ring\n* Low German Ring\n* Dutch ring\n* German Ring\n* Swedish ring\n* Finnish rengas\nMore distantly cognate with Proto-Slavic *krÇ«gÑ (whence Bulgarian ÐºÑÑÐ³ (krÄg), Polish krÄg, Russian ÐºÑÑÐ³ (krug)).",
+        "senses": [
+          {
+            "glosses": [
+              "To enclose or surround."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make an incision around; to girdle; to cut away a circular tract of bark from a tree in order to kill it."
+            ],
+            "tags": [
+              "figuratively",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To attach a ring to, especially for identification."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To surround or fit with a ring, or as if with a ring."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To rise in the air spirally."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To steal and change the identity of (cars) in order to resell them."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To ride around (a group of animals, especially cattle) to keep them milling in one place; hence (intransitive), to work as a drover, to muster cattle."
+            ],
+            "tags": [
+              "Australia",
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English ryngen, from Old English hrinÄ¡an (âto ringâ), from Proto-West Germanic *hringijan, from Proto-Germanic *hringijanÄ (âto ringâ), of imitative origin. Cognate with Dutch ringen (âto ringâ), Danish ringe (âto ringâ), Swedish ringa (âto ringâ), Faroese ringja (âto ring up, telephoneâ), Icelandic hringja (âto ringâ), West Frisian ringelje (âto ringâ), Dutch rinkelen (âto ring, jingleâ), Faroese ringla (âto tinkle, jingleâ).",
+        "senses": [
+          {
+            "glosses": [
+              "The resonant sound of a bell, or a sound resembling it."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A pleasant or correct sound."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "A sound or appearance that is characteristic of something."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "A telephone call."
+            ],
+            "tags": [
+              "colloquial"
+            ]
+          },
+          {
+            "glosses": [
+              "Any loud sound; the sound of numerous voices; a sound continued, repeated, or reverberated."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A chime, or set of bells harmonically tuned."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English ryngen, from Old English hrinÄ¡an (âto ringâ), from Proto-West Germanic *hringijan, from Proto-Germanic *hringijanÄ (âto ringâ), of imitative origin. Cognate with Dutch ringen (âto ringâ), Danish ringe (âto ringâ), Swedish ringa (âto ringâ), Faroese ringja (âto ring up, telephoneâ), Icelandic hringja (âto ringâ), West Frisian ringelje (âto ringâ), Dutch rinkelen (âto ring, jingleâ), Faroese ringla (âto tinkle, jingleâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Of a bell, etc., to produce a resonant sound."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make (a bell, etc.) produce a resonant sound."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To produce (a sound) by ringing."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To produce the sound of a bell or a similar sound."
+            ],
+            "tags": [
+              "figuratively",
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "Of something spoken or written, to appear to be, to seem, to sound."
+            ],
+            "tags": [
+              "figuratively",
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To telephone (someone)."
+            ],
+            "tags": [
+              "Australia",
+              "New-Zealand",
+              "UK",
+              "colloquial",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "to resound, reverberate, echo."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To produce music with bells."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To ring up (enter into a cash register or till)"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To repeat often, loudly, or earnestly."
+            ],
+            "tags": [
+              "dated"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "3",
+        "etymology_text": "From a shortening of German Zahlring (âring of numbersâ), coined by German mathematician David Hilbert in 1892. Apparently first used in English in 1930, E. T. Bell, âRings whose elements are ideals,â Bulletin of the American Mathematical Society.",
+        "senses": [
+          {
+            "glosses": [
+              "An algebraic structure which consists of a set with two binary operations: an additive operation and a multiplicative operation, such that the set is an abelian group under the additive operation, a monoid under the multiplicative operation, and such that the multiplicative operation is distributive with respect to the additive operation."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An algebraic structure as above, but only required to be a semigroup under the multiplicative operation, that is, there need not be a multiplicative identity element."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "4",
+        "etymology_text": null,
+        "senses": [
+          {
+            "glosses": [
+              "A family of sets that is closed under finite unions and set-theoretic differences."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A family of sets closed under finite union and finite intersection."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 620,
+    "word": "dead",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/de/dead.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ded, deed, from Old English dÄad, from Proto-West Germanic *daud, from Proto-Germanic *daudaz. Compare West Frisian dead, dea, Dutch dood, German tot, Danish and Norwegian BokmÃ¥l dÃ¸d, Norwegian Nynorsk daud, Swedish dÃ¶d.",
+        "senses": [
+          {
+            "glosses": [
+              "No longer living; deceased. (Also used as a noun.)"
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Devoid of living things; barren."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Figuratively, not alive; lacking life."
+            ],
+            "tags": [
+              "excessive",
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Utterly exhausted."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "So hated or offensive as to be absolutely shunned, ignored, or ostracized."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Doomed; marked for death; as good as dead."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Without emotion; impassive."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Stationary; static; immobile or immovable."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Without interest to one of the senses; dull; flat."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Unproductive; fallow."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Past, bygone, vanished."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Lacking usual activity; unexpectedly quiet or empty of people."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Completely inactive; currently without power; without a signal; not live."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Unable to emit power, being discharged (flat) or faulty."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Broken or inoperable."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "No longer used or required."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Intentionally designed so as not to impart motion or power."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Not in play."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Lying so near the hole that the player is certain to hole it in the next stroke."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Tagged out."
+            ],
+            "tags": [
+              "not-comparable",
+              "slang",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Full and complete (usually applied to nouns involving lack of motion, sound, activity, or other signs of life)."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Exact; on the dot."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Experiencing pins and needles (paresthesia)."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Expresses an emotional reaction associated with hyperbolic senses of die:",
+              "Dying of laughter."
+            ],
+            "tags": [
+              "Internet",
+              "excessive",
+              "not-comparable",
+              "often",
+              "sometimes",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Expresses an emotional reaction associated with hyperbolic senses of die:",
+              "Expresses shock, second-hand embarrassment, etc."
+            ],
+            "tags": [
+              "Internet",
+              "not-comparable",
+              "often",
+              "sometimes",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Constructed so as not to reflect or transmit sound; soundless; anechoic."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Bringing death; deadly."
+            ],
+            "tags": [
+              "not-comparable",
+              "obsolete",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Cut off from the rights of a citizen; deprived of the power of enjoying the rights of property."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Indifferent to; having no obligation toward; no longer subject to or ruled by (sin, guilt, pleasure, etc)."
+            ],
+            "tags": [
+              "especially",
+              "not-comparable",
+              "often",
+              "rare",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "Of a syllable in languages such as Thai and Burmese: ending abruptly."
+            ],
+            "tags": [
+              "not-comparable",
+              "usually"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ded, deed, from Old English dÄad, from Proto-West Germanic *daud, from Proto-Germanic *daudaz. Compare West Frisian dead, dea, Dutch dood, German tot, Danish and Norwegian BokmÃ¥l dÃ¸d, Norwegian Nynorsk daud, Swedish dÃ¶d.",
+        "senses": [
+          {
+            "glosses": [
+              "Exactly."
+            ],
+            "tags": [
+              "colloquial",
+              "informal",
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Very, absolutely, extremely."
+            ],
+            "tags": [
+              "colloquial",
+              "informal",
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Suddenly and completely."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "As if dead."
+            ],
+            "tags": [
+              "informal",
+              "not-comparable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ded, deed, from Old English dÄad, from Proto-West Germanic *daud, from Proto-Germanic *daudaz. Compare West Frisian dead, dea, Dutch dood, German tot, Danish and Norwegian BokmÃ¥l dÃ¸d, Norwegian Nynorsk daud, Swedish dÃ¶d.",
+        "senses": [
+          {
+            "glosses": [
+              "Time when coldness, darkness, or stillness is most intense."
+            ],
+            "tags": [
+              "often",
+              "uncountable",
+              "with-definite-article"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ded, deed, from Old English dÄad, from Proto-West Germanic *daud, from Proto-Germanic *daudaz. Compare West Frisian dead, dea, Dutch dood, German tot, Danish and Norwegian BokmÃ¥l dÃ¸d, Norwegian Nynorsk daud, Swedish dÃ¶d.",
+        "senses": [
+          {
+            "glosses": [
+              "Those who have died: dead people."
+            ],
+            "tags": [
+              "plural",
+              "plural-only",
+              "with-definite-article"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ded, deed, from Old English dÄad, from Proto-West Germanic *daud, from Proto-Germanic *daudaz. Compare West Frisian dead, dea, Dutch dood, German tot, Danish and Norwegian BokmÃ¥l dÃ¸d, Norwegian Nynorsk daud, Swedish dÃ¶d.",
+        "senses": [
+          {
+            "glosses": [
+              "(usually in the plural) Sterile mining waste, often present as many large rocks stacked inside the workings."
+            ],
+            "tags": [
+              "UK"
+            ]
+          },
+          {
+            "glosses": [
+              "Clipping of deadlift."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "clipping",
+              "colloquial"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English ded, deed, from Old English dÄad, from Proto-West Germanic *daud, from Proto-Germanic *daudaz. Compare West Frisian dead, dea, Dutch dood, German tot, Danish and Norwegian BokmÃ¥l dÃ¸d, Norwegian Nynorsk daud, Swedish dÃ¶d.",
+        "senses": [
+          {
+            "glosses": [
+              "To prevent by disabling; to stop."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make dead; to deaden; to deprive of life, force, or vigour."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To kill."
+            ],
+            "tags": [
+              "UK",
+              "US",
+              "slang",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To discontinue or put an end to (something)."
+            ],
+            "tags": [
+              "broadly",
+              "slang",
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 621,
+    "word": "afternoon",
+    "source": "https://kaikki.org/dictionary/English/meaning/a/af/afternoon.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English afternone, after-non, equivalent to after- + noon.",
+        "senses": [
+          {
+            "glosses": [
+              "The part of the day from noon or lunchtime until sunset, evening, or suppertime or 6pm."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "The later part of anything, often with implications of decline."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "A party or social event held in the afternoon."
+            ],
+            "tags": [
+              "informal"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": null,
+        "etymology_text": "From Middle English afternone, after-non, equivalent to after- + noon.",
+        "senses": [
+          {
+            "glosses": [
+              "In the afternoon."
+            ],
+            "tags": [
+              "archaic",
+              "not-comparable",
+              "singular"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "intj",
+        "etymology_number": null,
+        "etymology_text": "From Middle English afternone, after-non, equivalent to after- + noon.",
+        "senses": [
+          {
+            "glosses": [
+              "Ellipsis of good afternoon."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "ellipsis"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 622,
+    "word": "possibility",
+    "source": "https://kaikki.org/dictionary/English/meaning/p/po/possibility.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English possibilite, from Middle French possibilitÃ© (from Old French possibilite) and directly from Late Latin possibilitÄs (âpossibilityâ), from Latin possibilis (âpossibleâ); see possible. By surface analysis, possible + -ity.",
+        "senses": [
+          {
+            "glosses": [
+              "The quality of being possible."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A thing possible; that which may take place or come into being."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An option or choice, usually used in context with future events."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Capability, power or capacity to act."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 623,
+    "word": "variety",
+    "source": "https://kaikki.org/dictionary/English/meaning/v/va/variety.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *hâwehâ-der.\nProto-Indo-European *hâwhâ-s-?\nProto-Indo-European *-yos\nProto-Indo-European *-yÃ³s\nâ²\nProto-Italic *-jÅsinflu.\nProto-Italic *-jos\nProto-Italic *wasios?\nLatin varius\nLatin -tÄs\nLatin varietÄs\nMiddle French varietÃ©der.\nâ²\nLatin varietÄs\nLatin -tÄs\nOld French -tebor.\nMiddle English -te\nEnglish -ty\nEnglish variety\nFrom Middle French varietÃ© (âvarietyâ) (modern French variÃ©tÃ© (âvariety; genre, typeâ)) or directly from its etymon Latin varietÄs (âdifference; diversity, varietyâ) + English -ty (suffix forming abstract nouns from adjectives); by surface analysis, various + -ety. VarietÄs is derived from varius (âdifferent, diverse, various; variegatedâ) (possibly ultimately from Proto-Indo-European *hâwehâ- (âto abandon; to give out; to leaveâ)) + -tÄs (suffix forming feminine abstract nouns indicating a state of being). The English word displaced the native Old English mislÄ«cnes.\nSense 1.3.2 (âtotal number of distinct states of a system; logarithm to the base 2 of the total number of distinct states of a systemâ) was coined by the English psychiatrist William Ross Ashby (1903â1972) in his work An Introduction to Cybernetics (1956).\nCognates\n* Galician variedade (âvarietyâ)\n* Italian varietÃ  (âdifference; varietyâ)\n* Portuguese variedade (âvarietyâ)\n* Spanish variedad (âbreed; varietyâ)",
+        "senses": [
+          {
+            "glosses": [
+              "A deviation or difference."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A specific variation of something."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A specific variation of something.",
+              "An animal or plant (or a group of such animals or plants) with characteristics causing it to differ from other animals or plants of the same species; a strain or cultivar."
+            ],
+            "tags": [
+              "broadly",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A specific variation of something.",
+              "An animal or plant (or a group of such animals or plants) with characteristics causing it to differ from other animals or plants of the same species; a strain or cultivar.",
+              "A rank in a taxonomic classification below species and (if present) subspecies, and above form; hence, an organism of that rank."
+            ],
+            "tags": [
+              "broadly",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A specific variation of something.",
+              "A specific form of a language, neutral to whether that form is an accent, dialect, register, etc., and to its prestige level."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A specific variation of something.",
+              "A stamp, or set of stamps, which has one or more characteristics (such as colour, paper, etc.) differing from other stamps in the same issue, especially if such differences are intentionally introduced."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A collection or number of different things."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A collection or number of different things.",
+              "In universal algebra: an equational class; the class of all algebraic structures of a given signature, satisfying a given set of identities."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A collection or number of different things.",
+              "Ellipsis of algebraic variety (âthe set of solutions of a given system of polynomial equations over the real or complex numbers; any of certain generalisations of such a set that preserves the geometric intuition implicit in the original definitionâ)."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "countable",
+              "ellipsis",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A collection or number of different things.",
+              "The total number of distinct states of a system; also, the logarithm to the base 2 of the total number of distinct states of a system."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Ellipsis of variety performance or variety show (âa type of entertainment featuring a succession of short, unrelated performances by various artistes such as (depending on the medium) acrobats, comedians, dancers, magicians, singers, etc.â)."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "countable",
+              "ellipsis",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The quality of being varied; diversity."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The kind of entertainment given in variety performances or shows; also, the production of, or performance in, variety performances or shows."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 624,
+    "word": "daily",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/da/daily.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English dayly, from Old English dÃ¦Ä¡lÄ«Ä, from Proto-West Germanic *dagalÄ«k, from Proto-Germanic *dagalÄ«kaz (âdailyâ), equivalent to day + -ly. Cognate with Scots dayly, daly (âdailyâ), German Low German dagelk, dagelik (âdailyâ), Dutch dagelijks (âdailyâ), German tÃ¤glich (âdailyâ), Danish daglig (âdailyâ), Swedish daglig (âdailyâ), Icelandic daglegur (âdailyâ).",
+        "senses": [
+          {
+            "glosses": [
+              "That occurs or attends every day, or at least every working day."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Diurnal: by daylight."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English dayly, from Old English dÃ¦Ä¡lÄ«Ä, from Proto-West Germanic *dagalÄ«k, from Proto-Germanic *dagalÄ«kaz (âdailyâ), equivalent to day + -ly. Cognate with Scots dayly, daly (âdailyâ), German Low German dagelk, dagelik (âdailyâ), Dutch dagelijks (âdailyâ), German tÃ¤glich (âdailyâ), Danish daglig (âdailyâ), Swedish daglig (âdailyâ), Icelandic daglegur (âdailyâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day.",
+              "A newspaper or comic strip etc. that is published every day."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day.",
+              "A cleaner who comes in daily."
+            ],
+            "tags": [
+              "UK"
+            ]
+          },
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day.",
+              "A daily disposable."
+            ],
+            "tags": [
+              "UK",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day.",
+              "A quest in a massively multiplayer online game that can be repeated every day for cumulative rewards."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day.",
+              "A daily driver."
+            ],
+            "tags": [
+              "US",
+              "colloquial"
+            ]
+          },
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day.",
+              "Raw, unedited footage traditionally developed overnight and viewed by the cast and crew the next day."
+            ],
+            "tags": [
+              "US"
+            ]
+          },
+          {
+            "glosses": [
+              "Something that is produced, consumed, used, or done every day.",
+              "The daily revenue associated with a cinematic release."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "From Middle English dayly, from Old English dÃ¦Ä¡lÄ«Ä, from Proto-West Germanic *dagalÄ«k, from Proto-Germanic *dagalÄ«kaz (âdailyâ), equivalent to day + -ly. Cognate with Scots dayly, daly (âdailyâ), German Low German dagelk, dagelik (âdailyâ), Dutch dagelijks (âdailyâ), German tÃ¤glich (âdailyâ), Danish daglig (âdailyâ), Swedish daglig (âdailyâ), Icelandic daglegur (âdailyâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To drive an automobile frequently, on a daily basis, for regular and mundane tasks."
+            ],
+            "tags": [
+              "US",
+              "colloquial"
+            ]
+          },
+          {
+            "glosses": [
+              "To use, especially of a computer or operating system, for everyday tasks."
+            ],
+            "tags": [
+              "US",
+              "broadly",
+              "colloquial"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adv",
+        "etymology_number": "2",
+        "etymology_text": "From Middle English dayly, from Old English *dÃ¦Ä¡lÄ«Äe (found only as dÃ¦Ä¡hwÄmlÄ«Äe), equivalent to day + -ly.",
+        "senses": [
+          {
+            "glosses": [
+              "Quotidianly, every day."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Diurnally, by daylight."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 625,
+    "word": "screen",
+    "source": "https://kaikki.org/dictionary/English/meaning/s/sc/screen.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English scren, screne (âwindscreen, firescreenâ), from Anglo-Norman escren (âfirescreen, the tester of a bedâ), Old French escren, escrein, escran (modern French Ã©cran (âscreenâ)), from Middle Dutch scherm, from Old Dutch skirm, from Proto-West Germanic *skirmi, from Proto-Germanic *skirmiz (âfur, shelter, covering, screenâ), from Proto-Indo-European *(s)ker- (âto cut, divideâ).\nCognate with Dutch scherm (âscreenâ), German Schirm (âscreenâ). Doublet of scherm.\nAn alternative etymology derives Old French escren, escran from Old Dutch *scranc (âbarrierâ) (compare Middle Dutch schranc, schranke (âpalisade, trellis, gridâ), German Schrank (âcupboard, cabinetâ), German Schranke (âfenceâ)), from Proto-West Germanic *skrank, from Proto-Germanic *skrankaz.",
+        "senses": [
+          {
+            "glosses": [
+              "A physical barrier that shelters or hides.",
+              "A physical divider intended to block an area from view, or provide shelter from something dangerous."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A physical barrier that shelters or hides.",
+              "A dwarf wall or partition carried up to a certain height for separation and protection, as in a church, to separate the aisle from the choir, etc."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A physical barrier that shelters or hides.",
+              "A stand of trees or other plants that can block wind."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A physical barrier that shelters or hides.",
+              "A military or nautical formation that blocks or separates; a collection of less-valuable vessels that travel with a more valuable one for the latter's protection."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A physical barrier that shelters or hides.",
+              "A disguise; concealment."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "A material woven from fine wires intended to block animals or large particles from passing while allowing gasses, liquids and finer particles to pass.",
+              "A mesh layer in a window or doorway that lets in fresh air but keeps out pests."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A material woven from fine wires intended to block animals or large particles from passing while allowing gasses, liquids and finer particles to pass.",
+              "A frame supporting a mesh of bars or wires used to classify fragments of stone by size, allowing the passage of fragments whose a diameter is smaller than the distance between the bars or wires."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A material woven from fine wires intended to block animals or large particles from passing while allowing gasses, liquids and finer particles to pass.",
+              "The protective netting which protects the audience from flying objects"
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A material woven from fine wires intended to block animals or large particles from passing while allowing gasses, liquids and finer particles to pass.",
+              "A stencil upon a framed mesh through which paint is forced onto printed-on material; the frame with the mesh itself."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Searching through a sample for a target; an act of screening, or the method for it."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Searching through a sample for a target; an act of screening, or the method for it.",
+              "A technique used to identify genes so as to study gene functions."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Searching through a sample for a target; an act of screening, or the method for it.",
+              "A system intended to separate something into groups based on various criteria."
+            ],
+            "tags": [
+              "countable"
+            ]
+          },
+          {
+            "glosses": [
+              "A surface on which various forms or formats of information are displayed.",
+              "The viewing surface or area of a movie or of a moving picture or slide presentation."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A surface on which various forms or formats of information are displayed.",
+              "The viewing surface or area of a movie or of a moving picture or slide presentation.",
+              "A room in a cinema."
+            ],
+            "tags": [
+              "broadly"
+            ]
+          },
+          {
+            "glosses": [
+              "A surface on which various forms or formats of information are displayed.",
+              "The informational viewing area of electronic devices, where output is displayed."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A surface on which various forms or formats of information are displayed.",
+              "One of the individual regions of a video game, etc. divided into separate screens."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A surface on which various forms or formats of information are displayed.",
+              "The visualised data or imagery displayed on a computer screen."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A surface on which various forms or formats of information are displayed.",
+              "An erection of white canvas or wood placed on the boundary opposite a batsman to make the ball more easily visible."
+            ],
+            "tags": [
+              "broadly"
+            ]
+          },
+          {
+            "glosses": [
+              "Definitions related to standing in the path of an opposing player",
+              "Ellipsis of screen pass."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "ellipsis"
+            ]
+          },
+          {
+            "glosses": [
+              "Definitions related to standing in the path of an opposing player",
+              "An offensive tactic in which a player stands so as to block a defender from reaching a teammate."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A large scarf."
+            ],
+            "tags": [
+              "Scotland",
+              "archaic"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "From Middle English scren, screne (âwindscreen, firescreenâ), from Anglo-Norman escren (âfirescreen, the tester of a bedâ), Old French escren, escrein, escran (modern French Ã©cran (âscreenâ)), from Middle Dutch scherm, from Old Dutch skirm, from Proto-West Germanic *skirmi, from Proto-Germanic *skirmiz (âfur, shelter, covering, screenâ), from Proto-Indo-European *(s)ker- (âto cut, divideâ).\nCognate with Dutch scherm (âscreenâ), German Schirm (âscreenâ). Doublet of scherm.\nAn alternative etymology derives Old French escren, escran from Old Dutch *scranc (âbarrierâ) (compare Middle Dutch schranc, schranke (âpalisade, trellis, gridâ), German Schrank (âcupboard, cabinetâ), German Schranke (âfenceâ)), from Proto-West Germanic *skrank, from Proto-Germanic *skrankaz.",
+        "senses": [
+          {
+            "glosses": [
+              "To filter by passing through a screen."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To filter."
+            ],
+            "tags": [
+              "broadly",
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "To shelter or conceal."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To remove information, or censor intellectual material from viewing. To hide the facts."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To present publicly (on the screen)."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To fit with a screen."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To examine patients or treat a sample in order to detect a chemical or a disease or to assess susceptibility to a disease."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To search chemical libraries by means of a computational technique in order to identify chemical compounds which would potentially bind to a given biological target such as a protein."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To stand so as to block a defender from reaching a teammate."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To determine the source or subject matter of a call before deciding whether to answer the phone."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 626,
+    "word": "dance",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/da/dance.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nVulgar Latin *dantiÄreder.\nAnglo-Norman dauncerbor.\nMiddle English dauncen\nEnglish dance\nInherited from Middle English dauncen, borrowed from Anglo-Norman dauncer, from Vulgar Latin *dantiÄre, of uncertain origin. Displaced native Old English sealtian, Old English frÄ«cian, and partially displaced Old English hlÄapan (âto leap, dance, runâ, whence modern leap). Doublet of danza.",
+        "senses": [
+          {
+            "glosses": [
+              "A sequence of rhythmic steps or movements usually performed to music, for pleasure or as a form of social interaction."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A social gathering where dancing is the main activity."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The art, profession, and study of dancing."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Ellipsis of electronic dance music."
+            ],
+            "tags": [
+              "abbreviation",
+              "alt-of",
+              "ellipsis",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A piece of music with a particular dance rhythm."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A battle of wits, especially one commonly fought between two rivals."
+            ],
+            "tags": [
+              "countable",
+              "figuratively",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any strenuous or difficult movement, action, or task."
+            ],
+            "tags": [
+              "countable",
+              "dated",
+              "figuratively",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A repetitive movement used in communication between worker honey bees."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nVulgar Latin *dantiÄreder.\nAnglo-Norman dauncerbor.\nMiddle English dauncen\nEnglish dance\nInherited from Middle English dauncen, borrowed from Anglo-Norman dauncer, from Vulgar Latin *dantiÄre, of uncertain origin. Displaced native Old English sealtian, Old English frÄ«cian, and partially displaced Old English hlÄapan (âto leap, dance, runâ, whence modern leap). Doublet of danza.",
+        "senses": [
+          {
+            "glosses": [
+              "To move with rhythmic steps or movements, especially in time to music."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To leap or move lightly and rapidly."
+            ],
+            "tags": [
+              "figuratively",
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To perform the steps to."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To cause to dance, or move nimbly or merrily about."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To make love or have sex."
+            ],
+            "tags": [
+              "euphemistic",
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "To make a repetitive movement in order to communicate to other worker honey bees."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To kick and convulse from the effects of being hanged."
+            ],
+            "tags": [
+              "euphemistic",
+              "figuratively"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "Related to dancy, dancettÃ©, French danchÃ©.",
+        "senses": [
+          {
+            "glosses": [
+              "A normally horizontal stripe called a fess that has been modified to zig-zag across the center of a coat of arms from dexter to sinister."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 627,
+    "word": "completely",
+    "source": "https://kaikki.org/dictionary/English/meaning/c/co/completely.html",
+    "entries": [
+      {
+        "pos": "adv",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nMiddle English compleet\nEnglish complete\nMiddle English -ly\nEnglish -ly\nEnglish completely\nFrom complete + -ly.",
+        "senses": [
+          {
+            "glosses": [
+              "In a complete manner; thoroughly."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "To the fullest extent or degree; totally."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 628,
+    "word": "responsibility",
+    "source": "https://kaikki.org/dictionary/English/meaning/r/re/responsibility.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From responsible + -ity. Although the components are of French origin, the compound appears to have been formed in English. Later-attested French responsabilitÃ© is modeled on the English word, and Italian responsabilitÃ  is in turn modeled on the French.",
+        "senses": [
+          {
+            "glosses": [
+              "The state of being responsible, accountable, or answerable."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The state of being liable, culpable, or responsible for something in particular."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A duty, obligation or liability for which someone is held accountable."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A duty, obligation or liability for which someone is held accountable.",
+              "The obligation to carry forward an assigned task to a successful conclusion."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A duty, obligation or liability for which someone is held accountable.",
+              "The obligation for the proper custody, care, and safekeeping of property or funds entrusted to someoneâs possession or supervision."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 629,
+    "word": "original",
+    "source": "https://kaikki.org/dictionary/English/meaning/o/or/original.html",
+    "entries": [
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "From Middle English original, from Old French original, from Late Latin orÄ«ginÄlis (âprimitive, originalâ), from Latin orÄ«gÅ (âbeginning, source, originâ), equivalent to origin + -al; see origin.",
+        "senses": [
+          {
+            "glosses": [
+              "Relating to the origin or beginning; preceding all others."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "First in a series of copies or versions."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Newly created."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Fresh, different."
+            ],
+            "tags": [
+              "comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Pioneering."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Having a specified place or time as its origin."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          },
+          {
+            "glosses": [
+              "Unseasoned, unflavored, plain, or having a standard or typical flavor; classic, traditional"
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English original, from Old French original, from Late Latin orÄ«ginÄlis (âprimitive, originalâ), from Latin orÄ«gÅ (âbeginning, source, originâ), equivalent to origin + -al; see origin.",
+        "senses": [
+          {
+            "glosses": [
+              "An object or other creation (e.g. narrative work) from which all later copies and variations are derived."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A person with a unique and interesting personality or creative talent."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An eccentric person."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "A newly designed garment released by a fashion designer as part of a collection."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A ridgeling."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 630,
+    "word": "sister",
+    "source": "https://kaikki.org/dictionary/English/meaning/s/si/sister.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *swÃ©\nProto-Indo-European *hâÃ©shârÌ¥\nProto-Indo-European *su-hâÃ©shâ-År?\nProto-Indo-European *swÃ©\nProto-Indo-European *-sÅr\n?\nProto-Indo-European *swÃ©sÅrder.\nProto-Germanic *swestÄr\nProto-West Germanic *swester\nOld English sweostor\nMiddle English suster\nEnglish sister\nInherited from Middle English suster, from Old English sweostor, from Proto-West Germanic *swester, from Proto-Germanic *swestÄr, from Proto-Indo-European *swÃ©sÅr.\nDoublet of soror. Cognate with Scots sister, syster (âsisterâ), West Frisian sus, suster (âsisterâ), Dutch zuster (âsisterâ), German Schwester (âsisterâ), Norwegian BokmÃ¥l sÃ¸ster (âsisterâ), Norwegian Nynorsk and Swedish syster (âsisterâ), Icelandic systir (âsisterâ), Gothic ððð¹ððð°ð (swistar, âsisterâ), Latin soror (âsisterâ), Russian ÑÐµÑÑÑÐ°Ì (sestrÃ¡, âsisterâ), Lithuanian sesuo (âsisterâ), Albanian vajzÃ« (âgirl, maidenâ), Sanskrit à¤¸à¥à¤µà¤¸à¥ (svÃ¡sá¹, âsisterâ), Persian Ø®ÙØ§ÙØ± (xÃ¢har, âsisterâ).\nIn standard English, the form with i is due to contamination with Old Norse systir (âsisterâ).\nThe plural sistren is from Middle English sistren, a variant plural of sister, suster (âsisterâ); compare brethren.\nThe sense for \"Adelpha-genus butterfly\" is a semantic loan from translingual Adelpha, itself from Ancient Greek á¼Î´ÎµÎ»ÏÎ® (adelphá¸, âsisterâ).",
+        "senses": [
+          {
+            "glosses": [
+              "A daughter of the same parents as another person; a female sibling."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A female member of a religious order; especially one devoted to more active service; (informal) a nun."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Any butterfly in the genus Adelpha, so named for the resemblance of the dark-colored wings to the black habit traditionally worn by nuns."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A senior or supervisory nurse, often in a hospital."
+            ],
+            "tags": [
+              "UK"
+            ]
+          },
+          {
+            "glosses": [
+              "Any woman or girl with whom a bond is felt through the same biological sex, gender or common membership in a community, race, profession, religion, organization, or ism."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A black woman."
+            ],
+            "tags": [
+              "capitalized",
+              "slang",
+              "sometimes"
+            ]
+          },
+          {
+            "glosses": [
+              "A form of address to a woman."
+            ],
+            "tags": [
+              "informal"
+            ]
+          },
+          {
+            "glosses": [
+              "A female fellow member of a religious community, church, trades union etc."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "An entity that has a special or affectionate, non-hierarchical relationship with another."
+            ],
+            "tags": [
+              "attributive"
+            ]
+          },
+          {
+            "glosses": [
+              "A node in a data structure that shares its parent with another node."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Something in the same class."
+            ],
+            "tags": [
+              "attributive",
+              "usually"
+            ]
+          },
+          {
+            "glosses": [
+              "One of two tornados that form in close proximity at the same time or in quick succession."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *swÃ©\nProto-Indo-European *hâÃ©shârÌ¥\nProto-Indo-European *su-hâÃ©shâ-År?\nProto-Indo-European *swÃ©\nProto-Indo-European *-sÅr\n?\nProto-Indo-European *swÃ©sÅrder.\nProto-Germanic *swestÄr\nProto-West Germanic *swester\nOld English sweostor\nMiddle English suster\nEnglish sister\nInherited from Middle English suster, from Old English sweostor, from Proto-West Germanic *swester, from Proto-Germanic *swestÄr, from Proto-Indo-European *swÃ©sÅr.\nDoublet of soror. Cognate with Scots sister, syster (âsisterâ), West Frisian sus, suster (âsisterâ), Dutch zuster (âsisterâ), German Schwester (âsisterâ), Norwegian BokmÃ¥l sÃ¸ster (âsisterâ), Norwegian Nynorsk and Swedish syster (âsisterâ), Icelandic systir (âsisterâ), Gothic ððð¹ððð°ð (swistar, âsisterâ), Latin soror (âsisterâ), Russian ÑÐµÑÑÑÐ°Ì (sestrÃ¡, âsisterâ), Lithuanian sesuo (âsisterâ), Albanian vajzÃ« (âgirl, maidenâ), Sanskrit à¤¸à¥à¤µà¤¸à¥ (svÃ¡sá¹, âsisterâ), Persian Ø®ÙØ§ÙØ± (xÃ¢har, âsisterâ).\nIn standard English, the form with i is due to contamination with Old Norse systir (âsisterâ).\nThe plural sistren is from Middle English sistren, a variant plural of sister, suster (âsisterâ); compare brethren.\nThe sense for \"Adelpha-genus butterfly\" is a semantic loan from translingual Adelpha, itself from Ancient Greek á¼Î´ÎµÎ»ÏÎ® (adelphá¸, âsisterâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To strengthen (a supporting beam) by fastening a second beam alongside it."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be sister to; to resemble closely."
+            ],
+            "tags": [
+              "obsolete",
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 631,
+    "word": "rock",
+    "source": "https://kaikki.org/dictionary/English/meaning/r/ro/rock.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nMedieval Latin roccabor.?\nOld English *rocc\nEarly Medieval Latin rocca\nAnglo-Norman roquebor.\nMiddle English rokke\nEnglish rock\nInherited from Middle English rocke, rokke (ârock formationâ), from Old English *rocc (ârockâ), as in Old English stÄnrocc (âhigh stone rock, peak, obeliskâ), and also later from Anglo-Norman roque, (compare Modern French roc, roche, rocher), from Medieval Latin rocca (attested 767), of uncertain origin, sometimes said to be of Celtic (in particular, perhaps Gaulish) origin (compare Breton roc'h). Related also to Middle Low German rocke (ârock ledgeâ). One suggestion is that it derives from Vulgar Latin *rupica, from rupes (compare rupico).",
+        "senses": [
+          {
+            "glosses": [
+              "A formation of minerals, specifically:",
+              "The naturally occurring aggregate of solid mineral matter that constitutes a significant part of the earth's crust."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A formation of minerals, specifically:",
+              "A mass of stone projecting out of the ground or water."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A formation of minerals, specifically:",
+              "A boulder or large stone; or (US, Canada) a smaller stone; a pebble."
+            ],
+            "tags": [
+              "Ireland",
+              "UK",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A formation of minerals, specifically:",
+              "Any natural material with a distinctive composition of minerals."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A formation of minerals, specifically:",
+              "A precious stone or gem, especially a diamond."
+            ],
+            "tags": [
+              "colloquial",
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A large hill or island having no vegetation."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Something that is strong, stable, and dependable; a person who provides security or support to another."
+            ],
+            "tags": [
+              "countable",
+              "figuratively",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A lump or cube of ice."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A type of confectionery made from sugar in the shape of a stick, traditionally having some text running through its length."
+            ],
+            "tags": [
+              "UK",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A crystallized lump of crack cocaine."
+            ],
+            "tags": [
+              "US",
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An unintelligent person, especially one who repeats mistakes."
+            ],
+            "tags": [
+              "US",
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An Afrikaner."
+            ],
+            "tags": [
+              "South-Africa",
+              "countable",
+              "derogatory",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "An extremely conservative player who is willing to play only the very strongest hands."
+            ],
+            "tags": [
+              "US",
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any of several fish:",
+              "The striped bass."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Any of several fish:",
+              "The huss or rock salmon."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A basketball."
+            ],
+            "tags": [
+              "US",
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A mistake."
+            ],
+            "tags": [
+              "US",
+              "countable",
+              "slang",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "Synonym of stone."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A closed hand (a handshape resembling a rock), that beats scissors and loses to paper. It beats lizard and loses to Spock in rock-paper-scissors-lizard-Spock."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A cricket ball, especially a new one that has not been softened by use"
+            ],
+            "tags": [
+              "countable",
+              "informal",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A crystal used to control the radio frequency."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "A cheap golf ball."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "1",
+        "etymology_text": "Etymology tree\nMedieval Latin roccabor.?\nOld English *rocc\nEarly Medieval Latin rocca\nAnglo-Norman roquebor.\nMiddle English rokke\nEnglish rock\nInherited from Middle English rocke, rokke (ârock formationâ), from Old English *rocc (ârockâ), as in Old English stÄnrocc (âhigh stone rock, peak, obeliskâ), and also later from Anglo-Norman roque, (compare Modern French roc, roche, rocher), from Medieval Latin rocca (attested 767), of uncertain origin, sometimes said to be of Celtic (in particular, perhaps Gaulish) origin (compare Breton roc'h). Related also to Middle Low German rocke (ârock ledgeâ). One suggestion is that it derives from Vulgar Latin *rupica, from rupes (compare rupico).",
+        "senses": [
+          {
+            "glosses": [
+              "To pelt with rocks; to stone."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "2",
+        "etymology_text": "Inherited from Middle English rokken, from Old English roccian, from Proto-West Germanic *rokkÅn, from Proto-Germanic *rukkÅnÄ, from Proto-Indo-European *hâruknÃ©hâti, from *hârewk-, *hârunk-.\nSee also obsolete Dutch rokken, Middle High German rocken (âto drag, jerkâ), Modern German rÃ¼cken (âto move, shiftâ), Icelandic rukka (âto yankâ); also Latin runcÄre (âto weedâ), Latvian rÅ©Ä·Ät (âto toss, digâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To move gently back and forth."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To move gently back and forth.",
+              "To sway one's body as a stim."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To cause to shake or sway violently."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To sway or tilt violently back and forth."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be washed and panned in a cradle or in a rocker."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To disturb the emotional equilibrium of; to distress; to greatly impact."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To do well or to be operating at high efficiency."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be very favourable or skilful; excel; be fantastic."
+            ],
+            "tags": [
+              "intransitive",
+              "slang"
+            ]
+          },
+          {
+            "glosses": [
+              "To make love to or have sex (with)."
+            ],
+            "tags": [
+              "ambitransitive",
+              "euphemistic",
+              "slang"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "Inherited from Middle English rokken, from Old English roccian, from Proto-West Germanic *rokkÅn, from Proto-Germanic *rukkÅnÄ, from Proto-Indo-European *hâruknÃ©hâti, from *hârewk-, *hârunk-.\nSee also obsolete Dutch rokken, Middle High German rocken (âto drag, jerkâ), Modern German rÃ¼cken (âto move, shiftâ), Icelandic rukka (âto yankâ); also Latin runcÄre (âto weedâ), Latvian rÅ©Ä·Ät (âto toss, digâ).",
+        "senses": [
+          {
+            "glosses": [
+              "An act of rocking; a rocking motion; a sway."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "3",
+        "etymology_text": "Shortened from rock and roll. Since the meaning of rock has adapted to mean a simpler, more modern, metal-like genre, rock and roll has generally been left referring to earlier forms such as that originating in the 1950s, notably more swing-oriented style.",
+        "senses": [
+          {
+            "glosses": [
+              "A style of music characterized by basic drum-beat, generally 4/4 riffs, based on (usually electric) guitar, bass guitar, drums, keyboards (often), and vocals."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": "3",
+        "etymology_text": "Shortened from rock and roll. Since the meaning of rock has adapted to mean a simpler, more modern, metal-like genre, rock and roll has generally been left referring to earlier forms such as that originating in the 1950s, notably more swing-oriented style.",
+        "senses": [
+          {
+            "glosses": [
+              "To play, perform, or enjoy rock music, especially with a lot of skill or energy."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To thrill or excite, especially with rock music."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To have people dancing and enjoying rock music."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To do something with excitement yet skillfully."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To wear (a piece of clothing, outfit etc.) successfully or with style; to carry off (a particular look, style)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "4",
+        "etymology_text": "From Middle English rok, rocke, rokke, perhaps from Middle Dutch rocke (whence Dutch rokken), Middle Low German rocken, or Old Norse rokkr (whence Icelandic / Faroese rokkur, Danish rok, Swedish spinnrock (âspinning wheelâ)). Cognate with Old High German rocko (âdistaffâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Distaff."
+            ],
+            "tags": [
+              "countable"
+            ]
+          },
+          {
+            "glosses": [
+              "The flax or wool on a distaff."
+            ],
+            "tags": [
+              "uncountable"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "5",
+        "etymology_text": null,
+        "senses": [
+          {
+            "glosses": [
+              "Archaic form of roc (mythical bird)."
+            ],
+            "tags": [
+              "alt-of",
+              "archaic"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 632,
+    "word": "dream",
+    "source": "https://kaikki.org/dictionary/English/meaning/d/dr/dream.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°rewgÊ°-\nProto-Indo-European *-mos\nProto-Germanic *draumaz\nProto-West Germanic *draum\nOld English drÄam\nMiddle English drem\nEnglish dream\nFrom Middle English dream, dreem, dreeme, drem, dreme, drÃ¦m, from Old English drÄam, drÄm, drÄ«m (âjoy; melody, music; frenzyâ), from Proto-West Germanic *draum, from Proto-Germanic *draumaz (âdreamâ), from earlier *draugmaz, from Proto-Indo-European *dÊ°rowgÊ°-mos, from *dÊ°rewgÊ°- (âto deceiveâ).\nThe sense of \"dream\", though not attested in Old English, may still have been present (compare Old Saxon drÅm (âbustle, revelry, jubilation\", also \"dreamâ)), and was undoubtedly reinforced later in Middle English by Old Norse draumr (âdreamâ), from same Proto-Germanic root.\nCognates\nCognate with Scots dreme (âdreamâ), Saterland Frisian Droom (âdreamâ), West Frisian dream (âdreamâ), Dutch droom (âdreamâ), German Traum (âdreamâ), Limburgish Droum (âdreamâ), Luxembourgish Dram (âdreamâ), Yiddish ××¨××× (troym, âdreamâ), Danish and Norwegian BokmÃ¥l drÃ¸m (âdreamâ), Faroese dreymur (âdreamâ), Icelandic draumur (âdreamâ), Norwegian Nynorsk draum, drÃ¸m (âdreamâ), Swedish drÃ¶m (âdreamâ); also Breton drouk (âbad; evilâ), Cornish drog (âbad; evil; invalid; nasty; wicked; wrongâ), Irish droch- (âbad; ill-â), Manx drogh (âbad; evilâ), Scottish Gaelic droch (âbadâ), Welsh drwg (âbad; naughtyâ), Avestan ð¬ð¬­ð¬ð¬²ð¬ð¬ð¬ð¬ (druÅ¾aâ±ti, âto deceive, misleadâ), Bactrian Î»ÏÏÎ³Î¿ (lrÅgo, âlie; falsehoodâ), Baluchi Ø¯Ø±ÙÚ¯ (darog, âlie; falsehoodâ), Central Kurdish Ø¯Ø±Û (dro, âlieâ), Northern Kurdish derew (âlieâ), Pashto Ø¯Ø±ÙØº (droÄ, âlie; falsehoodâ), Persian Ø¯ÙØ±ÙØº (doruÄ¡ / durÅÄ¡, âlie; falsehoodâ), Sanskrit à¤¦à¥à¤°à¥à¤¹à¥à¤¯à¤¤à¤¿ (druhyati, âto hurt; to bear malice or hatred; to be a foe or rivalâ).\nThe verb is from Middle English dreamen, dreme, dremen, dreomen, possibly (see below) from Old English drÄman, drÄ«eman, drÈ³man (âto rejoice; to play an instrument joyously; to sing a song joyfullyâ), from Proto-West Germanic *draumijan, from Proto-Germanic *draumijanÄ (âto be dreamâ), from the noun.\nCognates\nCognate with North Frisian drem, driime (âto dreamâ), Saterland Frisian drÃ¶Ã¶me (âto dreamâ), West Frisian dreame, dreamje (âto dreamâ), Bavarian dramma, trama (âto dreamâ), Central Franconian drÃ¶Ã¶me (âto dreamâ), Cimbrian truamen (âto dreamâ), Dutch dromen (âto dreamâ), German trÃ¤umen (âto dreamâ), Low German draimen (âto dreamâ), Luxembourgish dreemen (âto dreamâ), Yiddish ××¨××××¢× (troymen, âto dreamâ), Danish and Norwegian BokmÃ¥l drÃ¸mme (âto dreamâ), Faroese droyma (âto dreamâ), Icelandic dreyma (âto dreamâ), Norwegian Nynorsk drÃ¸mma, drÃ¸mme, drÃ¸yma, drÃ¸yme (âto dreamâ), Swedish drÃ¶mma (âto dream, museâ).\nmore details\nThe derivation from Old English drÄam is controversial, since the word itself is only attested in writing in its meaning of âjoy, mirth, musical soundâ. Possibly there was a separate word drÄam meaning âimages seen while sleepingâ, which was avoided in literature due to potential confusion with the âjoyâ sense. Otherwise, the modern sense must have been borrowed from another Germanic language, most probably Old Norse. Since this is the common sense in all Germanic languages outside the British isles, a spontaneous development from âjoy, mirthâ to âdreamâ in Middle English is hardly conceivable. In Old Saxon, the cognate drÅm did mean âdreamâ, but was a rare word.\nAttested words for âsleeping visionâ in Old English, both of which appeared in The Dream of the Rood, were mÇ£ting (Middle English mÃ¦te, mete), from an unclear source, and swefn (Modern English sweven), from Proto-Germanic *swefnaz, from Proto-Indo-European *swepno-, *swep-; compare Ancient Greek á½ÏÎ½Î¿Ï (hÃºpnos, âsleepâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Imaginary events seen in the mind while sleeping."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "A hope or wish."
+            ],
+            "tags": [
+              "figuratively"
+            ]
+          },
+          {
+            "glosses": [
+              "A visionary scheme; a wild conceit; an idle fancy."
+            ],
+            "tags": []
+          }
+        ]
+      },
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°rewgÊ°-\nProto-Indo-European *-mos\nProto-Germanic *draumaz\nProto-West Germanic *draum\nOld English drÄam\nMiddle English drem\nEnglish dream\nFrom Middle English dream, dreem, dreeme, drem, dreme, drÃ¦m, from Old English drÄam, drÄm, drÄ«m (âjoy; melody, music; frenzyâ), from Proto-West Germanic *draum, from Proto-Germanic *draumaz (âdreamâ), from earlier *draugmaz, from Proto-Indo-European *dÊ°rowgÊ°-mos, from *dÊ°rewgÊ°- (âto deceiveâ).\nThe sense of \"dream\", though not attested in Old English, may still have been present (compare Old Saxon drÅm (âbustle, revelry, jubilation\", also \"dreamâ)), and was undoubtedly reinforced later in Middle English by Old Norse draumr (âdreamâ), from same Proto-Germanic root.\nCognates\nCognate with Scots dreme (âdreamâ), Saterland Frisian Droom (âdreamâ), West Frisian dream (âdreamâ), Dutch droom (âdreamâ), German Traum (âdreamâ), Limburgish Droum (âdreamâ), Luxembourgish Dram (âdreamâ), Yiddish ××¨××× (troym, âdreamâ), Danish and Norwegian BokmÃ¥l drÃ¸m (âdreamâ), Faroese dreymur (âdreamâ), Icelandic draumur (âdreamâ), Norwegian Nynorsk draum, drÃ¸m (âdreamâ), Swedish drÃ¶m (âdreamâ); also Breton drouk (âbad; evilâ), Cornish drog (âbad; evil; invalid; nasty; wicked; wrongâ), Irish droch- (âbad; ill-â), Manx drogh (âbad; evilâ), Scottish Gaelic droch (âbadâ), Welsh drwg (âbad; naughtyâ), Avestan ð¬ð¬­ð¬ð¬²ð¬ð¬ð¬ð¬ (druÅ¾aâ±ti, âto deceive, misleadâ), Bactrian Î»ÏÏÎ³Î¿ (lrÅgo, âlie; falsehoodâ), Baluchi Ø¯Ø±ÙÚ¯ (darog, âlie; falsehoodâ), Central Kurdish Ø¯Ø±Û (dro, âlieâ), Northern Kurdish derew (âlieâ), Pashto Ø¯Ø±ÙØº (droÄ, âlie; falsehoodâ), Persian Ø¯ÙØ±ÙØº (doruÄ¡ / durÅÄ¡, âlie; falsehoodâ), Sanskrit à¤¦à¥à¤°à¥à¤¹à¥à¤¯à¤¤à¤¿ (druhyati, âto hurt; to bear malice or hatred; to be a foe or rivalâ).\nThe verb is from Middle English dreamen, dreme, dremen, dreomen, possibly (see below) from Old English drÄman, drÄ«eman, drÈ³man (âto rejoice; to play an instrument joyously; to sing a song joyfullyâ), from Proto-West Germanic *draumijan, from Proto-Germanic *draumijanÄ (âto be dreamâ), from the noun.\nCognates\nCognate with North Frisian drem, driime (âto dreamâ), Saterland Frisian drÃ¶Ã¶me (âto dreamâ), West Frisian dreame, dreamje (âto dreamâ), Bavarian dramma, trama (âto dreamâ), Central Franconian drÃ¶Ã¶me (âto dreamâ), Cimbrian truamen (âto dreamâ), Dutch dromen (âto dreamâ), German trÃ¤umen (âto dreamâ), Low German draimen (âto dreamâ), Luxembourgish dreemen (âto dreamâ), Yiddish ××¨××××¢× (troymen, âto dreamâ), Danish and Norwegian BokmÃ¥l drÃ¸mme (âto dreamâ), Faroese droyma (âto dreamâ), Icelandic dreyma (âto dreamâ), Norwegian Nynorsk drÃ¸mma, drÃ¸mme, drÃ¸yma, drÃ¸yme (âto dreamâ), Swedish drÃ¶mma (âto dream, museâ).\nmore details\nThe derivation from Old English drÄam is controversial, since the word itself is only attested in writing in its meaning of âjoy, mirth, musical soundâ. Possibly there was a separate word drÄam meaning âimages seen while sleepingâ, which was avoided in literature due to potential confusion with the âjoyâ sense. Otherwise, the modern sense must have been borrowed from another Germanic language, most probably Old Norse. Since this is the common sense in all Germanic languages outside the British isles, a spontaneous development from âjoy, mirthâ to âdreamâ in Middle English is hardly conceivable. In Old Saxon, the cognate drÅm did mean âdreamâ, but was a rare word.\nAttested words for âsleeping visionâ in Old English, both of which appeared in The Dream of the Rood, were mÇ£ting (Middle English mÃ¦te, mete), from an unclear source, and swefn (Modern English sweven), from Proto-Germanic *swefnaz, from Proto-Indo-European *swepno-, *swep-; compare Ancient Greek á½ÏÎ½Î¿Ï (hÃºpnos, âsleepâ).",
+        "senses": [
+          {
+            "glosses": [
+              "To see imaginary events in one's mind while sleeping."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To hope, to wish."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To daydream."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To envision as an imaginary experience (usually when asleep)."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To consider the possibility (of)."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "Etymology tree\nProto-Indo-European *dÊ°rewgÊ°-\nProto-Indo-European *-mos\nProto-Germanic *draumaz\nProto-West Germanic *draum\nOld English drÄam\nMiddle English drem\nEnglish dream\nFrom Middle English dream, dreem, dreeme, drem, dreme, drÃ¦m, from Old English drÄam, drÄm, drÄ«m (âjoy; melody, music; frenzyâ), from Proto-West Germanic *draum, from Proto-Germanic *draumaz (âdreamâ), from earlier *draugmaz, from Proto-Indo-European *dÊ°rowgÊ°-mos, from *dÊ°rewgÊ°- (âto deceiveâ).\nThe sense of \"dream\", though not attested in Old English, may still have been present (compare Old Saxon drÅm (âbustle, revelry, jubilation\", also \"dreamâ)), and was undoubtedly reinforced later in Middle English by Old Norse draumr (âdreamâ), from same Proto-Germanic root.\nCognates\nCognate with Scots dreme (âdreamâ), Saterland Frisian Droom (âdreamâ), West Frisian dream (âdreamâ), Dutch droom (âdreamâ), German Traum (âdreamâ), Limburgish Droum (âdreamâ), Luxembourgish Dram (âdreamâ), Yiddish ××¨××× (troym, âdreamâ), Danish and Norwegian BokmÃ¥l drÃ¸m (âdreamâ), Faroese dreymur (âdreamâ), Icelandic draumur (âdreamâ), Norwegian Nynorsk draum, drÃ¸m (âdreamâ), Swedish drÃ¶m (âdreamâ); also Breton drouk (âbad; evilâ), Cornish drog (âbad; evil; invalid; nasty; wicked; wrongâ), Irish droch- (âbad; ill-â), Manx drogh (âbad; evilâ), Scottish Gaelic droch (âbadâ), Welsh drwg (âbad; naughtyâ), Avestan ð¬ð¬­ð¬ð¬²ð¬ð¬ð¬ð¬ (druÅ¾aâ±ti, âto deceive, misleadâ), Bactrian Î»ÏÏÎ³Î¿ (lrÅgo, âlie; falsehoodâ), Baluchi Ø¯Ø±ÙÚ¯ (darog, âlie; falsehoodâ), Central Kurdish Ø¯Ø±Û (dro, âlieâ), Northern Kurdish derew (âlieâ), Pashto Ø¯Ø±ÙØº (droÄ, âlie; falsehoodâ), Persian Ø¯ÙØ±ÙØº (doruÄ¡ / durÅÄ¡, âlie; falsehoodâ), Sanskrit à¤¦à¥à¤°à¥à¤¹à¥à¤¯à¤¤à¤¿ (druhyati, âto hurt; to bear malice or hatred; to be a foe or rivalâ).\nThe verb is from Middle English dreamen, dreme, dremen, dreomen, possibly (see below) from Old English drÄman, drÄ«eman, drÈ³man (âto rejoice; to play an instrument joyously; to sing a song joyfullyâ), from Proto-West Germanic *draumijan, from Proto-Germanic *draumijanÄ (âto be dreamâ), from the noun.\nCognates\nCognate with North Frisian drem, driime (âto dreamâ), Saterland Frisian drÃ¶Ã¶me (âto dreamâ), West Frisian dreame, dreamje (âto dreamâ), Bavarian dramma, trama (âto dreamâ), Central Franconian drÃ¶Ã¶me (âto dreamâ), Cimbrian truamen (âto dreamâ), Dutch dromen (âto dreamâ), German trÃ¤umen (âto dreamâ), Low German draimen (âto dreamâ), Luxembourgish dreemen (âto dreamâ), Yiddish ××¨××××¢× (troymen, âto dreamâ), Danish and Norwegian BokmÃ¥l drÃ¸mme (âto dreamâ), Faroese droyma (âto dreamâ), Icelandic dreyma (âto dreamâ), Norwegian Nynorsk drÃ¸mma, drÃ¸mme, drÃ¸yma, drÃ¸yme (âto dreamâ), Swedish drÃ¶mma (âto dream, museâ).\nmore details\nThe derivation from Old English drÄam is controversial, since the word itself is only attested in writing in its meaning of âjoy, mirth, musical soundâ. Possibly there was a separate word drÄam meaning âimages seen while sleepingâ, which was avoided in literature due to potential confusion with the âjoyâ sense. Otherwise, the modern sense must have been borrowed from another Germanic language, most probably Old Norse. Since this is the common sense in all Germanic languages outside the British isles, a spontaneous development from âjoy, mirthâ to âdreamâ in Middle English is hardly conceivable. In Old Saxon, the cognate drÅm did mean âdreamâ, but was a rare word.\nAttested words for âsleeping visionâ in Old English, both of which appeared in The Dream of the Rood, were mÇ£ting (Middle English mÃ¦te, mete), from an unclear source, and swefn (Modern English sweven), from Proto-Germanic *swefnaz, from Proto-Indo-European *swepno-, *swep-; compare Ancient Greek á½ÏÎ½Î¿Ï (hÃºpnos, âsleepâ).",
+        "senses": [
+          {
+            "glosses": [
+              "Ideal; perfect."
+            ],
+            "tags": [
+              "not-comparable"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 633,
+    "word": "nor",
+    "source": "https://kaikki.org/dictionary/English/meaning/n/no/nor.html",
+    "entries": [
+      {
+        "pos": "conj",
+        "etymology_number": "1",
+        "etymology_text": "Contraction of Middle English nauther, from nother. Cognate with neither. By surface analysis, not + or.",
+        "senses": [
+          {
+            "glosses": [
+              "And... not (introducing a negative statement, without necessarily following one)."
+            ],
+            "tags": [
+              "literary"
+            ]
+          },
+          {
+            "glosses": [
+              "A function word introducing each except the first term of a series, indicating none of them is true."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Neither."
+            ],
+            "tags": [
+              "archaic"
+            ]
+          },
+          {
+            "glosses": [
+              "Used to introduce a further negative statement."
+            ],
+            "tags": []
+          },
+          {
+            "glosses": [
+              "Than."
+            ],
+            "tags": [
+              "UK",
+              "dialectal"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": "2",
+        "etymology_text": "From Etymology 1 (sense 2 above), reinterpreted as not + or or negation + or.",
+        "senses": [
+          {
+            "glosses": [
+              "Alternative form of NOR."
+            ],
+            "tags": [
+              "alt-of",
+              "alternative"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 634,
+    "word": "university",
+    "source": "https://kaikki.org/dictionary/English/meaning/u/un/university.html",
+    "entries": [
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "From Middle English universite (âinstitution of higher learning, body of persons constituting a universityâ) from Anglo-Norman universitÃ©, from Old French universitei, from Medieval Latin stem of universitas, in juridical and Late Latin \"a number of persons associated into one body, a society, company, community, guild, corporation, etc\"; in Latin, \"the whole, aggregate,\" from universus (âwhole, entireâ). By surface analysis, universe + -ity.",
+        "senses": [
+          {
+            "glosses": [
+              "An institution of higher education that provides facilities for teaching, research, and the conferral of academic degrees across undergraduate, graduate, and often professional levels."
+            ],
+            "tags": [
+              "countable",
+              "uncountable"
+            ]
+          },
+          {
+            "glosses": [
+              "The entirety of a group; all members of a class."
+            ],
+            "tags": [
+              "countable",
+              "obsolete",
+              "uncountable"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

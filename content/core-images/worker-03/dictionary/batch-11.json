@@ -1,0 +1,183 @@
+[
+  {
+    "section": "main",
+    "id": 189,
+    "word": "appreciate",
+    "source": "https://kaikki.org/dictionary/English/meaning/a/ap/appreciate.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "Originated 1645â55; from Medieval Latin appreciÄtus (âvalued or appraisedâ), later variant of Late Latin appretiÄtus (âappraisedâ), the perfect passive participle of appretiÅ (see -ate (verb-forming suffix)), from a(d) (âtowardâ) + preti(um) (âpriceâ) + -Å (first conjugation verb-forming suffix).\nCognate to French apprÃ©cier. Latin root also origin of English appraise, which has various Romance cognates; see also precious.",
+        "senses": [
+          {
+            "glosses": [
+              "To be grateful or thankful for."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To view as valuable."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To be fully conscious of; understand; be aware of; detect."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To increase in value."
+            ],
+            "tags": [
+              "intransitive",
+              "transitive"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "main",
+    "id": 190,
+    "word": "accept",
+    "source": "https://kaikki.org/dictionary/English/meaning/a/ac/accept.html",
+    "entries": [
+      {
+        "pos": "verb",
+        "etymology_number": null,
+        "etymology_text": "First attested about 1380. From Middle English accepten, borrowed from Old French accepter, or directly from Latin acceptÅ, acceptÄre (âreceiveâ), frequentative of accipiÅ, formed from ad- + capiÅ (âto takeâ). Displaced native Old English onfÅn.",
+        "senses": [
+          {
+            "glosses": [
+              "To receive, especially with a consent, with favour, or with approval."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To admit to a place or a group."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To regard as proper, usual, true, or to believe in."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To receive as adequate or satisfactory."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To receive or admit to; to agree to; to assent to; to submit to."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To endure patiently."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To acknowledge patiently without opposition or resistance."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To agree to pay."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To receive officially."
+            ],
+            "tags": [
+              "transitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To receive something willingly."
+            ],
+            "tags": [
+              "intransitive"
+            ]
+          },
+          {
+            "glosses": [
+              "To do a service done by an establishment."
+            ],
+            "tags": [
+              "Philippines"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "adj",
+        "etymology_number": null,
+        "etymology_text": "First attested about 1380. From Middle English accepten, borrowed from Old French accepter, or directly from Latin acceptÅ, acceptÄre (âreceiveâ), frequentative of accipiÅ, formed from ad- + capiÅ (âto takeâ). Displaced native Old English onfÅn.",
+        "senses": [
+          {
+            "glosses": [
+              "Accepted."
+            ],
+            "tags": [
+              "Early",
+              "Modern",
+              "obsolete"
+            ]
+          }
+        ]
+      },
+      {
+        "pos": "noun",
+        "etymology_number": null,
+        "etymology_text": "First attested about 1380. From Middle English accepten, borrowed from Old French accepter, or directly from Latin acceptÅ, acceptÄre (âreceiveâ), frequentative of accipiÅ, formed from ad- + capiÅ (âto takeâ). Displaced native Old English onfÅn.",
+        "senses": [
+          {
+            "glosses": [
+              "Something that is accepted."
+            ],
+            "tags": []
+          }
+        ]
+      }
+    ]
+  }
+]
