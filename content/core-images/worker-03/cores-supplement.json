@@ -1,0 +1,54 @@
+[
+  {
+    "section": "basic",
+    "id": 607,
+    "word": "okay",
+    "cores": [
+      "問題ないとして受け入れる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/o/ok/okay.html",
+      "https://en.wiktionary.org/wiki/OK"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 633,
+    "word": "nor",
+    "cores": [
+      "もう一つの対象も否定する"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/no/nor.html",
+      "https://en.wiktionary.org/wiki/NOR"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "basic",
+    "id": 656,
+    "word": "favorite",
+    "cores": [
+      "他よりも特に好んで選ぶ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/favorite.html",
+      "https://en.wiktionary.org/wiki/favourite"
+    ],
+    "source_status": "reviewed"
+  },
+  {
+    "section": "main",
+    "id": 105,
+    "word": "neighbor",
+    "cores": [
+      "位置や関係がすぐ近くにある"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/n/ne/neighbor.html",
+      "https://en.wiktionary.org/wiki/neighbour"
+    ],
+    "source_status": "reviewed"
+  }
+]
