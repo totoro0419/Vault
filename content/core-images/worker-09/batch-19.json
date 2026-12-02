@@ -1,0 +1,91 @@
+[
+  {
+    "section": "main",
+    "id": 1767,
+    "word": "mill",
+    "cores": [
+      "繰り返し動かして材料を加工する",
+      "千分の一",
+      "百万（millionの略）",
+      "盤上で同じ駒を三つ並べた列",
+      "カードの山からカードを取り除く"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mi/mill.html",
+      "https://hylandhouse.org/at-home-activities/nine-men-morris-game/"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1791,
+    "word": "grave",
+    "cores": [
+      "掘り込んで埋める・刻み込む",
+      "重く重大である",
+      "伯爵・役職者",
+      "船底を清掃して保護する",
+      "キログラムの旧称"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/gr/grave.html",
+      "https://en.wiktionary.org/wiki/grave"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1812,
+    "word": "explicit",
+    "cores": [
+      "隠れた部分がなく明確に示される",
+      "文書の終わりを示す言葉"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/e/ex/explicit.html",
+      "https://en.wiktionary.org/wiki/explicit"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1911,
+    "word": "phase",
+    "cores": [
+      "変化の中で現れる一つの段階や状態",
+      "動揺させる（fazeの異綴り）",
+      "過越祭"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/ph/phase.html",
+      "https://en.wiktionary.org/wiki/faze"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1921,
+    "word": "sin",
+    "cores": [
+      "守るべき規範から外れる行い",
+      "ヘブライ・アラビア文字の名称",
+      "筒状の伝統衣装"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/si/sin.html",
+      "https://en.wiktionary.org/wiki/sinh"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1937,
+    "word": "slang",
+    "cores": [
+      "特定集団のくだけた言葉",
+      "投げる（slingの過去形）",
+      "細長く伸びる土地",
+      "足かせなどの古い隠語",
+      "売る（slingの異形）"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sl/slang.html",
+      "https://blog.oup.com/2016/09/slang-word-origin/"
+    ]
+  }
+]
