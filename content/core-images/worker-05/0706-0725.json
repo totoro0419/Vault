@@ -1,0 +1,243 @@
+[
+  {
+    "section": "main",
+    "id": 706,
+    "word": "resource",
+    "cores": [
+      "目的を支える供給源"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/resource#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 707,
+    "word": "conservation",
+    "cores": [
+      "元の状態や量を保ち続ける"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/conservation#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 708,
+    "word": "preserve",
+    "cores": [
+      "損なわれないよう前もって守る"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/preserve#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 709,
+    "word": "disaster",
+    "cores": [
+      "物事が大きく悪い結果に転ぶこと"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/disaster#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 710,
+    "word": "planet",
+    "cores": [
+      "星空の中を移動する天体"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/planet#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 711,
+    "word": "environment",
+    "cores": [
+      "周囲を取り巻き影響する条件"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/environment#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 712,
+    "word": "horizon",
+    "cores": [
+      "見渡せる範囲の境界線"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/horizon#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 713,
+    "word": "layer",
+    "cores": [
+      "重なりの一段を置くもの"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/layer#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 714,
+    "word": "agriculture",
+    "cores": [
+      "土地を耕し生産物を育てる営み"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/agriculture#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 715,
+    "word": "crop",
+    "cores": [
+      "育った先端やまとまりを収める"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/crop#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 716,
+    "word": "soil",
+    "cores": [
+      "地面や泥に由来する土・汚れ",
+      "囲いで青い飼料を与える"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/soil#English"
+    ],
+    "core_disambiguation": [
+      "地面・泥・汚損系",
+      "古フランス語 saoler 系"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 717,
+    "word": "weed",
+    "cores": [
+      "望まれない草や不要物",
+      "身にまとう衣服",
+      "急な病や再発",
+      "排尿した"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/weed#English"
+    ],
+    "core_disambiguation": [
+      "雑草系",
+      "古英語 wǣd 系",
+      "スコットランド方言",
+      "wee の過去形"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 718,
+    "word": "pollen",
+    "cores": [
+      "花などの細かな粉状の粒"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/pollen#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 719,
+    "word": "drown",
+    "cores": [
+      "大量のものに沈み覆われる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/drown#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 720,
+    "word": "leak",
+    "cores": [
+      "閉じているはずの隙間から漏れる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/leak#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 721,
+    "word": "climate",
+    "cores": [
+      "ある地域や場を特徴づける持続的な条件"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/climate#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 722,
+    "word": "atmosphere",
+    "cores": [
+      "周囲を包む空気や気配"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/atmosphere#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 723,
+    "word": "forecast",
+    "cores": [
+      "先の状態を見積もる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/forecast#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 724,
+    "word": "humid",
+    "cores": [
+      "水分を含んで湿っている"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/humid#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 725,
+    "word": "tropical",
+    "cores": [
+      "回帰線に挟まれた地域の性質",
+      "比喩的な転用に関わる",
+      "トロピカル幾何の構造に関わる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/tropical#English"
+    ],
+    "core_disambiguation": [
+      "地理・気候系",
+      "trope 系",
+      "数学用語"
+    ]
+  }
+]
