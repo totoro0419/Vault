@@ -1,0 +1,330 @@
+[
+  {
+    "section": "basic",
+    "id": 304,
+    "word": "drive",
+    "cores": [
+      "力を加えて前へ動かす"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/dr/drive.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 306,
+    "word": "type",
+    "cores": [
+      "共通する特徴を刻んだ型"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/t/ty/type.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 307,
+    "word": "eye",
+    "cores": [
+      "視線が集まる目の形",
+      "文字Iの呼び名",
+      "ひとまとまりのひな"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2",
+      "etymology 3"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/ey/eye.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 308,
+    "word": "music",
+    "cores": [
+      "音の響きで場を動かす"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/m/mu/music.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 309,
+    "word": "game",
+    "cores": [
+      "遊びや勝負に乗る",
+      "足を痛めて動きにくい"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/g/ga/game.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 310,
+    "word": "free",
+    "cores": [
+      "何にも縛られない",
+      "数の3"
+    ],
+    "coreIdentities": [
+      "etymologies 1–3",
+      "etymology 4"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fr/free.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 312,
+    "word": "moment",
+    "cores": [
+      "変化を切り取る一点の重み"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/m/mo/moment.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 313,
+    "word": "sale",
+    "cores": [
+      "対価と引き換えに渡す",
+      "人が集まる広間"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sa/sale.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 314,
+    "word": "further",
+    "cores": [
+      "今の位置よりさらに先へ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fu/further.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 315,
+    "word": "body",
+    "cores": [
+      "まとまった形をもつ本体"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/b/bo/body.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 316,
+    "word": "wait",
+    "cores": [
+      "事が動くまで構えている"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/w/wa/wait.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 317,
+    "word": "toward",
+    "cores": [
+      "ある対象や到達点へ向かう"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/t/to/toward.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 318,
+    "word": "team",
+    "cores": [
+      "同じ方向へ力を合わせる一団",
+      "あふれるほど存在する"
+    ],
+    "coreIdentities": [
+      "team",
+      "misspelling of teem"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/t/te/team.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 319,
+    "word": "easy",
+    "cores": [
+      "力まずに済むゆとり"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/ea/easy.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 320,
+    "word": "full",
+    "cores": [
+      "すき間なく満ちる",
+      "洗礼で聖なるものとする",
+      "布を揉み締めて密にする"
+    ],
+    "coreIdentities": [
+      "etymologies 1–2",
+      "etymology 3",
+      "etymology 4"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fu/full.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 321,
+    "word": "black",
+    "cores": [
+      "光を返さない黒さ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/b/bl/black.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 322,
+    "word": "perhaps",
+    "cores": [
+      "そうなる可能性を残す"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pe/perhaps.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 323,
+    "word": "short",
+    "cores": [
+      "基準の長さや量に届かない"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sh/short.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 324,
+    "word": "everything",
+    "cores": [
+      "関わるものを残らずひとまとめに"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/e/ev/everything.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 325,
+    "word": "cover",
+    "cores": [
+      "上から覆い範囲を受け持つ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/co/cover.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 326,
+    "word": "paper",
+    "cores": [
+      "薄い一枚に情報や形を載せる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pa/paper.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  }
+]
