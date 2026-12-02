@@ -1,0 +1,93 @@
+[
+  {
+    "section": "basic",
+    "id": 59,
+    "word": "because",
+    "cores": [
+      "理由となる事情に結びつける"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=because"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 63,
+    "word": "could",
+    "cores": [
+      "実現できる可能性を距離を置いて示す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=could",
+      "https://www.etymonline.com/word/could"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 66,
+    "word": "than",
+    "cores": [
+      "対照となるもう一方の基準を示す"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=than"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 69,
+    "word": "also",
+    "cores": [
+      "同じようにもう一つ加える"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=also"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 70,
+    "word": "into",
+    "cores": [
+      "対象の内側・新たな状態へ向かう"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=into",
+      "https://www.etymonline.com/word/into"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 84,
+    "word": "should",
+    "cores": [
+      "成り行きとしてそうあるべきだと見込む"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=should",
+      "https://www.etymonline.com/word/should"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 91,
+    "word": "many",
+    "cores": [
+      "数えられるものが多数ある"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=many"
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 92,
+    "word": "such",
+    "cores": [
+      "示された種類・程度に当てはまる"
+    ],
+    "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=such"
+    ]
+  }
+]
