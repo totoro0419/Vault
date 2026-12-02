@@ -3,38 +3,42 @@
 元リスト: basic 20｜原表記: I
 
 ## 1 見出し語
-/aɪ/ 一人称単数主格代名詞
+/aɪ/ 一人称単数・主格代名詞。常に大文字。
 
 ## 2 コアイメージ
-発話・文章の発信者自身を主語として指す。
+発話・文章の話者自身を、文の主語として指す。名前や性質ではなく、話す立場によって指す人が変わる。
 
 ## 3 語源
-古英語 ic に由来。（Etymonline 検索抜粋確認。本文・独立照合待ち。）
+古英語 ic（私）から発達したゲルマン系の主格代名詞。ドイツ語 ichなどと歴史的関連。現代のme/myは同じ人称の異なる格・所有形式で、Iに接辞を付けて作る語ではない。
 
 ## 4 意味の広がり
-S1 P1 話者自身（主格）。S2 P2 比較・並列・応答での格の選択。
+- S1 P1 主格：行為・状態を担う話者を指す。
+- S2 P2 補語・比較の格：文法的役割と文体によりI/meが分かれる。
 
 ## 5 解説付き例文
-- E1 [S1] **I live near the station.** — 私は駅の近くに住んでいる。｜主語。文中でも大文字。
-- E2 [S1] **I am ready.** — 準備ができた。｜現在の be は am。
-- E3 [S1] **My friend and I study together.** — 友人と私は一緒に勉強する。｜並列主語でも I。
-- E4 [S2] **She invited my friend and me.** — 彼女は友人と私を招いた。｜目的語は me。
-- E5 [S2] **He is taller than I am.** — 彼は私より背が高い。｜比較節の主語 I。than me も一般的。
-- E6 [S2] **Who finished first? I did.** — 誰が最初に終えた？ 私だ。｜助動詞を伴う応答の主語。Me. も口語で可。
+### S1 私は・私が
+- E1 [S1] **I forgot my umbrella.** — 傘を忘れた。｜Iは文の主語、myは傘の所有者を示す限定詞。
+- E2 [S1] **My sister and I study together.** — 姉と私は一緒に勉強する。｜複合主語でも主格I。× My sister and me（標準的な主語として）。
+- E3 [S1] **She invited my sister and me.** — 彼女は姉と私を招待した。｜対比例：目的語の一部なのでme。andがあるからIになるわけではない。
+- E4 [S1] **I don't think I can come.** — 行けるとは思わない。｜主節と従属節の主語が同じでも各節にIを置く。
+- E5 [S1] **Am I late?** — 遅刻した？｜疑問文ではbe動詞が主語の前へ。格は変わらない。
+- E6 [S1] **I am ready, aren't I?** — 準備できたよね？｜付加疑問の否定は慣用的にaren't I。
+
+### S2 私（主格の補語など）
+- E7 [S2] **It was I who called you.** — 電話したのは私だった。｜形式的な主格補語。日常会話ではIt was me who called youが普通。
+- E8 [S2] **She's taller than I am.** — 彼女は私より背が高い。｜than以下が節ならIがamの主語。than meも一般的。
+- E9 [S2] **Who wants to go? — Me!** — 誰が行きたい？— 私！｜対比例：単独の応答では通常me。省略されているから必ずIとはしない。
 
 ## 6 類義語・対義語
-me は目的格、my は所有限定詞、mine は所有代名詞、myself は再帰・強調。we は話者を含む複数。
+me＝目的格・単独応答、my＝後ろに名詞を置く所有限定詞、mine＝所有代名詞、myself＝自分自身（再帰・強調）。Iとyouは話者と聞き手、weは話者を含む集合。日本語で主語を省けても通常英語の有限節には主語が必要。
 
 ## 7 派生語・語源関連語
-代名詞の格・所有・再帰形は左記。通常の派生語は非該当。
+現代の派生語は非該当。I–me–my–mine–myselfは人称代名詞の体系。古英語icとドイツ語ichは歴史的同根。
 
 ## 8 日本語訳一覧
-S1 私は・私が S2 私（主格）
+S1 私は・私が／S2 私（主格の補語など）
 
 ## 制作・出典メモ
-- 文字名・ローマ数字の I は別語。単独回答で常に I を要求しない。
-- https://www.merriam-webster.com/dictionary/I ：2026-12-02 本文未取得。
-- https://dictionary.cambridge.org/uk/grammar/british-grammar/pronouns-personal-i-me-you-he-it-etc ：2026-12-02 検索抜粋確認（全文照合とは別）。例文は独自作成。
-- https://www.etymonline.com/word/I ：2026-12-02 語史の検索抜粋。
-- https://dictionary.cambridge.org/us/dictionary/english/i ：IPA・品詞の検索抜粋。
-- 状態：制作済（独立内容検証待ち）。
+- 全文新規執筆。例文は独自作成。対比例は語自身の用例数に含めない。意味の広がりは現代の学習上の説明で、歴史的順序とは限らない。
+- 旧試作の出典記録（開始コミット f8b1526691800527e34135aa0e05f51c023496ed の同一パス）を参照対象として引き継ぐ。新規主張の辞書・IPA・語史の直接照合は未完了。
+- 参照候補: https://www.merriam-webster.com/dictionary/I ; https://dictionary.cambridge.org/dictionary/english/I 。状態：再制作済（独立内容検証待ち）。
