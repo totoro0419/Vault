@@ -1,0 +1,421 @@
+[
+  {
+    "id": 746,
+    "word": "guilty",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|gilty}}, {{m|enm|gulty}}, from {{inh|en|ang|gyltiġ|t=offending, guilty}}; equivalent to {{suf|en|guilt|y}}.",
+      "===Adjective===",
+      "# [[responsible|Responsible]] for a [[dishonest]] [[act]].",
+      "# {{lb|en|legal}} [[judged|Judged]] to have [[committed]] a [[crime]].",
+      "# Having a [[sense]] of [[guilt]].",
+      "# [[blameworthy|Blameworthy]].",
+      "===Noun===",
+      "# {{lb|en|legal}} A [[plea]] by a [[defendant]] who does not [[contest]] a [[charge]].",
+      "# {{lb|en|legal}} A [[verdict]] of a [[judge]] or [[jury]] on a defendant judged to have committed a crime.",
+      "# One who is declared guilty of a crime."
+    ],
+    "error": null
+  },
+  {
+    "id": 747,
+    "word": "innocent",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|innocent}}, from {{der|en|fro|innocent}}, {{m|fro|inocent}}, borrowed from {{der|en|la|innocēns||harmless, inoffensive}}, from {{m|la|in-||not}} + {{m|la|nocēns}}, present participle of {{m|la|noceō||to hurt}}.<ref>{{R:OED Online|pos=''adj.'' and ''n.''|noformat=1|id=8980414922}}</ref> {{surf|en|in-<id:inverse><t:not>|nocent<t:harmful; guilty>}}. Displaced native {{noncog|ang|unsċyldiġ}}.",
+      "===Adjective===",
+      "# {{senseid|en|pure, free from sin, untainted}}Free from [[guilt]], [[sin]], or [[immorality]].",
+      "# Bearing no legal [[responsibility]] for a [[wrongful]] act.",
+      "# Without wrongful intent; [[accidental]] or in [[good faith]].",
+      "# [[naive|Naive]]; [[artless]].",
+      "# {{lb|en|obsolete|except|_|medicine}} Not harmful; [[innocuous]]; [[harmless]]; [[benign]].",
+      "# {{lb|en|with ''of''}} Lacking (something), or knowledge of it.",
+      "# [[lawful|Lawful]]; [[permitted]].",
+      "# Not [[contraband]]; not subject to [[forfeiture]].",
+      "===Noun===",
+      "# One who is [[#Adjective|innocent]], especially a [[young]] [[child]].",
+      "# {{lb|en|obsolete}} A harmless simple-minded person; an [[idiot]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 748,
+    "word": "sincere",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{ety|en|:bor|frm:sincere}}",
+      "From {{bor|en|frm|sincere}}, from {{der|en|la|sincerus||genuine}}, from {{der|en|ine-pro|*sem-||together}} (whence {{m+|en|sam#Adverb|sam}}) + {{m|ine-pro|*ḱer-||grow|id=grow}} (whence {{m+|la|Ceres}}, the goddess of harvest, {{glossary|etymon}} of {{m|en|cereal}}). Not from {{m|la|sine||without}} + {{m|la|cera||wax}}, which is a {{glossary|folk etymology}}; see {{w|Sincerity#Controversy|Wikipedia page}}.",
+      "===Adjective===",
+      "# [[genuine|Genuine]], [[honest]], and [[free]] from [[pretense]] or [[deceit]]; [[heartfelt]].",
+      "# Meant [[truly]] or earnestly.",
+      "# {{lb|en|archaic}} [[clean|Clean]]; [[pure]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 749,
+    "word": "modest",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{uder|en|frm|modeste}}, from {{uder|en|la|modestus}}.",
+      "===Adjective===",
+      "# Not [[bragging]] or [[boasting]] about oneself or one's achievements; [[unpretentious]], [[humble]].",
+      "# Small, [[moderate]] in size.",
+      "# Pure and delicate from a sense of [[propriety]].",
+      "# {{lb|en|especially of behavior or clothing}} [[intend|Intending]] to [[avoid]] the [[encourage|encouraging]] of [[sexual]] [[attraction]] in others."
+    ],
+    "error": null
+  },
+  {
+    "id": 750,
+    "word": "stupid",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:der|frm:stupide<ety:der<la:stupidus>>|tree=1}}",
+      "From {{der|en|frm|stupide}}, from {{der|en|la|stupidus||struck senseless, amazed}}, from {{m|la|stupeō||be amazed or confounded, be struck senseless}}, from {{der|en|ine-pro|*(s)tup-}}, {{m|ine-pro|*(s)tewp-||to push, stick}}, from {{der|en|ine-pro|*(s)tew-||to push, hit}}. Cognate with {{cog|goh|stubarōn||to be astonished, be stunned, be blocked}}. Related also to {{cog|ang|stoppian||to block, stop}}. More at [[stop]].",
+      "===Adjective===",
+      "# Without [[intelligence]].",
+      "## {{q|of animates}} [[lack|Lack]]ing in [[intelligence]].",
+      "## Exhibiting the quality of having been done by someone [[lack]]ing in [[intelligence]].",
+      "## {{cap|unpleasant}}; [[annoying]] to the speaker. {{n-g|This sense can be used alongside obscene words.}}",
+      "## {{lb|en|euphemistic|by association}}   {{n-g|Usually replaces an obscene or profane word, and thus is audibly stressed as such}}.",
+      "# To the point of [[stupor]].",
+      "## {{lb|en|archaic}} Characterized by or in a state of [[stupor]]; [[paralysed]].",
+      "## {{lb|en|archaic}} Lacking [[sensation]]; [[inanimate]]; destitute of [[consciousness]]; [[insensate]].",
+      "## [[dull|Dull]]ed in [[feeling]] or [[sensation]]; [[torpid]].",
+      "# {{lb|en|slang}} [[amazing|Amazing]].",
+      "# {{lb|en|slang|of a sum}} [[large|Large]], [[exorbitant]].",
+      "===Adverb===",
+      "# {{lb|en|slang}} [[extremely|Extremely]].",
+      "===Noun===",
+      "# A [[stupid#Adjective|stupid]] [[person]]; a [[fool#Noun|fool]].",
+      "# {{lb|en|colloquial|uncountable}} The [[condition#Noun|condition]] or [[state#Noun|state]] of being stupid; [[stupidity]], [[stupidness]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 751,
+    "word": "indifferent",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:uder|fro:indifferent<ety:uder<la:indifferēns>>|tree=1}}",
+      "From {{uder|en|fro|indifferent}}, from {{uder|en|la|indifferens}}. {{surf|en|in-|different}}.",
+      "===Adjective===",
+      "# {{senseid|en|unconcerned or uninterested}} [[ambivalent|Ambivalent]]; [[unconcerned]]; [[uninterested]], [[apathetic]].",
+      "# {{senseid|en|reflecting unconcern}} [[indicate|Indicating]] or [[reflect]]ing a lack of concern or care.",
+      "# {{senseid|en|mediocre}} {{U|mediocre}} (''usually used negatively in modern usage'').",
+      "# {{senseid|en|having no preference}} Having no [[preference]].",
+      "# {{senseid|en|disinterested}} {{lb|en|dated}} {{U|unbiased}}, [[impartial]], [[judge|judging]] [[fairly]].",
+      "# {{senseid|en|unimportant}} Not making a difference; without significance or importance.",
+      "# {{senseid|en|mechanics}} {{lb|en|mechanics}} Being in the state of [[neutral]] [[equilibrium]].",
+      "# {{senseid|en|matching}} {{lb|en|obsolete}} Not [[different]]; [[matching]].",
+      "===Noun===",
+      "# A person who is indifferent or [[apathetic]].",
+      "===Adverb===",
+      "# {{lb|en|obsolete}} To some extent, in some degree (intermediate between ''very'' and ''not at all''); [[moderately]], [[tolerably]], [[fairly]].",
+      "# {{lb|en|obsolete}} Without [[distinction]] or [[preference]] for some over others."
+    ],
+    "error": null
+  },
+  {
+    "id": 752,
+    "word": "punctual",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{bor+|en|la-med|pūnctuālis||relating to a point}},<ref>{{R:OED Online|punctual|''adj.'' and ''n.''|noformat=1|154619}}</ref> from {{der|en|la-lat|pūnctus||point}} + {{m|la|-ālis|pos=adjective suffix}}.",
+      "===Adjective===",
+      "# [[prompt|Prompt]]; [[on time]].",
+      "## Of an event, happening at the [[appointed]] [[time]].",
+      "## Of a person, acting at the [[appointed]] time.",
+      "# {{lb|en|chiefly|mathematics}} Existing as a [[point]] or series of points.",
+      "# {{lb|en|linguistics}} Expressing a [[momentary]] [[action]] that has no [[duration]].",
+      "# {{lb|en|nonstandard|[[Euro-English]]}} Periodic; occasional.",
+      "# {{lb|en|dated}} Observing trivial points; [[punctilious]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 753,
+    "word": "coward",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|coward}}, from {{der|en|fro|coart}}, {{m|fro|cuard}} ( > {{cog|fr|couard}}), from {{m|nrm|coue|t=tail}}, ''coe'' + {{m|fro|-ard|pos=pejorative agent noun suffix}}; {{m|nrm|coue}}, ''coe'' is in turn from {{der|en|la|cauda}}. ",
+      "The reference seems to be to an animal \"[[turning tail]]\", or having its tail between its legs, especially a dog. Compare the expression {{m|en|tail between one's legs}}. Displaced native {{ncog|ang|earg}} (surviving in northern dialect {{noncog|en|argh}}).",
+      "Unrelated to {{m|en|cower}}, which is of Germanic origin.",
+      "===Noun===",
+      "# {{senseid|en|Q104605901}} A person who lacks [[courage]].",
+      "===Adjective===",
+      "# [[cowardly|Cowardly]].",
+      "# {{lb|en|heraldry|of a [[lion]]}} Borne in the [[escutcheon]] with his tail doubled between his legs.",
+      "===Verb===",
+      "# {{lb|en|transitive|obsolete}} To [[intimidate]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 754,
+    "word": "precise",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:der|frm:précis<ety:der<la:praecīsus>>|tree=1}}",
+      "From {{der|en|frm|précis}}, from {{der|en|la|praecīsus}}, perfect passive participle of {{m|la|[[praecido|praecīdere]]}}, from {{affix|la|prae-|[[caedo|caedere]]|t1=before, in front|t2=cut; strike|nocat=1}}, cognate with {{m|en|hit}}. Related to {{m|en|incise}}. {{doublet|en|précis}}.",
+      "===Adjective===",
+      "# {{lb|en|broadly}} Both [[exact]] and [[accurate]].",
+      "# {{lb|en|sciences|engineering|of data points|strictly}} [[consistent|Consistent]], [[cluster]]ed close together, [[agree]]ing with each other {{q|this does ''not'' mean that they cluster near the [[true]], [[correct]], or [[accurate]] value}}.",
+      "# [[adhere|Adhering]] too much to rules; [[prim]] or [[punctilious]].",
+      "===Verb===",
+      "# {{lb|en|nonstandard|European Union|_|documents|transitive}} To make or render precise; to [[specify]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 755,
+    "word": "accurate",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{ety|en|:bor|la:accūrātus|tree=1|text=++|etydate=1610}} Compare {{cog|en|cure}}.",
+      "===Adjective===",
+      "# Telling the truth or giving a true result; [[exact]]; not defective or faulty. {{defdate|1650}}",
+      "# [[deviate|Deviating]] only [[slightly]] or within acceptable limits.",
+      "# [[on course|On course]] to [[hit]], or [[successful]] in hitting, a [[target]]; well-aimed.",
+      "# [[capable|Capable]] of [[consistently]] hitting a [[target]], especially using some [[weapon]] or [[tool]].",
+      "# {{lb|en|obsolete}} [[precisely|Precisely]] fixed; [[executed]] with care; careful. {{defdate|1610}}"
+    ],
+    "error": null
+  },
+  {
+    "id": 756,
+    "word": "proper",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:inh|enm:propre<ety:bor<xno:propre>>|tree=1}}",
+      "From {{inh|en|enm|propre}}, from {{der|en|xno|proper}}, {{m|fro|propre}}, {{der|en|fro|propre}} (French: {{m|fr|propre}}), from {{der|en|la|proprius}}.",
+      "===Adjective===",
+      "# Suitable.",
+      "## [[suit|Suited]] or [[acceptable]] to the [[purpose]] or [[circumstances]]; [[fit]], [[suitable]]. {{defdate|13th c.}}",
+      "## Following the [[established]] [[standard]]s of [[behavior]] or [[manners]]; [[correct]] or [[decorous]]. {{defdate|18th c.}}",
+      "## {{lb|en|topology|of a [[function]]}} Such that the [[preimage]] of every [[compact]] set is compact.",
+      "## {{lb|en|topology|of a [[function]]}} [[continuous|Continuous]], [[map]]ping [[closed]] sets to closed sets, and such that the [[preimage]] of every point is [[compact]].",
+      "## {{lb|en|algebraic geometry|of a [[morphism]] of [[schemes]]}} [[separated|Separated]], of [[finite type]], and [[universally closed]].",
+      "## {{lb|en|algebraic geometry|of a [[variety]] over a field <math>k</math>}} Such that unique morphism from the variety to <math>k</math> is proper (as above).",
+      "## {{lb|en|analysis|of a [[metric space]]}} Such that every [[closed ball]] is [[compact]].",
+      "# Possessed, related.",
+      "## {{lb|en|grammar}} Used to [[designate]] a [[particular]] person, place, or thing. [[proper noun|Proper nouns]] are usually written with an [[initial]] [[capital]] letter. {{defdate|14th c.}}",
+      "## Pertaining exclusively to a specific thing or person; [[particular]]. {{defdate|14th c.}}",
+      "## {{lb|en|usually|_|postpositive}} In the strict sense; within the strict definition or core (of a specified place, taxonomic order, idea, etc).",
+      "## [[belong|Belonging]] to oneself or itself; [[own]]. {{defdate|14th c.}}",
+      "## {{lb|en|heraldry}} Portrayed in natural or usual [[coloration]], as opposed to conventional tinctures. {{defdate|16th c.}}",
+      "## {{lb|en|mathematics}} Being strictly [[part]] of some other thing (not necessarily explicitly mentioned, but of definitional importance), and not being the thing itself. {{defdate|20th c.}}",
+      "## {{lb|en|mathematics|physics}} [[eigen-|Eigen-]]; designating a function or value which is an [[eigenfunction]] or [[eigenvalue]]. {{defdate|20th c.}}",
+      "# Accurate, strictly applied.",
+      "## Excellent, of high quality; such as the specific person or thing should ideally be. (Now often merged with later senses.) {{defdate|14th c.}}",
+      "## {{lb|en|now|regional}} [[attractive|Attractive]], [[elegant]]. {{defdate|14th c.}}",
+      "## {{lb|en|often|_|postpositive}} In the very [[strict]]est [[sense]] of the word. {{defdate|14th c.}}",
+      "## (''of a [[city]] or [[town]]'') Including only the core areas while excluding surrounding [[suburb]]s.",
+      "## {{lb|en|now|colloquial}} [[utter|Utter]], [[complete]]. {{defdate|15th c.}}",
+      "## {{lb|en|set theory|of a [[class]]}} Not being a [[set]].",
+      "===Adverb===",
+      "# {{lb|en|UK|Irish|colloquial}} Properly; thoroughly; completely.",
+      "# {{lb|en|nonstandard|colloquial}} [[properly | Properly]].",
+      "===Noun===",
+      "# {{lb|en|obsolete}} Something set apart for a special use.",
+      "# {{lb|en|Christianity}} A part of the Christian [[liturgy]] that varies according to the date."
+    ],
+    "error": null
+  },
+  {
+    "id": 757,
+    "word": "tidy",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|tidy}}, {{m|enm|tydy}}, {{m|enm|tidi||timely, seasonal, opportune}}, from {{suf|en|tide|t1=time|-y|id2=adjectival}}. Cognate with {{cog|stq|tiedig|t=timely, early}}, {{cog|nl|tijdig|t=timely}}, {{cog|nds-de|tiedig|t=timely}}, {{cog|de|zeitig|t=seasonal, timely}}, {{cog|da|tidig|t=timely}}, {{cog|sv|tidig|t=timely}}.",
+      "===Adjective===",
+      "# Arranged [[neatly]] and in [[order]].",
+      "# Not messy; [[neat]] and [[controlled]].",
+      "# {{lb|en|colloquial}} [[satisfactory|Satisfactory]]; [[comfortable]].",
+      "# {{lb|en|colloquial}} [[generous|Generous]], [[considerable]].",
+      "# {{lb|en|obsolete}} In good [[time]]; at the right [[time]]; [[timely]]; [[seasonable]]; [[opportune]]; [[favourable]]; [[fit]]; [[suitable]].",
+      "# {{lb|en|obsolete}} [[brave|Brave]]; [[smart]]; [[skillful]]; [[fine]]; [[good]].",
+      "# [[appropriate|Appropriate]] or suitable as regards [[occasion]], [[circumstances]], [[arrangement]], or [[order]].",
+      "# {{lb|en|data science|of data in a dataset}} [[normalize|Normalize]]d in a certain way that optimizes for [[data analysis]].",
+      "===Verb===",
+      "# To make tidy; to [[neaten]].",
+      "===Noun===",
+      "# {{lb|en|now|_|chiefly|_|in combination with a modifier}} A [[container]] or other [[device]] for storing or organizing [[loose]] [[item]]s in a tidy fashion.",
+      "# A cover, often of [[tatting]], drawn work, or other [[ornamental]] work, for the back of a [[chair]], the arms of a [[sofa]], etc.",
+      "# {{lb|en|dated}} A child's [[pinafore]].",
+      "# The [[wren]].",
+      "===Interjection===",
+      "# {{lb|en|Wales}} Expression of agreement or positive acknowledgement, usually in reply to a question; [[great]], [[fine]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 758,
+    "word": "efficient",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "1398, “making,” from {{der|en|fro|-}}, from {{der|en|la|efficientem}}, nominative {{m|la|efficiēns}}, participle of {{m|la|efficere|t=work out, accomplish}} (see {{m|en|effect}}). Meaning “productive, skilled” is from 1787. ''[[efficiency|Efficiency]] apartment'' is first recorded [[wikipedia:1930|1930]], [[American English]]. <ref>{{R:Etymonline}}</ref>",
+      "===Adjective===",
+      "# Making good, [[thorough]], or careful use of [[resources]]; not [[consuming]] extra. Especially, making good use of [[time]] or [[energy]].",
+      "# Expressing the [[proportion]] of [[consumed]] [[energy]] that was successfully used in a process; the ratio of useful output to total input.",
+      "# Causing effects, producing results; bringing into being; initiating [[change]] (rare except in philosophical and legal expression ''[[efficient cause]]'' = [[causative]] [[factor]] or [[agent]]).",
+      "# {{lb|en|proscribed|old use}} [[effective]], [[efficacious]]",
+      "===Noun===",
+      "# {{lb|en|obsolete}} A [[cause]]; something that causes an effect."
+    ],
+    "error": null
+  },
+  {
+    "id": 759,
+    "word": "reasonable",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|resonable}}, from {{der|en|fro|resnable}}, from {{der|en|la-cla|ratiōnābilis}}, from {{m|la|ratiō}}. {{surf|en|reason|-able}}. {{doublet|en|rationable}}.",
+      "===Adjective===",
+      "# {{lb|en|now|rare}} Having the faculty of reason; [[rational]], [[reasoning]].",
+      "# [[just|Just]]; [[fair]]; [[agreeable]] to reason.",
+      "# Not excessive or immoderate; within due limits; [[proper]].",
+      "# Not [[expensive]]; fairly priced.",
+      "# [[satisfactory|Satisfactory]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 760,
+    "word": "significant",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{der|en|la|significans}}, present participle of {{m|la|significare}}, from {{m|la|signum||sign}} + {{m|la|ficare||do, make}}, variant of {{m|la|facere}}.",
+      "===Adjective===",
+      "# [[signify|Signifying]] something; carrying [[meaning]].",
+      "# Having a [[noticeable]] or [[major]] effect.",
+      "# Reasonably [[large]] in number or amount.",
+      "# Having a [[covert]] or [[hidden]] meaning.",
+      "# {{lb|en|statistics}} Having a low probability of occurring by chance (for example, having high [[correlation]] and thus likely to be [[related]]).",
+      "# {{lb|en|mathematics}} Of a digit or figure, ''see'' '''[[significant figure]]'''.",
+      "===Noun===",
+      "# That which has [[significance]]; a [[sign]]; a [[token]]; a [[symbol]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 761,
+    "word": "precious",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{inh+|en|enm|precious}}, {{lg|loanword|borrowed}} from {{der|en|fro|precios|t=valuable, costly, precious, beloved, also affected, finical}}, from {{der|en|la|pretiōsus|t=of great value, costly, dear, precious}}, from {{m|la|pretium|t=value, price}}; see {{m|en|price}}.",
+      "===Adjective===",
+      "# Of high [[value]] or [[worth]].",
+      "# Regarded with [[love]] or [[tenderness]].",
+      "# {{lb|en|pejorative|antiphrastic}} Treated with too much [[reverence]].",
+      "# {{lb|en|writing|ironic}} Excessively complicated.",
+      "# {{lb|en|informal|followed by '''''[[about#Preposition|about]]'''''}} Extremely [[protective#Adjective|protective]] or [[strict#Adjective|strict]] (about something).",
+      "# {{lb|en|informal|pejorative}} {{cap|blasted}}; [[damned]].",
+      "# {{lb|en|pejorative}} Contrived to be cute or charming.",
+      "# {{lb|en|colloquial}} [[thorough|Thorough]]; [[utter]].",
+      "===Noun===",
+      "# Someone (or something) who is [[loved]]; a [[darling]].",
+      "===Adverb===",
+      "# [[very|Very]]; {{non-gloss|an [[intensifier]].}}"
+    ],
+    "error": null
+  },
+  {
+    "id": 762,
+    "word": "essential",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:bor|la-lat:essentiālis}}",
+      "From {{bor|en|la-lat|essentiālis}}, from {{der|en|la|essentia||being, essence}}.",
+      "===Adjective===",
+      "# [[necessary|Necessary]].",
+      "# Very [[important]]; of high [[importance]].",
+      "# {{lb|en|biology}} [[necessary|Necessary]] for survival but not [[synthesize]]d by the organism, thus needing to be ingested.",
+      "# Being in the [[basic]] form; showing its [[essence]].",
+      "# Really existing; [[existent]].",
+      "# {{lb|en|geometry}} Such that each [[complementary region]] is [[irreducible]], the [[boundary]] of each complementary region is [[incompressible]] by [[disk]]s and [[monogon]]s in the complementary region, and no [[leaf]] is a [[sphere]] or a [[torus]] [[bound]]ing a [[solid torus]] in the [[manifold]].",
+      "# {{lb|en|medicine}} [[idiopathic|Idiopathic]].",
+      "# Having the nature of [[essence]]; not [[physical]].",
+      "===Noun===",
+      "# A [[necessary]] [[ingredient]].",
+      "# A [[fundamental]] ingredient."
+    ],
+    "error": null
+  },
+  {
+    "id": 763,
+    "word": "fundamental",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:inh|enm:fundamental|tree=1}}",
+      "From {{inh|en|enm|foundamental,fundamental}}, from {{der|en|la-lat|fundāmentālis}}, from {{der|en|la|fundāmentum||foundation}}, from {{m|la|fundō||to lay the foundation (of something), to found}}, from {{m|la|fundus||bottom}}, from {{der|en|ine-pro|*bʰudʰmḗn}}.<ref>{{R:OED Online|pos=''adj.'' and ''n.''|noformat=1|id=6863414421}}</ref> {{surf|en|fundament|-al<id:adjectival>}}.",
+      "===Noun===",
+      "# {{senseid|en|basic principle}}{{lb|en|generic, singular}} A basic truth, elementary concept, principle, rule, or law. An individual fundamental will often serve as a building block used to form a complex idea.",
+      "# {{senseid|en|foundational ideas}}{{lb|en|generic, plural}} A collection of essential component ideas that are often grouped together to serve as the foundational basis of a complex idea.",
+      "# {{lb|en|physics}} The lowest [[frequency]] of a [[periodic]] [[waveform]].",
+      "# {{lb|en|music}} The lowest [[partial]] of a [[complex]] [[tone]].",
+      "===Adjective===",
+      "# Related to a foundation, base, or basis; serving as a foundation.",
+      "# [[essential|Essential]]; extremely important."
+    ],
+    "error": null
+  },
+  {
+    "id": 764,
+    "word": "outweigh",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{ety|en|:af|out-|weigh|text=+|tree=1}}",
+      "===Verb===",
+      "# {{lb|en|transitive}} To [[exceed]] in [[weight]] or [[mass]].",
+      "# {{lb|en|transitive}} To [[exceed]] in [[importance]] or [[value]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 765,
+    "word": "critical",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{ety|en|:af|la:criticus|-al<id:adjectival>|text=+|tree=1}}",
+      "===Adjective===",
+      "# Inclined to [[find fault]] or [[criticize]].",
+      "# Pertaining to, or indicating, a [[crisis]] or [[turning point]].",
+      "# Extremely [[important]].",
+      "# Relating to [[criticism]] or [[careful]] [[analysis]], such as [[literary]] or [[film]] criticism.",
+      "## {{lb|en|textual criticism}} [[employing|Employing]] or [[relate]]d to [[textual criticism]], particularly through a [[stemmatological]] [[comparison]] of all [[extant]] texts and [[reconstruction]] of the [[original]].",
+      "# {{lb|en|medicine}} Of a [[patient]] [[condition]] involving [[unstable]] [[vital signs]] and a [[prognosis]] that predicts the condition could worsen; or, a patient condition that requires urgent treatment in an [[intensive care]] or critical care medical facility.",
+      "# {{lb|en|medicine|by extension}} In such a condition.",
+      "# Likely to go [[out of control]] if disturbed, that is, opposite of [[stable]].",
+      "# {{lb|en|physics}} Of the point (in [[temperature]], [[reagent]] concentration etc.) where a [[nuclear reaction|nuclear]] or [[chemical reaction]] becomes [[self-sustaining]].",
+      "# {{lb|en|physics}} Of a temperature that is equal to the temperature of the [[critical point]] of a substance, i.e. the temperature above which the substance cannot be [[liquefy|liquefied]].",
+      "# {{lb|en|botany}} Needing great [[discrimination]] to be correctly [[classify|classified]]; easily confused.",
+      "===Noun===",
+      "# A critical [[value]], [[factor]], etc.",
+      "# [[critical hit]]",
+      "# In [[breakdancing]], a kind of [[airflare]] [[move]] in which the dancer [[hop]]s from one hand to the other."
+    ],
+    "error": null
+  }
+]

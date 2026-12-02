@@ -1,0 +1,421 @@
+[
+  {
+    "id": 666,
+    "word": "advent",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:bor|la:adventus}}",
+      "Borrowed from {{bor|en|la|adventus||arrival, approach}}.",
+      "===Noun===",
+      "# [[arrival|Arrival]]; [[onset]]; a time when something first comes or appears; the time when it is [[approach]]ing.",
+      "===Verb===",
+      "# To [[arrive]] or [[begin]], especially at the first [[coming]] or [[appearance]] of something."
+    ],
+    "error": null
+  },
+  {
+    "id": 667,
+    "word": "maintain",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|mayntenen}}, from {{der|en|fro|maintenir}}, from {{der|en|la-lat|manuteneo|manūteneō, manūtenēre|I support}}, from {{der|en|la|manū||with/in/by the hand|pos=ablative of {{m|la|manus}}}} + {{m|la|teneo|tenēre|to hold}}.",
+      "===Verb===",
+      "# To [[keep up]]; to [[preserve]]; to [[uphold]] (a state, condition etc.). {{defdate|from 14th c.}}",
+      "# To [[declare]] or [[affirm]] (a clause) to be true; to [[assert]]. {{defdate|from 15th c.}}",
+      "# To keep in good [[condition]] and [[working order]].",
+      "# {{lb|en|obsolete|transitive}} To [[support]] (someone), to back up or assist (someone) in an action. {{defdate|14th|19th c.}}",
+      "# {{lb|en|AAVE|slang|intransitive}} To keep [[composed]]; to [[keep one's head]] up; to stay confident, strong, self-assured; to avoid being a victim; to keep oneself from [[fall apart|falling apart]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 668,
+    "word": "last",
+    "revision": null,
+    "english": [
+      "===Etymology 1===",
+      "{{etymon|en|id=final|:inh|enm:laste<id:finally>}}",
+      "From {{inh|en|enm|laste}}, {{m|enm|latst}}, syncopated variant of {{m|enm|latest}}, both ultimately from {{inh|en|ang|latost}}. {{dbt|en|latest}}.",
+      "====Adjective====",
+      "# [[final|Final]], [[ultimate]], coming after all others of its kind.",
+      "# Most [[recent]], [[latest]], last so far.",
+      "# Farthest of all from a given [[quality]], [[character]], or [[condition]]; most [[unlikely]], or least [[preferable]].",
+      "# Being the only one remaining of its class.",
+      "# Supreme; highest in degree; utmost.",
+      "# Lowest in rank or degree.",
+      "====Determiner====",
+      "# The (one) immediately before the present.",
+      "# {{lb|en|of days of the week or months of the year}} Closest in the [[past]], or closest but one if the closest was very recent; of days, sometimes thought to specifically refer to the instance closest to seven days (one week) ago, or the most recent instance ''before'' seven days (one week) ago.",
+      "====Adverb====",
+      "# Most recently.",
+      "# {{lb|en|sequence}} after everything else; finally",
+      "===Etymology 2===",
+      "{{etymon|en|id=endure|:inh|enm:lasten<ety:inh<ang:lǣstan>>}}",
+      "From {{der|en|enm|lasten}}, from {{der|en|ang|lǣstan}}, from {{der|en|gmw-pro|*laistijan}}, from {{der|en|gem-pro|*laistijaną}}. Cognate with {{cog|de|leisten||yield}}.",
+      "====Verb====",
+      "# {{lb|en|intransitive}} To [[endure]], [[continue]] over time.",
+      "# {{lb|en|intransitive}} To hold out, continue undefeated or entire.",
+      "# {{lb|en|intransitive|slang|of a man}} To purposefully refrain from [[orgasm]]",
+      "# {{lb|en|transitive|obsolete}} To [[perform]], [[carry out]].",
+      "===Etymology 3===",
+      "{{etymon|en|id=shoemaking|:inh|enm:lest<ety:inh<ang:lǣste>>}}",
+      "{{etymid|en|tool}}",
+      "[[File:PikiWiki Israel 13497 shoe trees.JPG|thumb|A [[pair#Noun|pair]] of [[wooden]] lasts.]]",
+      "The {{lg|noun}} is derived from {{inh|en|enm|lest}}, {{m|enm|leste|t=shoemaker’s model shaped like a foot, last}},<ref>{{R:MED Online|entry=lē̆st(e|pos=n|id=MED25243}}</ref> from {{inh|en|ang|lǣste|t=shoemaker‘s last}},<ref>{{R:Anglo-Saxon Dictionary|entry=lǽste|page=612|column=2}}</ref> from {{inh|en|gem-pro|*laistiz}}, from {{m|gem-pro|*laisǭ|t=track, trail}}, from {{inh|en|ine-pro|*leys-eh₂-}}, from {{m|ine-pro|*leys-|t=to trace; to track}}.<ref>Compare {{R:OED Online|pos=''n.''{{sup|1}}|noformat=1|id=3684283843|date=December 2024|nodot=1}}; {{R:Lexico|alt=last{{sup|3}}|pos=n|url=https://web.archive.org/web/20220702181246/https://www.lexico.com/definition/last}}</ref> {{doublet|en|learn|lore}}.",
+      "The {{lg|verb}} is derived from the noun.<ref>{{R:OED Online|pos=''v.''{{sup|4}}|noformat=1|id=4539974132|date=June 2025}}</ref>",
+      "{{col-top|2|cognates}}",
+      "* {{cog|nl|leest}}",
+      "* {{cog|de|Leisten}}",
+      "* {{cog|gem-pro|*laistaz|t=footprint}}",
+      "* {{cog|sv|läst}}",
+      "{{col-bottom}}",
+      "====Noun====",
+      "# {{senseid|en|tool}}{{lb|en|shoemaking}} A [[tool#Noun|tool]] in the [[form#Noun|form]] of a [[foot#Noun|foot]] on which an [[item#Noun|item]] of [[footwear]] (such as a [[boot#Noun|boot]] or [[shoe#Noun|shoe]]) is [[place#Verb|placed]] for [[shape#Verb|shaping]] while it is being [[manufacture#Verb|manufactured]] or [[repair#Verb|repaired]].",
+      "====Verb====",
+      "# {{lb|en|transitive|shoemaking}} To [[shape#Verb|shape]] (an [[item#Noun|item]] of [[footwear]] such as a [[boot#Noun|boot]] or [[shoe#Noun|shoe]]) during its [[manufacture#Noun|manufacture]] or [[repair#Noun|repair]] while it is [[place#Verb|placed]] on a [[last#Noun|last]] ({{sno|en|tool}}).",
+      "===Etymology 4===",
+      "{{etymon|en|id=burden|:inh|enm:last<ety:inh<ang:hlæst>>}}",
+      "From {{der|en|enm|last}}, from {{der|en|ang|hlæst||burden, load, freight}}, from {{der|en|gem-pro|*hlastuz||burden, load, freight}}, from {{der|en|ine-pro|*kleh₂-||to put, lay out}}. Cognate with {{cog|fy|lêst}}, {{cog|nl|last}}, {{cog|de|Last}}, {{cog|sv|last}}, {{cog|is|lest}}.",
+      "====Noun====",
+      "# {{lb|en|obsolete}} A [[burden]]; [[load]]; a [[cargo]]; [[freight]].",
+      "# {{lb|en|obsolete}} A measure of weight or quantity, varying in designation depending on the goods concerned.",
+      "# {{lb|en|obsolete}} An old English (and Dutch) measure of the carrying capacity of a ship, equal to two tons.",
+      "# A load of some [[commodity]] with reference to its weight and commercial value."
+    ],
+    "error": null
+  },
+  {
+    "id": 669,
+    "word": "persist",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{bor|en|frm|persister}} (Modern French {{m|fr|persister}}), from {{der|en|la|persistō|persistere}}, from {{m|la|per-}} + {{m|la|sistō|sistere|to stand}}.",
+      "===Verb===",
+      "# {{lb|en|intransitive}} To go on stubbornly or resolutely.",
+      "# {{lb|en|intransitive}} To repeat an utterance.",
+      "# {{lb|en|intransitive}} To [[continue]] to [[exist]].",
+      "# {{lb|en|intransitive|copulative|obsolete}} To [[continue]] to be; to [[remain]].",
+      "# {{lb|en|computing|transitive}} To cause to persist; make permanent."
+    ],
+    "error": null
+  },
+  {
+    "id": 670,
+    "word": "examine",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|examinen}}, {{m|enm|examenen}}, from {{der|en|fro|examiner}}, from {{der|en|la|examino|exāmināre}}.",
+      "===Verb===",
+      "# {{lb|en|transitive}} To [[observe]] [[careful]]ly or [[critical]]ly to learn about someone or something.",
+      "# {{lb|en|transitive}} To [[check]] the [[health]] or [[condition]] of something or someone.",
+      "# {{lb|en|transitive}} To [[determine]] the [[aptitude]], [[skill]]s or [[qualification]]s of someone by subjecting them to an [[examination]].",
+      "# {{lb|en|transitive}} To [[interrogate]].",
+      "===Noun===",
+      "# {{lb|en|informal}} An act of examining."
+    ],
+    "error": null
+  },
+  {
+    "id": 671,
+    "word": "gain",
+    "revision": null,
+    "english": [
+      "===Etymology 1===",
+      "From {{inh|en|enm|gayn|id=gain}}, {{m|enm|gain}}, {{m|enm|gein||profit, advantage}}, from {{der|en|non|gagn||benefit, advantage, use}}, from {{der|en|gem-pro|*gagną}}, {{m|gem-pro|*gaganą||gain, profit\", literally \"return}}, from {{der|en|gem-pro|*gagana||back, against, in return}}, a reduplication of {{der|en|gem-pro|*ga-||with, together}}, from {{der|en|ine-pro|*ḱóm||next to, at, with, along}}.",
+      "Cognate with {{cog|is|gagn||gain, advantage, use}}, {{cog|sv|gagn||benefit, profit}}, {{cog|da|gavn||gain, profit, success}}, {{cog|got|𐌲𐌰𐌲𐌴𐌹𐌲𐌰𐌽||to gain, profit}}, {{cog|non|gegn||ready}}, dialectal {{cog|sv|gen||useful, noteful}}, {{cog|la|cum||with}}; see {{l|en|gain-}}, {{l|en|again}}, {{l|en|against}}. Compare also {{cog|enm|gaynen}}, {{m|enm|geinen||to be of use, profit, avail}}, {{cog|is|-}} and {{cog|sv|gagna||to avail, help}}, {{cog|da|gavne||to benefit}}.",
+      "The Middle English word was reinforced by {{der|en|frm|gain||gain, profit, advancement, cultivation}}, from {{der|en|fro|gaaing}}, {{m|fro|gaaigne}}, {{m|fro|gaigne}}, a noun derivative of {{m|fro|gaaignier}}, {{m|fro|gaigner||to till, earn, win}}, from {{der|en|frk|*waiþanōn||to pasture, graze, hunt for food}}, ultimately from {{der|en|gem-pro|*waiþiz}}, {{m|gem-pro|*waiþō}}, {{m|gem-pro|*waiþijō||pasture, field, hunting ground}}; compare {{cog|goh|weidōn}}, {{m|goh|weidanōn||to hunt, forage for food}} (Modern {{cog|de|Weide||pasture}}), {{cog|non|veiða||to catch, hunt}}, {{cog|ang|wǣþan||to hunt, chase, pursue}}. Related to {{m|en|wide}}.",
+      "====Verb====",
+      "# {{lb|en|transitive}} To acquire [[possession]] of.",
+      "# {{lb|en|intransitive}} To have or receive advantage or profit; to acquire gain; to grow rich; to advance in interest, health, or happiness; to make progress.",
+      "# {{lb|en|transitive|dated}} To come off winner or victor in; to be successful in; to obtain by competition.",
+      "# {{lb|en|transitive}} To [[increase]].",
+      "# {{lb|en|intransitive|often with {{m|en|on}}}} To grow more likely to catch or overtake someone.",
+      "# {{lb|en|transitive}} To [[reach]].",
+      "# To draw into any interest or party; to win to one’s side; to conciliate.",
+      "# {{lb|en|intransitive}} To [[put on weight]].",
+      "# {{senseid|en|fast}} {{lb|en|dated|ambitransitive|of a timekeeping device}} To run fast, often by a specified amount. ",
+      "====Noun====",
+      "# The act of gaining; [[acquisition]].",
+      "# The thing or things gained.",
+      "# {{lb|en|electronics}} The factor by which a [[signal]] is multiplied.",
+      "===Etymology 2===",
+      "From dialectal English {{m|en|gen}}, {{m|en|gin}}, short for {{m|en|again}}, {{m|en|agen||against}}; also {{der|en|enm|gain}}, {{m|enm|gayn}}, {{m|enm|gein}}, {{m|enm|ȝæn||against}}, from {{der|en|ang|gēan}}, {{m|ang|geġn||against}}. More at {{l|en|against}}.",
+      "====Preposition====",
+      "# {{lb|en|obsolete}} [[against|Against]].",
+      "===Etymology 3===",
+      "From {{inh|en|enm|gayn|id=direct}}, {{m|enm|gein}}, {{m|enm|geyn||straight, direct, short, fit, good}}, from {{der|en|non|gegn||straight, direct, short, ready, serviceable, kindly}}, from {{m|non|gegn||pos=adverb|opposite, against}} (whence {{m|non|gagna||to go against, meet, suit, be meet}}); see above. Adverb from {{inh|en|enm|gayn}}, {{m|enm|gayne||fitly, quickly}}, from the adjective.",
+      "====Adjective====",
+      "# {{lb|en|obsolete|or|dialectal}} [[straight|Straight]], [[direct]]; [[near]]; [[short]].",
+      "# {{lb|en|obsolete|or|dialectal}} [[suitable|Suitable]]; [[convenient]]; [[ready]].",
+      "# {{lb|en|dialectal}} [[easy|Easy]]; [[tolerable]]; [[handy]], [[dexterous]].",
+      "# {{lb|en|dialectal}} [[honest|Honest]]; [[respectable]]; [[moderate]]; [[cheap]].",
+      "====Adverb====",
+      "# {{lb|en|obsolete|or|dialectal}} [[straightly|Straightly]]; [[quickly]]; by the nearest way or means.",
+      "# {{lb|en|dialectal}} [[suitably|Suitably]]; [[conveniently]]; [[dexterously]]; [[moderately]].",
+      "# {{lb|en|dialectal}} [[tolerably|Tolerably]]; [[fairly]].",
+      "===Etymology 4===",
+      "Compare {{cog|cy|gan||a mortise}}.",
+      "====Noun====",
+      "# {{lb|en|architecture}} A [[square]] or [[bevel]]led [[notch]] cut out of a [[girder]], [[bind]]ing [[joist]], or other [[timber]] which [[support]]s a [[floor]] [[beam]], so as to receive the end of the floor beam."
+    ],
+    "error": null
+  },
+  {
+    "id": 672,
+    "word": "obtain",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|obteinen}}, from {{der|en|xno|obtenir}}, {{m|fro|optiner}} et al., and {{der|en|frm|obtenir}}, from {{der|en|la|obtinēre||to gain, achieve, succeed, possess}}, from {{m|la|ob-}} + {{m|la|tenere|tenēre|to hold}}.",
+      "===Verb===",
+      "# {{lb|en|transitive}} To [[get hold of]]; to [[gain#Verb|gain]] [[possession]] of, to [[procure]]; to [[acquire]], in any way. {{defdate|from 15th c.}}",
+      "# {{lb|en|intransitive|obsolete}} To [[secure#Verb|secure]] (that) a specific [[objective]] or state of affairs be reached. {{defdate|15th–19th c.}}",
+      "# {{lb|en|intransitive|obsolete}} To [[prevail]], be [[victorious]]; to [[succeed]]. {{defdate|15th–19th c.}}",
+      "# {{lb|en|transitive|obsolete}} To [[hold#Verb|hold]]; to [[keep#Verb|keep]], [[possess]] or [[occupy]]. {{defdate|15th–18th c.}}",
+      "# {{lb|en|intransitive|especially|philosophy}} To [[exist]] or [[be the case]]; to [[hold true]], be [[in force]]. {{defdate|from 17th c.}}"
+    ],
+    "error": null
+  },
+  {
+    "id": 673,
+    "word": "acquire",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|acqueren}}, from {{der|en|fro|aquerre}}, from {{der|en|la|acquirō}}; {{m|la|ad-}} + {{m|la|quaerō|t=to seek for}}. See {{m|en|quest}}.",
+      "===Verb===",
+      "# {{lb|en|transitive}} To [[get]].",
+      "# {{lb|en|transitive}} To [[gain]], usually by one's own [[exertion]]s; to get as one's own.",
+      "# {{lb|en|medicine}} To become affected by an illness.",
+      "# {{lb|en|computing}} To sample signals and convert them into digital values.",
+      "# {{lb|en|North America|military}} To begin tracking a mobile target with a particular detector or sight, generally with the implication that an attack on the target thereby becomes possible."
+    ],
+    "error": null
+  },
+  {
+    "id": 674,
+    "word": "search",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{etymon|en|:inh|enm:serchen|tree=+}}",
+      "{{inh+|en|enm|serchen}}, borrowed from {{der|en|xno|sercher}}, {{der|en|fro|cerchier}}, from {{der|en|la-lat|circō,|,circāre|to circle; go around; search for}}, from {{m|la|circus}}. Unrelated to {{noncog|de|suchen}}, which is cognate with {{noncog|en|seek}}.",
+      "===Noun===",
+      "# An [[attempt]] to [[find]] something.",
+      "# The [[act]] of searching in general.",
+      "===Verb===",
+      "# {{lb|en|transitive}} To look in (a place) for something.",
+      "# {{lb|en|intransitive|followed by \"for\"}} To look [[thoroughly]].",
+      "# {{lb|en|transitive|now|rare}} To [[look for]], [[seek]].",
+      "# {{lb|en|transitive}} To put a phrase into a [[search engine | search engine,]] especially one besides [[Google | Google.]]",
+      "# {{lb|en|transitive|obsolete}} To [[probe]] or [[examine]] (a [[wound]]).",
+      "# {{lb|en|obsolete}} To examine; to try; to put to the test."
+    ],
+    "error": null
+  },
+  {
+    "id": 675,
+    "word": "logical",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{suffix|en|logic|al}}. Displaced native {{noncog|ang|flitcræftlīċ}}.",
+      "===Adjective===",
+      "# {{senseid|en|in accord with logic}} {{lb|en|not comparable}} In agreement with the [[principles]] of [[logic]].",
+      "# {{senseid|en|reasonable}} [[reasonable|Reasonable]].",
+      "# {{senseid|en|concerning logic}} {{lb|en|not comparable}} Of or pertaining to logic.",
+      "# {{lb|en|computing}} Relating to the conceptual model of a system rather than its physical expression"
+    ],
+    "error": null
+  },
+  {
+    "id": 676,
+    "word": "scholarship",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{ety|en|:af|scholar|-ship|text=+|tree=1}}",
+      "===Noun===",
+      "# A [[grant-in-aid]] to a [[student]].",
+      "# The [[character]] or [[quality|qualities]] of a [[scholar]].",
+      "# The [[activity]], [[method]]s or [[attainment]]s of a scholar.",
+      "# {{lb|en|uncountable}} The sum of [[knowledge]] accrued by scholars; the realm of refined learning.",
+      "# {{lb|en|Australia|dated}} The first year of [[high school]], often accompanied by exams that needed to be passed before advancement to the higher grades.",
+      "===Verb===",
+      "# {{lb|en|intransitive}} To attend an institution on a scholarship.",
+      "# {{lb|en|transitive}} To grant a scholarship to."
+    ],
+    "error": null
+  },
+  {
+    "id": 677,
+    "word": "instruction",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{ety|en|:inh|enm:instruccioun<ety:uder<fro:instruccion<ety:uder<la:īnstrūctiō>>>>|tree=1}}",
+      "From {{inh|en|enm|instruccioun}}, from {{der|en|fro|instruccion}}, from {{der|en|la|instructio}}; equivalent to {{suffix|en|instruct|ion}}.",
+      "===Noun===",
+      "# {{lb|en|uncountable}} The act of [[instruct]]ing, [[teach]]ing, or [[provide|providing]] with [[information]] or [[knowledge]].",
+      "# {{lb|en|countable}} An [[instance]] of the [[information]] or [[knowledge]] so furnished.",
+      "# {{lb|en|countable}} An [[order]] or [[command]].",
+      "# {{lb|en|in the plural}} A set of directions provided by a manufacturer for the users of a product or service.",
+      "# {{lb|en|law|in the plural}} The [[direction]]s given by a [[client]] to their [[lawyer]] in relation to a particular legal [[matter]], which govern the [[purpose]] and [[scope]] of their work.",
+      "# {{lb|en|computing}} A single operation of a [[processor]] defined by an [[instruction set]] architecture."
+    ],
+    "error": null
+  },
+  {
+    "id": 678,
+    "word": "determine",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|determinen}}, from {{der|en|fro|determiner}}, {{cog|fr|déterminer}}, from {{der|en|la|determino|determināre|t=to bound, limit, prescribe, fix, determine}}, from {{m|la|de}} + {{m|la|termino|termināre|t=to limit}}, from {{m|la|terminus|t=bound, limit, end}}.",
+      "===Verb===",
+      "# To [[set]] the [[boundary|boundaries]] or [[limit]]s of.",
+      "# To [[ascertain]] [[definitely]]; to [[figure out]], [[find out]], or [[conclude]] by analyzing, calculating, or investigating.",
+      "# To fix the form or character of; to [[shape]]; to [[prescribe]] imperatively; to [[regulate]]; to [[settle]].",
+      "# To fix the course of; to [[impel]] and [[direct#Verb|direct]]; with a remoter object preceded by ''to''.",
+      "# To bring to a conclusion, as a question or [[controversy]]; to settle authoritative or judicial sentence; to [[decide]].",
+      "# To [[resolve]] (to do something); to [[establish]] a fixed intention; to cause (something) to come to a conclusion or decision; to lead.",
+      "# {{lb|en|logic}} To [[define]] or [[limit]] by adding a [[differentia]].",
+      "# {{lb|en|transitive|or|intransitive|law|otherwise|obsolete}} To [[bring to an end]], [[finish]]; to [[come to an end]], [[stop]], [[end]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 679,
+    "word": "conclude",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|concluden}}, borrowed from {{der|en|la|conclūdō|conclūdere|t=to shut up, close, end}}.",
+      "===Verb===",
+      "# {{lb|en|intransitive}} To [[end]]; to [[come to an end]].",
+      "# {{lb|en|transitive}} To bring to an end; to close; to finish.",
+      "# {{lb|en|transitive}} To bring about as a result; to effect; to make.",
+      "# {{lb|en|transitive}} To come to a [[conclusion]], to a final [[decision]].",
+      "# {{lb|en|obsolete}} To make a final determination or judgment concerning; to judge; to decide.",
+      "# {{lb|en|often|passive}} To shut off; to restrain; to limit; to [[estop]]; to [[bar]].",
+      "# {{lb|en|obsolete}} To shut up; to [[enclose]].",
+      "# {{lb|en|obsolete}} To include; to comprehend; to shut up together; to embrace; to [[confine]].",
+      "# {{lb|en|logic}} to [[deduce]], to [[infer]] {{gloss|develop a causal relation}}"
+    ],
+    "error": null
+  },
+  {
+    "id": 680,
+    "word": "distinguish",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|distingwen}}, from {{der|en|fro|distinguer}}, from {{der|en|la|distinguo|distinguere|to separate, divide, distinguish, set off, adorn, literally mark off}}, from {{m|la|di-}}, {{m|la|dis-||apart}} + {{m|la|stinguo|stinguere}}, related to {{cog|en|stink}}. Compare {{m|en|extinguish}}.",
+      "===Verb===",
+      "# {{lb|en|transitive}} To [[recognize]] someone or something as [[different]] from others based on its characteristics.",
+      "# {{lb|en|transitive}} To [[see]] someone or something [[clearly]] or [[distinctly]].",
+      "# {{lb|en|transitive|reflexive}} To make [[noticeably]] different or [[better]] from others through [[accomplishment]]s.",
+      "# {{lb|en|transitive}} To [[confer]] an [[honor]] upon.",
+      "# {{lb|en|transitive|obsolete}} To make to differ."
+    ],
+    "error": null
+  },
+  {
+    "id": 681,
+    "word": "classify",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{uder|en|fr|classifier}}. {{surf|en|class|-ify}}.",
+      "===Verb===",
+      "# {{lb|en|transitive}} To [[identify]] by or [[divide]] into [[class]]es; to [[categorize]].",
+      "# {{lb|en|transitive|espionage|government}} To [[declare]] something a [[secret]], especially a [[government]] secret.",
+      "# {{lb|en|transitive}} To make [[classy]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 682,
+    "word": "estimate",
+    "revision": null,
+    "english": [
+      "===Etymology 1===",
+      "From {{inh|en|enm|estimat}}, {{bor+|enm|la|aestimātus||valuing, estimate|pos=only used in the ablative singular: ''\"aestimātū...\"'' (in valuing...)|nocap=1|nocat=1}}, from {{af|la|aestimō|-tus|id2=action noun|t2=action noun-forming suffix|nocat=1}}.",
+      "====Noun====",
+      "# A rough calculation or assessment of the value, size, or cost of something.",
+      "## {{lb|en|specifically|_|in|business|and|construction}} A [[document]] (or verbal notification) specifying how much a [[job]] is likely to cost.",
+      "# An upper limitation on some positive quantity.",
+      "===Etymology 2===",
+      "{{bor+|en|la|aestimātus}}, {{glossary|perfect}} {{glossary|passive}} {{glossary|participle}} of {{m|la|aestimō||to estimate}} (see {{af|en|-ate|nocat=1}}), older form {{m|la|aestumō||to value, rate, esteem}}; from {{der|en|itc-ola|*ais-temos||one who cuts copper}}, meaning one in the Roman Republic who mints money. Compare {{cog|enm|estymatt|t=reputed}} / {{m|enm|estimat}}. See also the {{glossary|doublet}} {{dbt|en|esteem|notext=1}}, as well as {{m|en|aim}}.",
+      "====Verb====",
+      "# To [[calculate]] roughly, often from [[imperfect]] [[data]].",
+      "# To judge and form an opinion of the value of, from imperfect data.",
+      "===Etymology 3===",
+      "From {{bor|en|la|aestimātus||estimated}}, see {{af|en|-ate|id1=adjective|pos1=adjective-forming suffix}} and [[#Etymology 2|Etymology 2]] for more. Originally used as the {{glossary|past participle}} of [[estimate]]; compare {{m|en|generate}} or {{m|en|communicate}}.",
+      "====Adjective====",
+      "# {{lb|en|obsolete|rare}} [[estimated]]"
+    ],
+    "error": null
+  },
+  {
+    "id": 683,
+    "word": "organize",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "{{ety|en|:inh|enm:organizen<ety:bor<frm:organiser<ety:lbor<la-med:organizō<alt:organizāre><id:organize>>>>>}}",
+      "From {{inh|en|enm|organizen}}, {{m|enm|organysen}}, partly from {{der|en|frm|organiser}} and partly from its etymon, {{der|en|la-med|organizō}},<ref>{{R:MED Online|entry=organīsen|pos=v|id=MED30879}}</ref><ref>{{R:OED Online|pos=v|id=1082798005}}</ref> from {{der|en|la|organum|t=organ}}. {{surf|en|organ|-ize}}.",
+      "===Verb===",
+      "# {{lb|en|transitive}} To {{l|en|arrange}} in [[working]] [[order]].",
+      "# {{lb|en|transitive}} To {{l|en|constitute}} in parts, each having a special function, act, office, or relation; to systematize.",
+      "# {{lb|en|transitive|chiefly used in the past participle}} To {{l|en|furnish}} with organs; to give an organic structure to; to endow with capacity for the functions of life",
+      "# {{lb|en|transitive|music}} To [[sing]] in parts.",
+      "# {{lb|en|transitive|intransitive}} To band together into a group or [[union]] that can bargain and act collectively; to [[unionize]]."
+    ],
+    "error": null
+  },
+  {
+    "id": 684,
+    "word": "recognize",
+    "revision": null,
+    "english": [
+      "===Etymology 1===",
+      "Borrowed from {{bor|en|frm|reconoistre}}, from {{der|en|fro|reconoistre}}, from {{der|en|la|recognosco|recognoscere}}, first attested in the 16th century. Displaced native {{cog|en|acknow|t=to recognize, perceive as}}, compare {{cog|de|erkennen}} and {{cog|sv|erkänna}}. Latin had rare {{m|la|recognizare||to try by jury}}.",
+      "====Verb====",
+      "# {{lb|en|transitive}} To match (something or someone which one currently perceives) to a memory of some previous encounter with the same person or thing.",
+      "# {{lb|en|transitive}} To [[acknowledge]] the existence or legality of; to treat as valid or worthy of consideration.",
+      "# {{lb|en|transitive|or with clause}} To acknowledge or [[consider]] (as being a certain thing or having a certain quality or property).",
+      "# {{lb|en|transitive}} To realize or discover the nature of something; [[apprehend]] quality in.",
+      "# {{lb|en|transitive}} To show formal appreciation of, as with an award, commendation etc.",
+      "# {{lb|en|obsolete}} To [[review]]; to examine again.",
+      "# {{lb|en|obsolete}} To [[reconnoiter]].",
+      "# {{lb|en|immunology}} To have the property to bind to specific antigens.",
+      "===Etymology 2===",
+      "{{ety|en|:af|re-|cognize|text=+|tree=1}}",
+      "====Verb====",
+      "# to [[cognize]] again"
+    ],
+    "error": null
+  },
+  {
+    "id": 685,
+    "word": "suppose",
+    "revision": null,
+    "english": [
+      "===Etymology===",
+      "From {{inh|en|enm|supposen}}, borrowed from {{der|en|fro|supposer}}, equivalent to prefix {{m|fro|sub-||under}} + {{m|fro|poser||to place}}; corresponding in meaning to {{der|en|la|supponere||to put under, to substitute, falsify, counterfeit}}, {{m|la|suppositum}}. See {{m|en|pose}}.",
+      "===Verb===",
+      "# {{lb|en|transitive|intransitive}} To [[take for granted]]; to [[conclude]], with less than absolute supporting data; to [[believe]].",
+      "# {{lb|en|transitive}} To [[theorize]] or [[hypothesize]].",
+      "# {{lb|en|transitive}} To imagine; to believe; to receive as true.",
+      "# {{lb|en|transitive|obsolete}} To [[reckon]] to be, to [[account]] or [[esteem]] as.",
+      "# {{lb|en|transitive}} To require to exist or to be true; to imply by the laws of thought or of nature.",
+      "# {{lb|en|transitive|obsolete}} To put by fraud in the place of another; to substitute fraudulently."
+    ],
+    "error": null
+  }
+]
