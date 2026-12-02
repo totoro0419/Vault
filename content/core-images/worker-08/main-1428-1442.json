@@ -1,0 +1,197 @@
+[
+  {
+    "section": "main",
+    "id": 1428,
+    "word": "duplicate",
+    "cores": [
+      "同じものをもう一つ作る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/du/duplicate.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/du.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1429,
+    "word": "assemble",
+    "cores": [
+      "ばらばらのものを集めて組み立てる"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/as/assemble.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/a/as.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1430,
+    "word": "mold",
+    "cores": [
+      "一定の形を与える型",
+      "湿った表面に生える菌",
+      "細かく崩れた土",
+      "頭頂部（古語）"
+    ],
+    "core_identifiers": [
+      "Latin modulus",
+      "Old Norse mygla",
+      "Old English molde",
+      "Old English molda"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/m/mo/mold.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/m/mo.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1431,
+    "word": "coin",
+    "cores": [
+      "型で形や価値を刻み出す"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/c/co/coin.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/c/co.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1432,
+    "word": "therapy",
+    "cores": [
+      "不調を癒すための働きかけ"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/th/therapy.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/t/th.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1433,
+    "word": "injection",
+    "cores": [
+      "別の場所や体系の中に送り込む"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/i/in/injection.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/i/in.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1434,
+    "word": "dose",
+    "cores": [
+      "一度に与えられる一定量",
+      "うとうとする（古綴り）"
+    ],
+    "core_identifiers": [
+      "Greek dosis",
+      "doze"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/do/dose.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/do.json",
+      "https://kaikki.org/dictionary/English/meaning/d/do/doze.html"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1435,
+    "word": "sanitation",
+    "cores": [
+      "衛生を保って健康を守る"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/sa/sanitation.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/sa.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1436,
+    "word": "germ",
+    "cores": [
+      "何かが生じ育つ小さな芽"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/g/ge/germ.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/g/ge.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1437,
+    "word": "tumor",
+    "cores": [
+      "異常に膨らんだ組織"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/t/tu/tumor.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/t/tu.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1438,
+    "word": "stroke",
+    "cores": [
+      "対象に働きかける一回の動き"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/s/st/stroke.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/s/st.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1439,
+    "word": "agony",
+    "cores": [
+      "限界に迫る激しい苦闘"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/a/ag/agony.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/a/ag.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1440,
+    "word": "plague",
+    "cores": [
+      "繰り返し襲い苦しめる災い"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/p/pl/plague.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/p/pl.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1441,
+    "word": "fatigue",
+    "cores": [
+      "負荷が重なり力が衰える"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/f/fa/fatigue.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/f/fa.json"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 1442,
+    "word": "diagnosis",
+    "cores": [
+      "特徴から正体を見極める"
+    ],
+    "sources": [
+      "https://kaikki.org/dictionary/English/meaning/d/di/diagnosis.html",
+      "https://raw.githubusercontent.com/mhollingshead/open-dictionary/main/api/d/di.json"
+    ]
+  }
+]
