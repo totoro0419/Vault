@@ -1,0 +1,111 @@
+[
+  {
+    "section": "main",
+    "id": 786,
+    "word": "vague",
+    "cores": [
+      "輪郭や方向がはっきり定まらない"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/vague#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 787,
+    "word": "weird",
+    "cores": [
+      "通常の理解を超えた不可思議さ"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/weird#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 788,
+    "word": "rough",
+    "cores": [
+      "滑らかに整っていない"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/rough#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 789,
+    "word": "severe",
+    "cores": [
+      "容赦がなく厳しい"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/severe#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 790,
+    "word": "passive",
+    "cores": [
+      "自ら働きかけず作用を受ける側にある"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/passive#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 791,
+    "word": "vain",
+    "cores": [
+      "見かけや努力に見合う実質がない"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/vain#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 792,
+    "word": "fake",
+    "cores": [
+      "本物らしく見せかける",
+      "ロープのひと巻き"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/fake#English"
+    ],
+    "core_disambiguation": [
+      "偽装系（語源不確実）",
+      "中英語 faken 系"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 793,
+    "word": "risky",
+    "cores": [
+      "望ましくない結果の可能性を伴う",
+      "きわどい表現"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/risky#English"
+    ],
+    "core_disambiguation": [
+      "risk + -y",
+      "risqué の異綴り・旧用法"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 794,
+    "word": "odd",
+    "cores": [
+      "対や規則的なまとまりから外れる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/odd#English"
+    ]
+  }
+]
