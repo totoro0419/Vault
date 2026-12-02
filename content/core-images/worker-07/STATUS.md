@@ -2,12 +2,11 @@
 
 - Source commit: `be0f28b31716e923ef520363b0715e49bda4873b`
 - Scope: main 1097–1397 (301)
-- Saved and retrieved: 105 (25 inherited, 80 added)
-- Missing: 196
-- Structural verification: all 105 IDs unique; spelling, section, nonempty cores and source references checked against original list. Batches 01–12 retrieved.
-- Source coverage: new entries use all senses supplied by an older English Wiktionary extraction and etymology from Kaikki/Wiktionary. Coverage of additional senses in the current live dictionary is not independently established; prior 25 entries are retained without semantic revalidation.
-- Blocker: no shared extracted dictionary file; direct network DNS in runtime unavailable; connector per-execution call limit and web page truncation require small groups. Remaining entries not counted as saved.
-- Missing ID ranges: 1097, 1113, 1115–1116, 1118–1122, 1128–1129, 1132–1133, 1135–1138, 1140–1141, 1143, 1145–1147, 1149, 1153–1154, 1157–1158, 1160, 1162–1171, 1173, 1176, 1178, 1180–1182, 1185–1186, 1188, 1190, 1196–1199, 1203, 1205, 1208–1209, 1211, 1214–1223, 1225–1227, 1229–1236, 1238–1245, 1247–1248, 1251, 1253–1260, 1262–1266, 1268–1278, 1281, 1284–1286, 1288–1289, 1294–1297, 1299, 1301, 1303–1304, 1306–1313, 1315, 1317–1323, 1325–1326, 1328, 1330–1331, 1333, 1335–1343, 1345–1347, 1349, 1353–1354, 1356–1357, 1359–1363, 1365–1377, 1380–1381, 1383–1391
+- Saved and retrieved: 153 (105 inherited, 48 added in batches 13–17)
+- Missing: 148
+- Structural verification: new records checked against original word list and previous missing IDs, with unique IDs, matching spelling, nonempty cores and source URLs. Batches 13–17 retrieved and matched after each write; previous batches retained.
+- Sources for new records: American Heritage Dictionary entries (definitions and etymologies) or Kaikki etymology and older English Wiktionary complete sense extraction. Source URLs in each JSON. Prior batches retained without semantic revalidation; current Wiktionary full coverage for extraction-based entries is not established.
+- Blocker: direct HTTP/DNS unavailable in code runtime; web browsing works for many individual AHD/Kaikki entries but some are inaccessible or truncated. Remaining entries not counted as saved.
 
 ## Remaining entries
 
@@ -24,10 +23,8 @@
 - 1129: rob
 - 1132: crash
 - 1133: hazard
-- 1135: orphan
 - 1136: slave
 - 1137: acquaintance
-- 1138: merchant
 - 1140: crew
 - 1141: chase
 - 1143: fade
@@ -36,7 +33,6 @@
 - 1147: bounce
 - 1149: shift
 - 1153: lower
-- 1154: voyage
 - 1157: address
 - 1158: approach
 - 1160: settle
@@ -49,32 +45,14 @@
 - 1168: seize
 - 1169: cast
 - 1170: stun
-- 1171: illuminate
-- 1173: mend
 - 1176: bind
 - 1178: trace
 - 1180: seal
 - 1181: incorporate
-- 1182: emerge
-- 1185: generate
-- 1186: possess
 - 1188: secure
 - 1190: monitor
-- 1196: biology
-- 1197: ecology
-- 1198: philosophy
-- 1199: geography
-- 1203: notion
-- 1205: meditation
 - 1208: will
-- 1209: option
-- 1211: cherish
-- 1214: identify
 - 1215: permit
-- 1216: acknowledge
-- 1217: perceive
-- 1218: evaluate
-- 1219: cultivate
 - 1220: shade
 - 1221: breeze
 - 1222: desert
@@ -84,13 +62,11 @@
 - 1227: trail
 - 1229: tide
 - 1230: reef
-- 1231: habitat
 - 1232: volcano
 - 1233: mine
 - 1234: swallow
 - 1235: web
 - 1236: mosquito
-- 1238: kitten
 - 1239: organism
 - 1240: wildlife
 - 1241: beast
@@ -101,32 +77,20 @@
 - 1247: talkative
 - 1248: earnest
 - 1251: prime
-- 1253: evident
-- 1254: prominent
 - 1255: marked
 - 1256: grace
 - 1257: charm
 - 1258: fancy
-- 1259: rational
-- 1260: magnificent
-- 1262: loyal
-- 1263: horrible
-- 1264: miserable
 - 1265: dull
 - 1266: nasty
-- 1268: ridiculous
 - 1269: rotten
-- 1270: notorious
 - 1271: evil
 - 1272: mess
-- 1273: vast
-- 1274: huge
 - 1275: tiny
 - 1276: sphere
 - 1277: strip
 - 1278: vessel
 - 1281: steep
-- 1284: neutral
 - 1285: brief
 - 1286: bare
 - 1288: potential
@@ -134,29 +98,17 @@
 - 1294: category
 - 1295: scope
 - 1296: given
-- 1297: peculiar
-- 1299: numerous
 - 1301: unit
-- 1303: arithmetic
-- 1304: quantity
-- 1306: maximum
 - 1307: bunch
-- 1308: lessen
-- 1309: era
 - 1310: session
 - 1311: pause
-- 1312: annual
-- 1313: eternal
 - 1315: prior
 - 1317: meanwhile
 - 1318: routine
-- 1319: souvenir
 - 1320: brick
 - 1321: pole
 - 1322: mischief
-- 1323: superstition
 - 1325: shelter
-- 1326: garment
 - 1328: cabinet
 - 1330: circumstance
 - 1331: fetch
@@ -165,7 +117,6 @@
 - 1336: myth
 - 1337: craft
 - 1338: journal
-- 1339: encyclopedia
 - 1340: heaven
 - 1341: funeral
 - 1342: soul
