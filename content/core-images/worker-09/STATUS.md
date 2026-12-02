@@ -2,37 +2,28 @@
 
 - Original: be0f28b31716e923ef520363b0715e49bda4873b
 - Scope: main 1699–1999 (301)
-- Saved and retrieved: 23
-- Unfinished: 278
-- Duplicates: 0
+- Saved and retrieved: 65
+- Existing entries reused unchanged: 23
+- Added in this continuation: 42
+- Unfinished: 236
+- Duplicate IDs: 0
 - Invalid IDs, words, or structural fields: 0
-- Blocker: No extracted dictionary data on the shared branch; direct bulk acquisition failed in this environment. Individual dictionary pages are slow and often return truncated excerpts. Entries not fully processed are excluded from the production JSON.
-- Resume: Reuse batch-01.json to batch-03.json; obtain all senses and etymology for remaining entries before authoring.
+- Blocker: No extracted dictionary data on the shared branch; direct bulk network acquisition failed. Individual dictionary-page retrieval often returns only excerpts, requiring multiple requests to read the English senses and etymology. Remaining entries have not been fully processed.
+- Resume: Reuse batch-01.json, batch-02.json, batch-03.json, batch-04.json, batch-05.json, batch-06.json; obtain all senses and etymology for remaining entries before authoring. Prior entries were not semantically re-reviewed.
 
 ## Unfinished IDs
 
-1722	tolerate
-1723	overlook
-1724	conceive
-1725	misunderstand
-1726	keen
-1727	subjective
-1728	compulsory
-1729	relieve
 1730	trim
 1731	disposal
 1732	scent
 1733	grain
 1734	wheat
-1735	deforestation
 1736	drought
-1737	irrigation
 1738	spectacle
 1739	altitude
 1740	catastrophe
 1741	wilderness
 1742	decay
-1743	erosion
 1744	flame
 1745	galaxy
 1746	chill
@@ -49,7 +40,6 @@
 1757	instinct
 1758	prey
 1759	anatomy
-1760	mammal
 1761	predator
 1762	hybrid
 1763	skull
@@ -58,15 +48,10 @@
 1766	fabric
 1767	mill
 1768	weave
-1769	competent
-1770	optimistic
-1771	patriotic
 1772	noble
 1773	naughty
-1774	arrogant
 1775	vigorous
 1776	humble
-1777	eligible
 1778	courtesy
 1779	resilient
 1780	inclined
@@ -78,7 +63,6 @@
 1786	trait
 1787	analogy
 1788	parallel
-1789	indispensable
 1790	crucial
 1791	grave
 1792	primary
@@ -89,8 +73,6 @@
 1797	fierce
 1798	harsh
 1799	acute
-1800	ambiguous
-1801	misleading
 1802	obscure
 1803	mature
 1804	neat
@@ -110,16 +92,12 @@
 1818	barren
 1819	idle
 1820	adverse
-1821	tiresome
 1822	clumsy
 1823	foul
 1824	shabby
 1825	outrageous
 1826	absurd
-1827	fragile
-1828	vulnerable
 1829	static
-1830	innate
 1831	exotic
 1832	tame
 1833	manifest
@@ -129,7 +107,6 @@
 1837	coherent
 1838	universal
 1839	underlying
-1840	spontaneous
 1841	mock
 1842	collective
 1843	vertical
@@ -142,13 +119,8 @@
 1850	rag
 1851	texture
 1852	preliminary
-1853	mandatory
-1854	indigenous
-1855	respective
 1856	multiply
 1857	soar
-1858	diminish
-1859	accumulate
 1860	exceed
 1861	abundant
 1862	ample
@@ -157,15 +129,10 @@
 1865	sole
 1866	heap
 1867	fraction
-1868	simultaneous
-1869	medieval
 1870	dawn
 1871	span
 1872	adolescent
-1873	millennium
 1874	expire
-1875	postpone
-1876	periodically
 1877	array
 1878	realm
 1879	domain
@@ -217,8 +184,6 @@
 1925	murmur
 1926	verbal
 1927	oral
-1928	eloquent
-1929	linguistic
 1930	metaphor
 1931	prose
 1932	narrative
@@ -273,7 +238,6 @@
 1981	factor
 1982	liable
 1983	thorough
-1984	adequate
 1985	overall
 1986	ultimate
 1987	genuine
@@ -283,9 +247,5 @@
 1991	potent
 1992	likewise
 1993	virtually
-1994	abruptly
 1995	deliberately
-1996	exclusively
 1997	hence
-1998	namely
-1999	allegedly
