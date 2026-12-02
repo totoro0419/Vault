@@ -1,0 +1,60 @@
+name: Worker 03 dictionary extraction
+on:
+  push:
+    branches: [content/core-images-worker-03]
+    paths: [.github/workflows/core-images-worker-03-dictionary.yml]
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4
+      - name: Extract only assigned dictionary entries
+        shell: bash
+        run: |
+          python - <<'PY'
+          import requests, json, pathlib, concurrent.futures, time, re
+          from bs4 import BeautifulSoup
+          from urllib.parse import quote
+          root=pathlib.Path('content/core-images/worker-03/dictionary')
+          root.mkdir(parents=True,exist_ok=True)
+          basic=[('basic',int(s.split('\t',1)[0]),s.split('\t',1)[1]) for s in pathlib.Path('data/basic_wordlist.txt').read_text().splitlines() if s.strip()]
+          main=[('main',i,w) for i,w in enumerate(pathlib.Path('data/wordlist.txt').read_text().splitlines(),1)]
+          words=[x for x in basic if 605<=x[1]<=716]+main[:190]
+          assert len(words)==302
+          def extract(x):
+              section,i,w=x
+              u='https://kaikki.org/dictionary/English/meaning/'+quote(w[0])+'/'+quote(w[:2])+'/'+quote(w)+'.html'
+              try:
+                  r=requests.get(u,timeout=25,headers={'User-Agent':'Vault vocabulary educational research (GitHub project totoro0419/Vault)'})
+                  r.raise_for_status()
+                  soup=BeautifulSoup(r.text,'html.parser')
+                  entries=[]
+                  for pre in soup.find_all('pre'):
+                      raw=pre.get_text()
+                      decoder=json.JSONDecoder()
+                      while raw.strip():
+                          raw=raw.lstrip()
+                          try: obj,end=decoder.raw_decode(raw)
+                          except ValueError: break
+                          raw=raw[end:]
+                          for d in (obj if isinstance(obj,list) else [obj]):
+                              if not isinstance(d,dict) or d.get('word')!=w or d.get('lang_code')!='en': continue
+                              entry={'pos':d.get('pos'),'etymology_number':d.get('etymology_number'),'etymology_text':d.get('etymology_text'),'senses':[{'glosses':s.get('glosses',[]),'tags':s.get('tags',[])} for s in d.get('senses',[])]}
+                              if entry not in entries: entries.append(entry)
+                  if not entries: raise ValueError('No matching extracted entries')
+                  return {'section':section,'id':i,'word':w,'source':u,'entries':entries}
+              except Exception as e: return {'section':section,'id':i,'word':w,'source':u,'error':str(e)}
+          for offset in range(0,len(words),30):
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: rows=list(ex.map(extract,words[offset:offset+30]))
+              (root/f'batch-{offset//30+1:02}.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+              print(offset,len(rows),sum('entries' in r for r in rows),flush=True)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/core-images/worker-03/dictionary
+          git commit -m "Extract worker 03 dictionary references"
+          git pull --rebase
+          git push
