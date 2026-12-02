@@ -1,0 +1,248 @@
+[
+  {
+    "section": "main",
+    "id": 766,
+    "word": "serious",
+    "cores": [
+      "軽く扱わず重く受け止める"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/serious#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 767,
+    "word": "complex",
+    "cores": [
+      "複数の要素が絡み合う"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/complex#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 768,
+    "word": "complicated",
+    "cores": [
+      "折り重なって入り組んだ"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/complicated#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 769,
+    "word": "delicate",
+    "cores": [
+      "細やかで慎重な扱いを要する"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/delicate#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 770,
+    "word": "plain",
+    "cores": [
+      "平らで余計なものがない",
+      "悲しみを訴える",
+      "満ちて欠けがない"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/plain#English"
+    ],
+    "core_disambiguation": [
+      "planus 系",
+      "plangere 系",
+      "plenus 系"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 771,
+    "word": "obvious",
+    "cores": [
+      "目の前にあってすぐ分かる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/obvious#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 772,
+    "word": "remarkable",
+    "cores": [
+      "目を留めるほど際立つ"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/remarkable#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 773,
+    "word": "outstanding",
+    "cores": [
+      "外に出たまま際立っている"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/outstanding#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 774,
+    "word": "various",
+    "cores": [
+      "異なるものがいくつもある"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/various#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 775,
+    "word": "diversity",
+    "cores": [
+      "異なる性質のものが共にある"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/diversity#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 776,
+    "word": "sort",
+    "cores": [
+      "一定の種類や順序に振り分ける"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/sort#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 777,
+    "word": "marvelous",
+    "cores": [
+      "驚嘆するほどすばらしい"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/marvelous#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 778,
+    "word": "active",
+    "cores": [
+      "自ら働いて変化を起こす"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/active#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 779,
+    "word": "positive",
+    "cores": [
+      "あるものとして肯定する"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/positive#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 780,
+    "word": "pure",
+    "cores": [
+      "混じり気や余分なものがない",
+      "犬などの糞"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/pure#English"
+    ],
+    "core_disambiguation": [
+      "purus 系",
+      "puer の異綴り"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 781,
+    "word": "steady",
+    "cores": [
+      "揺らがず一定の状態を保つ"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/steady#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 782,
+    "word": "flexible",
+    "cores": [
+      "折れずに形や対応を変えられる"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/flexible#English"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 783,
+    "word": "ripe",
+    "cores": [
+      "十分に熟して使える段階に達する",
+      "川岸",
+      "探し回る",
+      "広く行き渡っている"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/ripe#English"
+    ],
+    "core_disambiguation": [
+      "成熟系",
+      "ラテン語 ripa 系",
+      "語源不明の古語",
+      "rife の変形"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 784,
+    "word": "stable",
+    "cores": [
+      "家畜や仲間を収める場所・まとまり",
+      "変化せずしっかり定まっている"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/stable#English"
+    ],
+    "core_disambiguation": [
+      "stabulum 系",
+      "stabilis 系"
+    ]
+  },
+  {
+    "section": "main",
+    "id": 785,
+    "word": "negative",
+    "cores": [
+      "基準となるものを否定・反転する"
+    ],
+    "sources": [
+      "https://en.wiktionary.org/wiki/negative#English"
+    ]
+  }
+]
