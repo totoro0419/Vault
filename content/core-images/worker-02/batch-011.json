@@ -1,0 +1,376 @@
+[
+  {
+    "section": "basic",
+    "id": 579,
+    "word": "competition",
+    "cores": [
+      "同じ目標をめぐって競い合う"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/co/competition.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 580,
+    "word": "reference",
+    "cores": [
+      "別の対象を指し示して結びつける"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/r/re/reference.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 581,
+    "word": "argument",
+    "cores": [
+      "結論や結果を支える材料を示す"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ar/argument.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 582,
+    "word": "adult",
+    "cores": [
+      "成長して成熟段階に達する"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ad/adult.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 583,
+    "word": "fly",
+    "cores": [
+      "翼で飛ぶように軽快に動く",
+      "沼地"
+    ],
+    "coreIdentities": [
+      "etymologies 1–6",
+      "etymology 7 (vly)"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fl/fly.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 584,
+    "word": "pattern",
+    "cores": [
+      "形や行動の手本となる型"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/p/pa/pattern.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 585,
+    "word": "application",
+    "cores": [
+      "対象に向けて働きかける"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/ap/application.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 586,
+    "word": "hot",
+    "cores": [
+      "熱や活動の度合いが高い"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/h/ho/hot.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 587,
+    "word": "obviously",
+    "cores": [
+      "見ればすぐにわかるほど明らかに"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/o/ob/obviously.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 588,
+    "word": "unclear",
+    "cores": [
+      "輪郭や意味がはっきりしない"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/u/un/unclear.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 589,
+    "word": "separate",
+    "cores": [
+      "つながりを解いて別々にする"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/se/separate.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 590,
+    "word": "central",
+    "cores": [
+      "物事の中心に位置する"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/c/ce/central.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 591,
+    "word": "anyway",
+    "cores": [
+      "どのような道筋であっても"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/a/an/anyway.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 592,
+    "word": "speech",
+    "cores": [
+      "声を言葉にして伝える"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sp/speech.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 593,
+    "word": "dog",
+    "cores": [
+      "犬とそのように追いすがる働き"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/do/dog.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 594,
+    "word": "officer",
+    "cores": [
+      "公的な役目と権限を担う人"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/o/of/officer.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 595,
+    "word": "throughout",
+    "cores": [
+      "端から端まで余すところなく"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/t/th/throughout.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 596,
+    "word": "oil",
+    "cores": [
+      "油状の物質とそれを用いること"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/o/oi/oil.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 597,
+    "word": "dress",
+    "cores": [
+      "用途に合うよう外側や形を整える"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/d/dr/dress.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 598,
+    "word": "fun",
+    "cores": [
+      "ふざけたり遊んだりして楽しむ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/f/fu/fun.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 599,
+    "word": "science",
+    "cores": [
+      "体系的に知り理解すること",
+      "枝分かれした若枝や子孫"
+    ],
+    "coreIdentities": [
+      "etymology 1",
+      "etymology 2 (scion)"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/s/sc/science.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 600,
+    "word": "balance",
+    "cores": [
+      "天秤の両側を比較して釣り合わせる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/b/ba/balance.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 601,
+    "word": "basic",
+    "cores": [
+      "物事の土台となる"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/b/ba/basic.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 602,
+    "word": "hair",
+    "cores": [
+      "表面から伸びる細い繊維"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/h/ha/hair.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 603,
+    "word": "male",
+    "cores": [
+      "雄の性別やそれに対応する型"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/m/ma/male.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  },
+  {
+    "section": "basic",
+    "id": 604,
+    "word": "useful",
+    "cores": [
+      "目的のために役立つ"
+    ],
+    "sources": [
+      {
+        "url": "https://kaikki.org/dictionary/English/meaning/u/us/useful.jsonl",
+        "scope": "全品詞・全語義・語源"
+      }
+    ]
+  }
+]
