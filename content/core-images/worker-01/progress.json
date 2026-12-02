@@ -2,138 +2,64 @@
   "worker": "01",
   "source_commit": "be0f28b31716e923ef520363b0715e49bda4873b",
   "target_count": 302,
-  "completed_count": 7,
-  "pending_count": 295,
+  "completed_count": 53,
+  "pending_count": 249,
   "completed_ids": [
+    1,
+    2,
     3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    93,
+    109,
+    129,
+    147,
+    155,
+    157,
+    161,
+    162,
     163,
     164,
+    170,
     181,
+    185,
     212,
+    214,
+    221,
+    223,
+    226,
     232,
+    237,
+    238,
+    240,
+    244,
+    248,
+    261,
+    284,
+    286,
     294
   ],
   "pending": [
-    {
-      "section": "basic",
-      "id": 1,
-      "word": "the"
-    },
-    {
-      "section": "basic",
-      "id": 2,
-      "word": "be"
-    },
-    {
-      "section": "basic",
-      "id": 4,
-      "word": "of"
-    },
-    {
-      "section": "basic",
-      "id": 5,
-      "word": "to"
-    },
-    {
-      "section": "basic",
-      "id": 6,
-      "word": "a"
-    },
-    {
-      "section": "basic",
-      "id": 7,
-      "word": "in"
-    },
-    {
-      "section": "basic",
-      "id": 8,
-      "word": "have"
-    },
-    {
-      "section": "basic",
-      "id": 9,
-      "word": "it"
-    },
-    {
-      "section": "basic",
-      "id": 10,
-      "word": "you"
-    },
-    {
-      "section": "basic",
-      "id": 11,
-      "word": "he"
-    },
-    {
-      "section": "basic",
-      "id": 12,
-      "word": "for"
-    },
-    {
-      "section": "basic",
-      "id": 13,
-      "word": "they"
-    },
-    {
-      "section": "basic",
-      "id": 14,
-      "word": "not"
-    },
-    {
-      "section": "basic",
-      "id": 15,
-      "word": "that"
-    },
-    {
-      "section": "basic",
-      "id": 16,
-      "word": "we"
-    },
-    {
-      "section": "basic",
-      "id": 17,
-      "word": "on"
-    },
-    {
-      "section": "basic",
-      "id": 18,
-      "word": "with"
-    },
-    {
-      "section": "basic",
-      "id": 19,
-      "word": "this"
-    },
-    {
-      "section": "basic",
-      "id": 20,
-      "word": "I"
-    },
-    {
-      "section": "basic",
-      "id": 21,
-      "word": "do"
-    },
-    {
-      "section": "basic",
-      "id": 22,
-      "word": "as"
-    },
-    {
-      "section": "basic",
-      "id": 23,
-      "word": "at"
-    },
-    {
-      "section": "basic",
-      "id": 24,
-      "word": "she"
-    },
-    {
-      "section": "basic",
-      "id": 25,
-      "word": "but"
-    },
     {
       "section": "basic",
       "id": 26,
@@ -471,11 +397,6 @@
     },
     {
       "section": "basic",
-      "id": 93,
-      "word": "child"
-    },
-    {
-      "section": "basic",
       "id": 94,
       "word": "tell"
     },
@@ -548,11 +469,6 @@
       "section": "basic",
       "id": 108,
       "word": "still"
-    },
-    {
-      "section": "basic",
-      "id": 109,
-      "word": "problem"
     },
     {
       "section": "basic",
@@ -651,11 +567,6 @@
     },
     {
       "section": "basic",
-      "id": 129,
-      "word": "country"
-    },
-    {
-      "section": "basic",
       "id": 130,
       "word": "old"
     },
@@ -741,11 +652,6 @@
     },
     {
       "section": "basic",
-      "id": 147,
-      "word": "never"
-    },
-    {
-      "section": "basic",
       "id": 148,
       "word": "course"
     },
@@ -781,18 +687,8 @@
     },
     {
       "section": "basic",
-      "id": 155,
-      "word": "family"
-    },
-    {
-      "section": "basic",
       "id": 156,
       "word": "let"
-    },
-    {
-      "section": "basic",
-      "id": 157,
-      "word": "again"
     },
     {
       "section": "basic",
@@ -808,16 +704,6 @@
       "section": "basic",
       "id": 160,
       "word": "hear"
-    },
-    {
-      "section": "basic",
-      "id": 161,
-      "word": "every"
-    },
-    {
-      "section": "basic",
-      "id": 162,
-      "word": "question"
     },
     {
       "section": "basic",
@@ -843,11 +729,6 @@
       "section": "basic",
       "id": 169,
       "word": "begin"
-    },
-    {
-      "section": "basic",
-      "id": 170,
-      "word": "important"
     },
     {
       "section": "basic",
@@ -913,11 +794,6 @@
       "section": "basic",
       "id": 184,
       "word": "read"
-    },
-    {
-      "section": "basic",
-      "id": 185,
-      "word": "friend"
     },
     {
       "section": "basic",
@@ -1056,11 +932,6 @@
     },
     {
       "section": "basic",
-      "id": 214,
-      "word": "student"
-    },
-    {
-      "section": "basic",
       "id": 215,
       "word": "hope"
     },
@@ -1091,18 +962,8 @@
     },
     {
       "section": "basic",
-      "id": 221,
-      "word": "person"
-    },
-    {
-      "section": "basic",
       "id": 222,
       "word": "once"
-    },
-    {
-      "section": "basic",
-      "id": 223,
-      "word": "member"
     },
     {
       "section": "basic",
@@ -1113,11 +974,6 @@
       "section": "basic",
       "id": 225,
       "word": "bad"
-    },
-    {
-      "section": "basic",
-      "id": 226,
-      "word": "city"
     },
     {
       "section": "basic",
@@ -1166,23 +1022,8 @@
     },
     {
       "section": "basic",
-      "id": 237,
-      "word": "within"
-    },
-    {
-      "section": "basic",
-      "id": 238,
-      "word": "often"
-    },
-    {
-      "section": "basic",
       "id": 239,
       "word": "train"
-    },
-    {
-      "section": "basic",
-      "id": 240,
-      "word": "possible"
     },
     {
       "section": "basic",
@@ -1201,11 +1042,6 @@
     },
     {
       "section": "basic",
-      "id": 244,
-      "word": "parent"
-    },
-    {
-      "section": "basic",
       "id": 245,
       "word": "hard"
     },
@@ -1218,11 +1054,6 @@
       "section": "basic",
       "id": 247,
       "word": "control"
-    },
-    {
-      "section": "basic",
-      "id": 248,
-      "word": "already"
     },
     {
       "section": "basic",
@@ -1283,11 +1114,6 @@
       "section": "basic",
       "id": 260,
       "word": "send"
-    },
-    {
-      "section": "basic",
-      "id": 261,
-      "word": "soon"
     },
     {
       "section": "basic",
@@ -1401,18 +1227,8 @@
     },
     {
       "section": "basic",
-      "id": 284,
-      "word": "language"
-    },
-    {
-      "section": "basic",
       "id": 285,
       "word": "class"
-    },
-    {
-      "section": "basic",
-      "id": 286,
-      "word": "development"
     },
     {
       "section": "basic",
@@ -1491,9 +1307,13 @@
     }
   ],
   "data_files": [
-    "batch-001.json"
+    "batch-001.json",
+    "batch-002.json",
+    "batch-003.json",
+    "batch-004.json",
+    "batch-005.json"
   ],
   "status": "incomplete",
-  "blocker": "Shared extracted dictionary data unavailable at the checked branch/path; direct bulk HTTPS unavailable in execution environment; individual web page retrieval requires multiple requests per entry. Unreviewed words are not marked completed.",
-  "notes": "Some Wiktionary entries have missing definition text; recorded source notes. Completed entries structurally checked against pinned original and retrieved from GitHub."
+  "blocker": "Direct bulk dictionary retrieval unavailable; shared extracted data not found. Wiktionary REST inaccessible and individual HTML responses fragmented. AHD used as fallback for batches 003–005; remaining words require source review.",
+  "notes": "All batch files re-read from GitHub and checked against pinned original. AHD coverage is not a claim of identical coverage to Wiktionary."
 }
