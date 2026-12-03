@@ -3,5 +3,6 @@
   "contentVersion": "core-classification-v1",
   "words": 3016,
   "verification": "data and HTML rendering checks; real browser not tested",
-  "preview": true
+  "preview": true,
+  "pagesDeploymentRequested": true
 }
