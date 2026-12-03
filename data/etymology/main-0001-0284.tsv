@@ -1,0 +1,285 @@
+list	id	word	etymology	status
+main	1	agree	a（～へ）＋ gré（好意・満足）	draft_unverified
+main	2	oppose	op（対して）＋ pose（置く）	draft_unverified
+main	3	advise	ad（～へ）＋ visum（見られたもの・判断）	draft_unverified
+main	4	tip	tip（先端）；tippen（軽く打つ）；tip（内々に知らせる；起源不確か）	draft_unverified
+main	5	discuss	dis（離れて）＋ quatere（振る）	draft_unverified
+main	6	blame	blasphēmein（悪く言う）	draft_unverified
+main	7	argue	arguere（明らかにする・証明する）	draft_unverified
+main	8	claim	clamare（叫ぶ）	draft_unverified
+main	9	complain	com（強意）＋ plangere（嘆く・打つ）	draft_unverified
+main	10	offer	ob（前に）＋ ferre（運ぶ）	draft_unverified
+main	11	suggest	sub（下から）＋ gerere（運ぶ）	draft_unverified
+main	12	recommend	re（強意）＋ commend（委ねる・称賛する）	draft_unverified
+main	13	grateful	grate（感謝する・喜ばしい）＋ -ful（満ちた）	draft_unverified
+main	14	apologize	apo（離れて）＋ logos（言葉）＋ -ize（動詞化）	draft_unverified
+main	15	excuse	ex（外へ）＋ causa（訴え・原因）	draft_unverified
+main	16	celebrate	celeber（人の多い・名高い）	draft_unverified
+main	17	congratulate	con（一緒に）＋ gratulari（喜ぶ・祝う）	draft_unverified
+main	18	admire	ad（～へ）＋ mirari（驚く）	draft_unverified
+main	19	impress	im（中へ）＋ press（押す）	draft_unverified
+main	20	award	a（～へ）＋ warder（見張る・判断する）	draft_unverified
+main	21	explain	ex（外へ）＋ planus（平らな）	draft_unverified
+main	22	describe	de（詳しく・下へ）＋ scribere（書く）	draft_unverified
+main	23	communicate	communis（共通の）＋ -icate（動詞化）	draft_unverified
+main	24	express	ex（外へ）＋ press（押す）	draft_unverified
+main	25	promise	pro（前へ）＋ mittere（送る）	draft_unverified
+main	26	information	in（中へ）＋ form（形）＋ -ation（行為・結果）	draft_unverified
+main	27	technology	tekhnē（技術）＋ logia（学問）	draft_unverified
+main	28	research	re（再び）＋ search（探す）	draft_unverified
+main	29	material	materia（材料・木材）＋ -al（形容詞化）	draft_unverified
+main	30	artificial	ars（技術）＋ facere（作る）＋ -al（形容詞化）	draft_unverified
+main	31	electric	ēlektron（琥珀）＋ -ic（～に関する）	draft_unverified
+main	32	invent	in（～に）＋ venire（来る）	draft_unverified
+main	33	discover	dis（取り除く）＋ cover（覆う）	draft_unverified
+main	34	develop	des（取り除く）＋ voloper（包む；起源に不明点）	draft_unverified
+main	35	skill	skil（区別・判断）	draft_unverified
+main	36	ability	able（可能な）＋ -ity（性質）	draft_unverified
+main	37	talent	talanton（天秤・重さ・貨幣）	draft_unverified
+main	38	effort	ex（強意）＋ fortis（強い）	draft_unverified
+main	39	practice	praktikos（行為に関する）	draft_unverified
+main	40	achieve	a（～へ）＋ chief（頭・終点）	draft_unverified
+main	41	manage	manus（手）＋ agere（扱う・動かす）	draft_unverified
+main	42	improve	em（～にする）＋ prou（利益）	draft_unverified
+main	43	produce	pro（前へ）＋ ducere（導く）	draft_unverified
+main	44	create	creare（生み出す）	draft_unverified
+main	45	establish	stabilis（安定した）	draft_unverified
+main	46	form	forma（形）	draft_unverified
+main	47	save	salvus（安全な・無傷の）	draft_unverified
+main	48	medicine	mederi（治す）	draft_unverified
+main	49	patient	pati（耐える）＋ -ent（～する）	draft_unverified
+main	50	condition	con（一緒に）＋ dicere（言う）	draft_unverified
+main	51	medical	mederi（治す）＋ -ical（～に関する）	draft_unverified
+main	52	stress	distress（圧迫・苦痛）の短縮	draft_unverified
+main	53	suffer	sub（下から）＋ ferre（運ぶ・耐える）	draft_unverified
+main	54	exercise	ex（外へ）＋ arcere（閉じ込める）	draft_unverified
+main	55	breathe	breath（息）＋ 動詞化	draft_unverified
+main	56	thirsty	thirst（渇き）＋ -y（性質）	draft_unverified
+main	57	physical	physis（自然）＋ -ical（～に関する）	draft_unverified
+main	58	fever	febris（熱）	draft_unverified
+main	59	strength	strong（強い）＋ -th（状態）	draft_unverified
+main	60	tear	tēar（涙）；teran（裂く）	draft_unverified
+main	61	taste	taster（触れて試す）	draft_unverified
+main	62	rule	regula（定規・規則）	draft_unverified
+main	63	role	rôle（巻物・役の台本）	draft_unverified
+main	64	habit	habere（持つ）＋ -itus（状態）	draft_unverified
+main	65	custom	consuetudo（慣習）	draft_unverified
+main	66	tradition	tra（越えて）＋ dare（与える）＋ -tion（行為）	draft_unverified
+main	67	society	socius（仲間）＋ -tas（状態・集団）	draft_unverified
+main	68	law	lag（置かれたもの）	draft_unverified
+main	69	ancestor	ante（前に）＋ cedere（進む）＋ -or（人）	draft_unverified
+main	70	population	populus（人々）＋ -ation（状態・集団）	draft_unverified
+main	71	native	nasci（生まれる）＋ -ivus（性質）	draft_unverified
+main	72	abroad	a（～に）＋ broad（広い）	draft_unverified
+main	73	local	locus（場所）＋ -al（形容詞化）	draft_unverified
+main	74	survey	sur（上から）＋ veoir（見る）	draft_unverified
+main	75	value	valere（力がある・価値がある）	draft_unverified
+main	76	treasure	thēsauros（貯蔵物・宝庫）	draft_unverified
+main	77	fashion	facere（作る）	draft_unverified
+main	78	public	populus（民衆）＋ -icus（～の）	draft_unverified
+main	79	evidence	e（外へ）＋ videre（見る）＋ -ence（状態）	draft_unverified
+main	80	vote	vovere（誓う）＋ -tum（結果）	draft_unverified
+main	81	government	govern（舵を取る・統治する）＋ -ment（行為・組織）	draft_unverified
+main	82	nation	nasci（生まれる）＋ -tion（集団）	draft_unverified
+main	83	capital	caput（頭）＋ -alis（～に関する）	draft_unverified
+main	84	state	stare（立つ）	draft_unverified
+main	85	political	polis（都市国家）＋ -ical（～に関する）	draft_unverified
+main	86	price	pretium（価値・価格）	draft_unverified
+main	87	sum	summa（全体・最高の部分）	draft_unverified
+main	88	budget	bougette（小さな革袋）	draft_unverified
+main	89	fee	feoh（家畜・財産）	draft_unverified
+main	90	fare	faran（旅する）	draft_unverified
+main	91	bill	bulla（封印・文書）；bill（刃・くちばし）	draft_unverified
+main	92	trade	trade（道・足跡・習慣）	draft_unverified
+main	93	wealth	weal（幸福・繁栄）＋ -th（状態）	draft_unverified
+main	94	economy	oikos（家）＋ nomos（管理・法）	draft_unverified
+main	95	cost	con（一緒に）＋ stare（立つ）	draft_unverified
+main	96	company	com（一緒に）＋ panis（パン）	draft_unverified
+main	97	task	taxare（評価する・課す）	draft_unverified
+main	98	earn	earnian（働いて得る）	draft_unverified
+main	99	hurt	hurter（ぶつかる）	draft_unverified
+main	100	injure	in（否定）＋ jus（法・権利）	draft_unverified
+main	101	damage	damnum（損失）＋ -age（結果）	draft_unverified
+main	102	destroy	de（取り除く）＋ struere（積み上げる）	draft_unverified
+main	103	ruin	ruere（崩れ落ちる）	draft_unverified
+main	104	danger	dominium（支配・権力）	draft_unverified
+main	105	neighbor	nēah（近い）＋ gebūr（住人）	draft_unverified
+main	106	audience	audire（聞く）＋ -ence（集団・行為）	draft_unverified
+main	107	crowd	crūdan（押す）	draft_unverified
+main	108	author	augere（増やす・生み出す）＋ -tor（人）	draft_unverified
+main	109	staff	stæf（杖・支え）	draft_unverified
+main	110	clerk	klēros（割り当てられたもの）	draft_unverified
+main	111	customer	custom（慣習・取引）＋ -er（人）	draft_unverified
+main	112	passenger	pass（通る）＋ -er（人）	draft_unverified
+main	113	elderly	elder（年上の）＋ -ly（性質）	draft_unverified
+main	114	female	femella（若い女性）	draft_unverified
+main	115	head	hēafod（頭）	draft_unverified
+main	116	follow	folgian（後を追う）	draft_unverified
+main	117	wander	wandrian（歩き回る）	draft_unverified
+main	118	travel	travail（苦労・労働）	draft_unverified
+main	119	pass	passus（歩み）	draft_unverified
+main	120	likely	like（似た）＋ -ly（性質）	draft_unverified
+main	121	natural	natura（生まれつき・自然）＋ -al（形容詞化）	draft_unverified
+main	122	certain	certus（確定した）	draft_unverified
+main	123	probably	probable（証明できる・ありそうな）＋ -ly（副詞化）	draft_unverified
+main	124	face	facies（外見・顔）	draft_unverified
+main	125	avoid	a（外へ）＋ void（空にする）	draft_unverified
+main	126	solve	solvere（解き放つ）	draft_unverified
+main	127	trouble	turbidus（乱れた）	draft_unverified
+main	128	issue	ex（外へ）＋ ire（行く）	draft_unverified
+main	129	cheer	cara（顔）	draft_unverified
+main	130	encourage	en（～にする）＋ courage（心・勇気）	draft_unverified
+main	131	support	sub（下から）＋ portare（運ぶ）	draft_unverified
+main	132	prevent	pre（前に）＋ venire（来る）	draft_unverified
+main	133	deny	de（否定）＋ negare（否定する）	draft_unverified
+main	134	enable	en（～にする）＋ able（できる）	draft_unverified
+main	135	succeed	sub（後に）＋ cedere（進む）	draft_unverified
+main	136	miss	missan（外す・失う）；mistress（女性への称号）	draft_unverified
+main	137	fail	fallere（欺く・期待を裏切る）	draft_unverified
+main	138	mistake	mis（誤って）＋ take（取る）	draft_unverified
+main	139	check	shāh（王）	draft_unverified
+main	140	hide	hȳdan（隠す）；hȳd（皮）	draft_unverified
+main	141	draw	dragan（引く）	draft_unverified
+main	142	join	jungere（つなぐ）	draft_unverified
+main	143	throw	þrāwan（ねじる・回す）	draft_unverified
+main	144	operate	opus（仕事）＋ -ate（動詞化）	draft_unverified
+main	145	repair	re（再び）＋ parare（準備する）；repatriare（故郷に帰る）	draft_unverified
+main	146	sew	sēowian（縫う）	draft_unverified
+main	147	raise	reisa（立ち上がらせる）	draft_unverified
+main	148	serve	servire（仕える）	draft_unverified
+main	149	pour	pouren（注ぐ；起源に不明点）	draft_unverified
+main	150	spill	spillan（破壊する・失う）	draft_unverified
+main	151	pretend	pre（前に）＋ tendere（伸ばす）	draft_unverified
+main	152	behave	be（強意）＋ have（自分を保つ）	draft_unverified
+main	153	bear	beran（運ぶ・産む）；bera（熊）	draft_unverified
+main	154	explore	ex（外へ）＋ plorare（叫ぶ；意味の成立に諸説）	draft_unverified
+main	155	happen	hap（偶然）＋ -en（動詞化）	draft_unverified
+main	156	appear	ap（～へ）＋ parere（見える）	draft_unverified
+main	157	remain	re（後に）＋ manere（とどまる）	draft_unverified
+main	158	survive	sur（越えて）＋ vive（生きる）	draft_unverified
+main	159	belong	be（強意）＋ long（属する）	draft_unverified
+main	160	represent	re（再び・代わって）＋ present（目の前に出す）	draft_unverified
+main	161	base	basis（土台・歩み）；bas（低い）	draft_unverified
+main	162	include	in（中に）＋ cludere（閉じる）	draft_unverified
+main	163	contain	con（一緒に）＋ tenere（保つ）	draft_unverified
+main	164	own	āgen（自分の）；āgnian（所有する）	draft_unverified
+main	165	share	scearu（分け前・切り分け）	draft_unverified
+main	166	collect	col（一緒に）＋ legere（集める）	draft_unverified
+main	167	gather	gaderian（集める）	draft_unverified
+main	168	history	historia（調査・知識）	draft_unverified
+main	169	subject	sub（下に）＋ jacere（投げる）	draft_unverified
+main	170	education	educare（育てる）＋ -tion（行為）	draft_unverified
+main	171	knowledge	know（知る）＋ -ledge（名詞化；由来に不明点）	draft_unverified
+main	172	uniform	uni（一つ）＋ form（形）	draft_unverified
+main	173	grade	gradus（歩み・段階）	draft_unverified
+main	174	senior	senex（年老いた）の比較級	draft_unverified
+main	175	graduate	gradus（段階）＋ -ate（動詞化）	draft_unverified
+main	176	decide	de（離して）＋ cide（切る）	draft_unverified
+main	177	judge	jus（法）＋ dicere（言う）	draft_unverified
+main	178	quit	quietus（解放された・静かな）	draft_unverified
+main	179	retire	re（後ろへ）＋ tirer（引く）	draft_unverified
+main	180	review	re（再び）＋ view（見る）	draft_unverified
+main	181	choose	cēosan（選ぶ）	draft_unverified
+main	182	imagine	imago（像）＋ 動詞化	draft_unverified
+main	183	guess	gessen（推測する）	draft_unverified
+main	184	expect	ex（外へ）＋ spectare（見る）	draft_unverified
+main	185	predict	pre（前もって）＋ dict（言う）	draft_unverified
+main	186	remember	re（再び）＋ memor（覚えている）	draft_unverified
+main	187	remind	re（再び）＋ mind（心・記憶）	draft_unverified
+main	188	realize	real（実在する）＋ -ize（～にする）	draft_unverified
+main	189	appreciate	ad（～へ）＋ pretium（価値）＋ -ate（動詞化）	draft_unverified
+main	190	accept	ac（～へ）＋ capere（取る）	draft_unverified
+main	191	consider	con（強意）＋ sidera（星々；意味の成立に諸説）	draft_unverified
+main	192	mind	gemynd（記憶・思考）	draft_unverified
+main	193	wonder	wundor（驚異）	draft_unverified
+main	194	seem	sœma（ふさわしい）	draft_unverified
+main	195	compare	com（一緒に）＋ par（等しい）	draft_unverified
+main	196	concentrate	con（一緒に）＋ centrum（中心）＋ -ate（動詞化）	draft_unverified
+main	197	focus	focus（炉・火床）	draft_unverified
+main	198	allow	allaudare（称賛する）；allocare（割り当てる）	draft_unverified
+main	199	admit	ad（～へ）＋ mittere（送る）	draft_unverified
+main	200	ground	grund（地面・底）	draft_unverified
+main	201	pollution	polluere（汚す）＋ -tion（行為）	draft_unverified
+main	202	sight	siht（見ること）	draft_unverified
+main	203	view	videre（見る）	draft_unverified
+main	204	landscape	land（土地）＋ schap（形・状態）	draft_unverified
+main	205	nature	nasci（生まれる）＋ -ura（結果）	draft_unverified
+main	206	seed	sǣd（種）	draft_unverified
+main	207	plant	planta（芽・足の裏）	draft_unverified
+main	208	bloom	blōma（花）；blōma（金属の塊）	draft_unverified
+main	209	harvest	hærfest（秋）	draft_unverified
+main	210	insect	in（中へ）＋ secare（切る）	draft_unverified
+main	211	earthquake	earth（地面）＋ quake（震える）	draft_unverified
+main	212	temperature	temperare（適度に調整する）＋ -ura（状態）	draft_unverified
+main	213	degree	de（下へ）＋ gradus（段階・歩み）	draft_unverified
+main	214	flood	flōd（洪水・流れ）	draft_unverified
+main	215	freeze	frēosan（凍る）	draft_unverified
+main	216	reflect	re（戻って）＋ flectere（曲げる）	draft_unverified
+main	217	polite	polire（磨く）	draft_unverified
+main	218	rude	rudis（粗い・未加工の）	draft_unverified
+main	219	lonely	lone（一人の）＋ -ly（性質）	draft_unverified
+main	220	lazy	lazy / lasy（怠惰な；起源に諸説）	draft_unverified
+main	221	strict	stringere（締め付ける）	draft_unverified
+main	222	ugly	uggligr（恐ろしい）	draft_unverified
+main	223	intelligent	inter（間に）＋ legere（選ぶ・読む）＋ -ent（～する）	draft_unverified
+main	224	silly	sǣlig（幸せな・恵まれた）	draft_unverified
+main	225	nervous	nervus（腱・神経）＋ -ous（～を持つ）	draft_unverified
+main	226	awake	a（起動・強意）＋ wake（目覚める）	draft_unverified
+main	227	alone	all（まったく）＋ one（一つ・一人）	draft_unverified
+main	228	attitude	aptus（適した）＋ -itude（状態）	draft_unverified
+main	229	character	kharassein（刻む）＋ -tēr（もの）	draft_unverified
+main	230	characteristic	character（特徴）＋ -istic（～に関する）	draft_unverified
+main	231	feature	facere（作る）＋ -ura（結果）	draft_unverified
+main	232	detail	de（切り離して）＋ tailler（切る）	draft_unverified
+main	233	advantage	avant（前に）＋ -age（状態）	draft_unverified
+main	234	fault	fallere（欺く・誤らせる）	draft_unverified
+main	235	quality	qualis（どのような）＋ -itas（性質）	draft_unverified
+main	236	correct	cor（完全に）＋ regere（導く・正す）	draft_unverified
+main	237	ideal	idea（観念）＋ -al（～に関する）	draft_unverified
+main	238	fair	fæger（美しい・好ましい）；feria（祭日・市）	draft_unverified
+main	239	appropriate	ad（～へ）＋ proprius（自分の）＋ -ate（動詞化）	draft_unverified
+main	240	famous	fama（評判）＋ -ous（～を持つ）	draft_unverified
+main	241	elementary	elementum（基本要素）＋ -ary（～に関する）	draft_unverified
+main	242	major	magnus（大きい）の比較級	draft_unverified
+main	243	matter	materia（材料・木材）	draft_unverified
+main	244	bright	beorht（明るい）	draft_unverified
+main	245	brilliant	brillare（輝く）＋ -ant（～する）	draft_unverified
+main	246	lively	live（生きている）＋ -ly（性質）	draft_unverified
+main	247	comfortable	comfort（力づける）＋ -able（～できる）	draft_unverified
+main	248	pleasant	plaisant（喜ばせる）	draft_unverified
+main	249	convenient	con（一緒に）＋ venire（来る）＋ -ent（～する）	draft_unverified
+main	250	FALSE	fallere（欺く）	draft_unverified
+main	251	terrible	terrere（恐れさせる）＋ -ible（性質）	draft_unverified
+main	252	awful	awe（畏怖）＋ -ful（満ちた）	draft_unverified
+main	253	thin	þynne（薄い）	draft_unverified
+main	254	tight	þēon（引く）の過去分詞系	draft_unverified
+main	255	loose	lauss（自由な・ほどけた）	draft_unverified
+main	256	raw	hrēaw（生の）	draft_unverified
+main	257	empty	ǣmettig（暇な・空いている）	draft_unverified
+main	258	smooth	smōþ（滑らかな）	draft_unverified
+main	259	direct	dis（離れて）＋ regere（まっすぐ導く）	draft_unverified
+main	260	familiar	familia（家族・家の者）＋ -aris（～に関する）	draft_unverified
+main	261	similar	similis（似た）＋ -aris（形容詞化）	draft_unverified
+main	262	differ	dif（離れて）＋ ferre（運ぶ）	draft_unverified
+main	263	vary	varius（多様な）	draft_unverified
+main	264	specific	species（種類）＋ facere（作る）	draft_unverified
+main	265	common	communis（共有の）	draft_unverified
+main	266	unusual	un（否定）＋ usual（通常の）	draft_unverified
+main	267	add	ad（～へ）＋ dare（与える）	draft_unverified
+main	268	increase	in（中へ）＋ crescere（育つ）	draft_unverified
+main	269	reduce	re（戻して）＋ ducere（導く）	draft_unverified
+main	270	divide	di（離れて）＋ videre（分ける）	draft_unverified
+main	271	count	com（一緒に）＋ putare（計算する）；comes（随行者・伯爵）	draft_unverified
+main	272	weigh	wegan（運ぶ・重さを量る）	draft_unverified
+main	273	quarter	quartus（四番目の）	draft_unverified
+main	274	lot	hlot（くじ・割り当て）	draft_unverified
+main	275	pile	pila（柱）；pilus（毛）	draft_unverified
+main	276	rate	rata（定められたもの）；rat（叱る；起源に不明点）	draft_unverified
+main	277	figure	fingere（形作る）	draft_unverified
+main	278	lack	lak（不足・欠陥）	draft_unverified
+main	279	extra	extra（外側に・範囲を越えて）	draft_unverified
+main	280	ready	rǣde（用意のできた）	draft_unverified
+main	281	prepare	pre（前もって）＋ parare（準備する）	draft_unverified
+main	282	adjust	ad（～へ）＋ justus（正しい）	draft_unverified
+main	283	apply	ap（～へ）＋ plicare（折る）	draft_unverified
+main	284	suit	sequi（続く・従う）	draft_unverified
