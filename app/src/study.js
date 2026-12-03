@@ -12,8 +12,8 @@ export function prompts(lesson, mode, sheetFields) {
     const core = sheetFields.includes('explanation') && highlighted(lesson.core);
     const examples = senses.some((sense) => {
       const explanation = sheetFields.includes('explanation') && [sense.relation,sense.note].some(highlighted);
-      return explanation || (sense.examples || []).some((example) => sheetFields.some((field) => highlighted(example[field])) ||
-        (sheetFields.includes('explanation') && highlighted(example.note)));
+      return explanation || (sense.examples || []).some((example) => ['en','ja'].some(field => sheetFields.includes(field) && highlighted(example[field])) ||
+        (sheetFields.includes('explanation') && [example.explanation,example.note].some(highlighted)));
     });
     return core || examples ? [null] : [];
   }
@@ -22,17 +22,41 @@ export function prompts(lesson, mode, sheetFields) {
     .filter((example) => segments(example.en).some((part) => part.highlight));
 }
 
-export function pickStudyWords(catalog, lessons, progress, conditions) {
-  let ids = catalog.filter((entry) => {
+export function studyScope(catalog, classification, conditions) {
+  const { category, book, from = 1, to = Infinity, order } = conditions;
+  const scope = category && category !== 'all' ? classification?.nodes.get(category)?.words || [] :
+    order === 'semantic' ? classification?.ordered || [] : catalog;
+  let items = scope.filter(entry => (!book || entry.book === book) && entry.number >= from && entry.number <= to);
+  if (order === 'number' && category && category !== 'all') {
+    items.sort((a,b) => a.book.localeCompare(b.book) || a.number - b.number);
+  }
+  return items;
+}
+
+export function pickStudyWords(catalog, lessons, progress, conditions, classification) {
+  const ids = studyScope(catalog,classification,conditions).filter((entry) => {
     const saved = progress[entry.id];
-    return (!conditions.book || entry.book === conditions.book) &&
-      entry.number >= conditions.from && entry.number <= conditions.to &&
-      (!conditions.level || (saved?.level || 'new') === conditions.level) &&
+    return (!conditions.level || (saved?.level || 'new') === conditions.level) &&
       (!conditions.bookmarked || saved?.bookmarked) &&
       (!conditions.only || conditions.only.includes(saved?.level || 'new')) &&
       prompts(lessons.get(entry.id), conditions.mode, conditions.sheetFields).length;
   }).map(({ id }) => id);
   return conditions.order === 'random' ? shuffled(ids) : ids;
+}
+
+// Completed ratings stay in place when a new release removes a pending prompt.
+export function refreshSession(session, lessons) {
+  if (!session || session.finished) return session;
+  const { conditions, queue, ratings } = session;
+  const count = id => prompts(lessons.get(id),conditions.mode,conditions.sheetFields).length;
+  const pending = queue.slice(ratings.length);
+  const available = pending.filter(id => count(id));
+  if (!available.length && !ratings.length) return session;
+  const currentChanges = available[0] !== pending[0] || session.card >= count(available[0]);
+  if (available.length === pending.length && !currentChanges) return session;
+  return { ...session, queue:[...queue.slice(0,ratings.length),...available],
+    ...(currentChanges ? { card:0, pending:null, revealed:false } : {}),
+    ...(available.length ? {} : { finished:new Date().toISOString() }) };
 }
 
 function shuffled(ids) {
@@ -66,8 +90,9 @@ export function advance(session, level, questionCount) {
   return { session: next, rating: { id, level: effective } };
 }
 
-export function nextRound(session, all) {
-  const ids = all ? session.all : session.ratings.filter(({ level }) => level !== 'learned').map(({ id }) => id);
+export function nextRound(session, all, lessons) {
+  const candidates = all ? session.all : session.ratings.filter(({ level }) => level !== 'learned').map(({ id }) => id);
+  const ids = lessons ? candidates.filter(id => prompts(lessons.get(id),session.conditions.mode,session.conditions.sheetFields).length) : candidates;
   if (!ids.length) return null;
   return {
     ...session, queue: session.conditions.order === 'random' ? shuffled(ids) : ids,

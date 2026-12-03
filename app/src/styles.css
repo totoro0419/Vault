@@ -208,7 +208,7 @@ main:focus { outline: none; }
 .resume p { color: var(--muted); font-size: .875em; }
 .resume p span { padding-inline: .25em; }
 .book-section { margin-top: 0; }
-.resume + .book-section { margin-top: clamp(16px, 3vw, 28px); }
+.resume + .resume, .resume + .browse-switch { margin-top: clamp(16px, 3vw, 28px); }
 .volume { border-top: 3px solid var(--text); padding-block: .65em 1.05em; }
 .volume + .volume { margin-top: .75em; }
 .volume-name { display: flex; flex-wrap: wrap; gap: .3em .65em; align-items: baseline; justify-content: space-between; margin-bottom: .5em; }
@@ -542,4 +542,37 @@ button.mask[aria-pressed=true] { color: var(--highlight); background: transparen
   .mask:not([aria-pressed=true]) span { visibility: hidden; }
   .mask { border: 1px dashed ButtonText; }
   .global-nav a[aria-current] { text-decoration: underline; }
+}
+
+/* Classification uses the same ruled index as the numbered volumes. */
+.classification-scope { min-width: 0; }
+.classification-count { color: var(--muted); margin: 0 0 .3em; overflow-wrap: anywhere; }
+.classification-count strong { color: var(--text); }
+.classification-scope > progress { display: block; width: 100%; }
+.classification-actions { margin: 1em 0; }
+.classification-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+.classification-list .range-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: .15em .85em;
+  min-height: 3.3em;
+  overflow-wrap: anywhere;
+}
+.classification-list .range-row > span { color: var(--muted); font-size: .85em; }
+.classification-list .chevron { align-self: center; }
+.word-categories { margin: .75em 0; }
+.word-categories > div, .word-categories dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25em .65em; }
+.word-categories dt { color: var(--muted); font-size: .86em; }
+.word-categories dd { margin: 0; min-width: 0; }
+.word-categories a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
+.study-form .scope-range { border: 0; margin: .5em 0; padding: 0; }
+.study-form .stacked select, .review-actions select { width: 100%; min-width: 0; text-overflow: ellipsis; }
+.review-actions { margin-block: 1em; }
+.review-actions .filters { max-width: 100%; }
+.review-actions .filters > label { min-width: 0; max-width: min(30em, 100%); }
+.quiz-scope { margin: 0 0 .5em; }
+@media (max-width: 540px) {
+  .classification-list .range-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .classification-list .range-row > span { grid-row: 2; }
+  .classification-list .chevron { grid-column: 2; grid-row: 1 / 3; }
 }

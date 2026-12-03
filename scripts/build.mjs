@@ -28,17 +28,9 @@ if (fixture) {
     pack = gettingStarted;
   }
 }
-let taxonomy = { version: 1, partsOfSpeech: [] };
-if (!fixture) {
-  const directory = 'content/semantic-classification-v1/';
-  taxonomy = JSON.parse(await read(directory + 'taxonomy.json'));
-  const semantic = prepareClassification(JSON.parse(await read(directory + 'words.json')), taxonomy, catalog);
-  catalog = semantic.catalog;
-  adaptContent(pack, catalog); // Validate existing complete lessons before filling missing entries.
-  const complete = new Set(pack.words.map(w => w.id));
-  pack = { ...pack, contentVersion: pack.contentVersion === 'unreleased' ? 'core-classification-v1' : pack.contentVersion,
-    words: [...pack.words, ...semantic.words.filter(w => !complete.has(w.id))] };
-}
+const classificationDir = 'content/semantic-classification-v1/';
+const taxonomy = JSON.parse(await read(classificationDir + 'taxonomy.json'));
+catalog = prepareClassification(JSON.parse(await read(classificationDir + 'words.json')), taxonomy, catalog);
 adaptContent(pack, catalog);
 
 const assets = {

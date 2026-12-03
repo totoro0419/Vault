@@ -1,6 +1,7 @@
 import { adaptContent, books, makeSearchIndex, modes } from './catalog.js';
+import { indexClassification } from './classification.js';
 import { defaults, emptyState, openStore, palettes, readBackup } from './store.js';
-import { advance, begin, nextRound, pickStudyWords, prompts, roundRecord } from './study.js';
+import { advance, begin, nextRound, pickStudyWords, prompts, refreshSession, roundRecord, studyScope } from './study.js';
 import {
   bookmarks, bookPage, bookRange, detailUrl, home, library, missing, records, resultView, review,
   searchView, sessionView, settings, studySetup, url, voiceSelect, word, wordList, semanticView,
@@ -20,7 +21,7 @@ const isFixture = Boolean(document.body.dataset.fixture);
 const supportsSpeech = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 const broadcast = 'BroadcastChannel' in window ? new BroadcastChannel(`vault:${location.pathname.replace(/index\.html$/, '')}:${isFixture}`) : null;
 const byId = new Map();
-let catalog, lessons, store, state, sources, version, index, taxonomy;
+let catalog, lessons, store, state, sources, version, index, classification;
 let current, readingTimer, statusTimer, formTimer, updateAvailable, worker, installEvent;
 let offline = 'オフライン教材を確認しています…';
 let touch;
@@ -102,8 +103,16 @@ function voices() {
   return supportsSpeech ? speechSynthesis.getVoices().filter((voice) => /^en(?:-|_|\b)/i.test(voice.lang)) : [];
 }
 
+function browseRoute({name,params}) {
+  if (['home','library'].includes(name) && ['semantic','number'].includes(params.view)) return params.view;
+  if (name === 'semantic') return 'semantic';
+  if (['book','words'].includes(name)) return 'number';
+}
+
 function context() {
-  return { ...current, catalog, lessons, byId, state, sources, version, taxonomy, speech:supportsSpeech, voices:voices(),
+  const view = browseRoute(current);
+  const displayState = view ? { ...state,prefs:{ ...state.prefs,browse:view } } : state;
+  return { ...current, catalog, lessons, byId, state:displayState, sources, version, classification, speech:supportsSpeech, voices:voices(),
     offline, canUpdate:Boolean(worker), install:Boolean(installEvent), searchIndex:() => index ??= makeSearchIndex(catalog,lessons) };
 }
 
@@ -132,7 +141,8 @@ function render({ keep = false, focus = false } = {}) {
     ? current.parts[0] : readingBook;
   const last = byId.get(state.readByBook?.[book] || state.reading);
   const range = bookRange(book,last?.book === book ? last.number : 1);
-  nav.querySelector('[data-nav=library]').href = url('words/' + book,range);
+  nav.querySelector('[data-nav=library]').href = (browseRoute(current) || state.prefs.browse) === 'number'
+    ? url('words/' + book,range) : url('semantic');
   const group = navGroup[current.name] || current.name;
   navTargets.forEach((item) => {
     if (item.dataset.nav === group) item.setAttribute('aria-current','page');
@@ -158,8 +168,8 @@ function render({ keep = false, focus = false } = {}) {
       return;
     }
   }
-  if (current.name === 'words' && /^\d+$/.test(current.params.at || '')) {
-    const id = current.parts[0] + ':' + Number(current.params.at);
+  if (['words','semantic'].includes(current.name) && current.params.at) {
+    const id = current.name === 'words' ? current.parts[0] + ':' + Number(current.params.at) : current.params.at;
     const row = [...main.querySelectorAll('[data-word-link]')].find((el) => el.dataset.wordLink === id);
     if (row) {
       row.scrollIntoView({ block:'center' });
@@ -219,13 +229,28 @@ function handleRoute() {
   if (previous?.wordId && previous.wordId !== next.wordId) savePosition(previous.wordId,scrollY);
   current = next;
   const entry = byId.get(next.wordId);
-  if (entry && (state.reading !== entry.id || state.readByBook?.[entry.book] !== entry.id)) {
-    void change((draft) => {
-      draft.readByBook ||= {};
-      const last = byId.get(draft.reading);
-      if (last) draft.readByBook[last.book] ||= last.id;
-      draft.readByBook[entry.book] = entry.id;
-      draft.reading = entry.id;
+  const view = browseRoute(next);
+  const requested = next.params.category;
+  const scope = classification.nodes.get(requested) || classification.display.get(requested);
+  const semantic = entry && (requested === 'all' || scope?.words.includes(entry));
+  const readingContext = entry ? {
+    view:semantic ? 'semantic' : 'number',
+    params:Object.fromEntries(Object.entries(next.params).filter(([key]) =>
+      (key === 'category' && semantic) || ['from','to','order','level','hide','bounded'].includes(key))),
+  } : null;
+  const changedReading = entry && (state.reading !== entry.id ||
+    JSON.stringify(state.readingContext) !== JSON.stringify(readingContext));
+  if (changedReading || (view && view !== (state.prefs.browse || defaults.browse))) {
+    void change(draft => {
+      if (view) draft.prefs.browse = view;
+      if (changedReading) {
+        draft.readByBook ||= {};
+        const last = byId.get(draft.reading);
+        if (last) draft.readByBook[last.book] ||= last.id;
+        draft.readByBook[entry.book] = entry.id;
+        draft.reading = entry.id;
+        draft.readingContext = readingContext;
+      }
       return draft;
     },{ render:false });
   }
@@ -253,8 +278,10 @@ function getStudyConditions(form) {
   const data = new FormData(form);
   const inputs = Object.fromEntries(data);
   const level = inputs.level;
+  const book = Object.hasOwn(books,inputs.scope) ? inputs.scope : '';
   return {
-    book:inputs.book, from:Number(inputs.from), to:Number(inputs.to), order:inputs.order,
+    book, from:book ? Number(inputs.from) : 1, to:book ? Number(inputs.to) : books.main.count, order:inputs.order,
+    ...(book ? {} : {category:inputs.scope}),
     level:['weak','notLearned'].includes(level) ? '' : level, bookmarked:Boolean(inputs.saved), mode:inputs.mode,
     only:level === 'weak' ? ['unsure','missed'] : level === 'notLearned' ? ['new','unsure','missed'] : null,
     sheetFields:data.getAll('sheetFields'), narrowRounds:Boolean(inputs.narrow),
@@ -263,14 +290,14 @@ function getStudyConditions(form) {
 
 function updateEligibility() {
   const form = main.querySelector('[data-form=study]');
-  if (!form || !lessons.size) return;
+  if (!form) return;
   const conditions = getStudyConditions(form);
   const valid = form.checkValidity() && conditions.to >= conditions.from;
-  const count = valid ? pickStudyWords(catalog,lessons,state.progress,conditions).length : 0;
-  const scoped = valid ? catalog.filter((entry) => (!conditions.book || conditions.book === entry.book) && entry.number >= conditions.from && entry.number <= conditions.to) : [];
-  const unfinished = scoped.filter(({ id }) => !lessons.has(id)).length;
+  const count = valid ? pickStudyWords(catalog,lessons,state.progress,conditions,classification).length : 0;
+  const scoped = valid ? studyScope(catalog,classification,conditions) : [];
+  const unfinished = scoped.filter(({ id }) => !prompts(lessons.get(id),conditions.mode,conditions.sheetFields).length).length;
   form.querySelector('#eligible').textContent = valid
-    ? `出題可能 ${count} 語${unfinished ? ` · 指定範囲の教材制作中 ${unfinished} 語` : ''}`
+    ? `出題可能 ${count} 語${unfinished ? ` · この形式の教材なし ${unfinished} 語` : ''}`
     : '開始・終了番号と出題形式を確認してください。';
   form.querySelector('button[type=submit]').disabled = count < 1;
 }
@@ -310,13 +337,16 @@ async function submit(event) {
     const [from,to] = range.split(':');
     return go(path,{ ...filters,from,to });
   }
-  if (id === 'review') return go(id,values);
+  if (id === 'review') {
+    const {scope,kind,previous,from,to} = values;
+    return go(id,Object.hasOwn(books,scope) ? {kind,book:scope,...(previous === scope ? {from,to} : {})} : {kind,category:scope});
+  }
   if (id === 'page') return go(path,{ ...current.params,...values });
   if (id !== 'study') return;
 
   const conditions = getStudyConditions(form);
   if (conditions.from > conditions.to) return formError(form,'終了番号は開始番号以上にしてください。');
-  const ids = pickStudyWords(catalog,lessons,state.progress,conditions);
+  const ids = pickStudyWords(catalog,lessons,state.progress,conditions,classification);
   if (!ids.length) return formError(form,'出題できる単語がありません。条件を変更してください。');
   const prior = state.session;
   if (prior && !prior.finished && !confirm('中断した学習を終了し、新しい学習を始めますか？ 評価済みの単語の状態は保存されます。')) return;
@@ -336,13 +366,19 @@ async function changeInput(event) {
     return;
   }
   if (target.form?.dataset.form === 'study') {
-    if (name === 'book') {
-      const max = books[value]?.count || books.main.count;
-      const { from,to } = target.form.elements;
-      const oldMax = Number(to.max);
-      from.max = to.max = max;
-      if (Number(from.value) > max) from.value = max;
-      if (Number(to.value) > max || Number(to.value) === oldMax) to.value = max;
+    if (name === 'scope') {
+      const numbered = Object.hasOwn(books,value);
+      const range = target.form.querySelector('[data-number-range]');
+      range.hidden = !numbered;
+      range.querySelector('fieldset').disabled = !numbered;
+      if (numbered) {
+        const { from,to } = target.form.elements;
+        const max = books[value].count;
+        from.max = to.max = max;
+        from.value = 1;
+        to.value = max;
+      }
+      if (!state.prefs.order) target.form.elements.order.value = numbered ? 'number' : 'semantic';
     }
     updateEligibility();
     return;
@@ -478,7 +514,7 @@ async function rate(level) {
 async function repeat(all) {
   const prior = state.session;
   if (!prior?.finished) return;
-  const session = nextRound(prior,all);
+  const session = nextRound(prior,all,lessons);
   if (!session) return;
   const success = await change((draft) => {
     if (sameCard(draft.session,prior) && draft.session.finished) draft.session = session;
@@ -503,6 +539,13 @@ async function exportBackup() {
   }
 }
 
+function reconcileSession(draft) {
+  const resumed = refreshSession(draft.session,lessons);
+  if (resumed && resumed !== draft.session && resumed.finished) draft.history.push(roundRecord(resumed));
+  draft.session = resumed;
+  return draft;
+}
+
 async function restore(file) {
   let snapshot;
   try {
@@ -512,7 +555,7 @@ async function restore(file) {
     return;
   }
   if (!confirm('現在の学習記録・設定を、このバックアップの内容に置き換えますか？')) return;
-  if (await change(() => snapshot)) note('バックアップを復元しました。');
+  if (await change(() => reconcileSession(snapshot))) note('バックアップを復元しました。');
 }
 
 async function action(event) {
@@ -764,13 +807,17 @@ try {
     fetchAsset('catalog.json','json'), fetchAsset('lessons.json','json'), fetchAsset('SOURCES.md','text'), openStore(), fetchAsset('taxonomy.json','json'),
   ]);
   catalog = entries;
-  taxonomy = semanticTaxonomy;
+  classification = indexClassification(semanticTaxonomy,catalog);
   lessons = adaptContent(pack,catalog);
   version = pack.contentVersion === 'unreleased' ? '制作中' : pack.contentVersion;
   sources = sourceText;
   for (const item of entries) byId.set(item.id,item);
   store = opened;
   state = await store.read();
+  if (refreshSession(state.session,lessons) !== state.session) {
+    state = await store.update(reconcileSession);
+    broadcast?.postMessage(state.updated);
+  }
   current = readRoute();
   attachEvents();
   handleRoute();

@@ -1,45 +1,61 @@
-// Import the authored semantic classification without changing original word IDs or meanings.
+// Join the authored classification to the catalog by original word ID.
 export function prepareClassification(source, taxonomy, catalog) {
   if (source?.schemaVersion !== 1 || taxonomy?.version !== 1 || !Array.isArray(source.words) || !Array.isArray(taxonomy.partsOfSpeech)) throw new Error('意味分類の形式が不正です');
   const original = new Map(catalog.map(e => [e.id,e]));
   const categories = new Set(taxonomy.partsOfSpeech.flatMap(p => p.groups.flatMap(g => g.categories.map(c => c.id))));
-  const seen = new Set(), orders = new Set();
-  const records = source.words.map(row => {
+  const assignments = new Map();
+  const orders = new Set();
+  for (const row of source.words) {
     const id = row.section + ':' + row.id;
     const entry = original.get(id);
-    if (!entry || seen.has(id) || entry.headword !== row.word || !Array.isArray(row.cores) ||
-        row.cores.some(c => typeof c !== 'string' || !c.trim()) || !categories.has(row.primaryCategory) ||
+    if (!entry || assignments.has(id) || entry.headword !== row.word || !categories.has(row.primaryCategory) ||
         !Array.isArray(row.secondaryCategories) || row.secondaryCategories.some(c => !categories.has(c)) ||
         !Number.isInteger(row.order) || row.order < 1 || row.order > catalog.length || orders.has(row.order)) {
       throw new Error('意味分類の不整合: ' + id);
     }
-    seen.add(id); orders.add(row.order);
-    return { entry, row };
+    assignments.set(id, row);
+    orders.add(row.order);
+  }
+  if (assignments.size !== catalog.length) throw new Error('意味分類の収録語数が一致しません');
+  return catalog.map(entry => {
+    const { primaryCategory, order, secondaryCategories } = assignments.get(entry.id);
+    return { ...entry, semanticCategory:primaryCategory, semanticOrder:order, secondaryCategories };
   });
-  if (seen.size !== catalog.length) throw new Error('意味分類の収録語数が一致しません');
-  const lookup = new Map(records.map(({entry,row}) => [entry.id,row]));
-  return {
-    catalog: catalog.map(e => ({ ...e, semanticCategory: lookup.get(e.id).primaryCategory, semanticOrder: lookup.get(e.id).order, secondaryCategories: lookup.get(e.id).secondaryCategories })),
-    words: records.filter(({row}) => row.cores.length).map(({entry,row}) => ({ ...entry, core: row.cores.join(' ／ '), senses: [], stage: 'core-only' })),
+}
+
+export function indexClassification(taxonomy, catalog) {
+  const nodes = new Map();
+  const roots = [];
+  const display = new Map();
+  const labels = new Map();
+  const add = (item, parent = null) => {
+    const node = { id:item.id, label:item.label, parent, children:[], words:[] };
+    nodes.set(node.id,node);
+    (parent ? parent.children : roots).push(node);
+    return node;
   };
-}
-export function semanticEntries(catalog, id) {
-  if (!id) return [];
-  return catalog.filter(e => e.semanticCategory && (e.semanticCategory === id ||
-    (id.length === 1 && e.semanticCategory.startsWith(id)) ||
-    (id.length === 3 && e.semanticCategory.startsWith(id + '.'))))
+  for (const part of taxonomy.partsOfSpeech) {
+    const root = add(part);
+    for (const group of part.groups) {
+      const branch = part.displayDepth === 1 ? root : add(group,root);
+      for (const category of group.categories) {
+        labels.set(category.id,category.label);
+        display.set(category.id, part.displayDepth === 1 ? root : add(category,branch));
+      }
+    }
+  }
+
+  const ordered = catalog.filter(entry => display.has(entry.semanticCategory))
     .sort((a,b) => a.semanticOrder - b.semanticOrder);
+  for (const entry of ordered) {
+    for (let node = display.get(entry.semanticCategory); node; node = node.parent) node.words.push(entry);
+  }
+
+  return { nodes, roots, display, labels, ordered };
 }
-export function semanticNodes(taxonomy) {
-  return (taxonomy?.partsOfSpeech || []).flatMap(p => [
-    { id:p.id,label:p.label,children:p.displayDepth === 1 ? [] : p.groups.map(g=>g.id),parent:null },
-    ...p.groups.flatMap(g => [
-      { id:g.id,label:g.label,children:g.categories.map(c=>c.id),parent:p.id },
-      ...g.categories.map(c=>({ id:c.id,label:c.label,children:[],parent:g.id })),
-    ]),
-  ]);
-}
-export function displayCategory(taxonomy, category) {
-  const part = taxonomy?.partsOfSpeech?.find(p => category?.startsWith(p.id));
-  return part?.displayDepth === 1 ? part.id : category;
+
+export function categoryTrail(node) {
+  const trail = [];
+  for (; node; node = node.parent) trail.unshift(node);
+  return trail;
 }

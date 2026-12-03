@@ -8,11 +8,11 @@ export const defaults = {
   theme: 'light', colors: palettes.light, size: 16, leading: 1.7,
   sections: ['core','origin','meaning','usage','comparison','family','summary'],
   sheet: false, sheetFields: ['en','ja','explanation'],
-  order: 'number', mode: 'en', narrowRounds: true, speed: 1, voice: '',
+  order: '', browse: 'semantic', mode: 'en', narrowRounds: true, speed: 1, voice: '',
 };
 
 export function emptyState() {
-  return { version: 1, prefs: structuredClone(defaults), progress: {}, history: [], session: null, reading: null, readByBook: {}, positions: {}, updated: 0 };
+  return { version: 1, prefs: structuredClone(defaults), progress: {}, history: [], session: null, reading: null, readingContext: null, readByBook: {}, positions: {}, updated: 0 };
 }
 
 const inRange = (value, min, max) => typeof value === 'number' && value >= min && value <= max;
@@ -30,7 +30,7 @@ function validConditions(c) {
   return c && ['', 'basic','main'].includes(c.book) &&
     Number.isInteger(c.from) && Number.isInteger(c.to) && c.from > 0 && c.to >= c.from &&
     ['', ...statuses].includes(c.level) && typeof c.bookmarked === 'boolean' &&
-    ['number','random'].includes(c.order) && ['en','ja','core','cloze','sheet'].includes(c.mode) &&
+    ['semantic','number','random'].includes(c.order) && (c.category == null || validCategory(c.category)) && ['en','ja','core','cloze','sheet'].includes(c.mode) &&
     Array.isArray(c.sheetFields) && c.sheetFields.every((value) => sheetKinds.includes(value)) &&
     (c.only == null || (Array.isArray(c.only) && c.only.every((value) => statuses.includes(value)))) &&
     typeof c.narrowRounds === 'boolean';
@@ -54,6 +54,12 @@ function validSession(s) {
     (s.pending == null || statuses.slice(1).includes(s.pending));
 }
 
+const validCategory = (value) => typeof value === 'string' && /^(all|[A-Z](?:\d{2}(?:\.\d+)?)?)$/.test(value);
+function validReadingContext(context) {
+  return context && ['semantic','number'].includes(context.view) && context.params &&
+    Object.entries(context.params).every(([key,value]) => ['category','from','to','order','level','hide','bounded'].includes(key) && typeof value === 'string');
+}
+
 export function readBackup(raw) {
   const data = raw?.vaultBackup === 1 ? raw.data : raw;
   const p = data?.prefs;
@@ -63,7 +69,7 @@ export function readBackup(raw) {
     inRange(p.size, 14, 24) && inRange(p.leading, 1.35, 2.2) && inRange(p.speed, 0.5, 1.5) &&
     Array.isArray(p.sections) && p.sections.every((key) => defaults.sections.includes(key)) &&
     Array.isArray(p.sheetFields) && p.sheetFields.every((key) => sheetKinds.includes(key)) &&
-    ['number','random'].includes(p.order) && ['en','ja','core','cloze','sheet'].includes(p.mode) &&
+    ['','semantic','number','random'].includes(p.order) && (p.browse == null || ['semantic','number'].includes(p.browse)) && ['en','ja','core','cloze','sheet'].includes(p.mode) &&
     typeof p.narrowRounds === 'boolean' && typeof p.sheet === 'boolean' && typeof p.voice === 'string';
   if (data?.version !== 1 || !validPrefs || !map(data.progress) ||
       !Object.entries(data.progress).every(([id, item]) => knownId(id) && statuses.includes(item?.level) &&
@@ -71,6 +77,7 @@ export function readBackup(raw) {
       !Array.isArray(data.history) || !data.history.every((record) => validRound(record) && date(record.finished)) ||
       (data.session !== null && !validSession(data.session)) ||
       (data.reading !== null && !knownId(data.reading)) ||
+      (data.readingContext != null && !validReadingContext(data.readingContext)) ||
       (data.readByBook != null && (!map(data.readByBook) || !Object.entries(data.readByBook).every(([book,id]) =>
         ['basic','main'].includes(book) && knownId(id) && id.startsWith(book + ':')))) || !map(data.positions) ||
       !Object.entries(data.positions).every(([id, value]) => knownId(id) && Number.isFinite(value) && value >= 0)) {

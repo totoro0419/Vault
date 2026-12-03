@@ -1,6 +1,6 @@
 import { books, levels, modes, sectionLabels, normalize, plainText, segments, translations, search } from './catalog.js';
-import { prompts } from './study.js';
-import { semanticEntries, semanticNodes, displayCategory } from './classification.js';
+import { prompts, studyScope } from './study.js';
+import { categoryTrail } from './classification.js';
 import { palettes } from './store.js';
 
 export const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
@@ -26,6 +26,7 @@ const select = (name, options, value, attr = '') =>
   `<select name="${name}" ${attr}>${Object.entries(options).map(([key, label]) =>
     `<option value="${esc(key)}"${selected(String(value) === key)}>${esc(label)}</option>`).join('')}</select>`;
 const bookOptions = { '': '全教材', basic: books.basic.label, main: books.main.label };
+const studyOrders = { semantic:'分類順', number:'番号順', random:'ランダム' };
 const levelOptions = { '': 'すべて', ...levels };
 const matchNames = ['完全一致', '前方一致', '部分一致'];
 const empty = (message) => `<p class="notice">${esc(message)}</p>`;
@@ -50,14 +51,16 @@ export function home(c) {
     ${title('英単語帳','',`<p class="title-aside"><strong>${n(catalog.length)}</strong><span>収録語</span></p>`)}
     <div class="home-layout">
       <div>
-        ${active || last ? `<section class="resume">
-          <div><h2>${active ? '学習を再開' : '前回の続き'}</h2><p>${active
-            ? `${esc(modes[active.conditions.mode])} · ${active.round}周目 · 残り${active.queue.length-active.ratings.length}語`
-            : `${books[last.book].label} <span>${num(last.number)}</span> <strong lang="en">${esc(last.headword)}</strong>`}</p></div>
-          ${active ? link('session','再開する',{ style:'primary' })
-            : `<a class="primary" href="${detailUrl(last)}">続きを読む</a>`}
+        ${active ? `<section class="resume">
+          <div><h2>学習を再開</h2><p>${esc(modes[active.conditions.mode])} · ${active.round}周目 · 残り${active.queue.length-active.ratings.length}語</p></div>
+          ${link('session','再開する',{ style:'primary' })}
         </section>` : ''}
-        <section class="book-section" aria-label="収録教材">${volumes(c)}</section>
+        ${last ? `<section class="resume">
+          <div><h2>前回の続き</h2><p>${books[last.book].label} <span>${num(last.number)}</span> <strong lang="en">${esc(last.headword)}</strong></p></div>
+          <a class="button" href="${esc(detailUrl(last,state.readingContext?.params))}">続きを読む</a>
+        </section>` : ''}
+        ${browseSwitch(c)}
+        <section class="book-section" aria-label="収録教材">${c.state.prefs.browse === 'number' ? volumes(c) : classificationBody(c)}</section>
       </div>
       <aside class="home-aside">
         <section>
@@ -67,7 +70,7 @@ export function home(c) {
         </section>
         <section>${sectionTitle('学習メニュー')}
           <div class="editorial-menu">
-            ${link('study','暗記・テスト')}${link('review','復習・周回')}${link('bookmarks','ブックマーク')}${link('records','学習記録')}
+            ${state.prefs.browse === 'number' ? link('study','暗記・テスト') + link('review','復習・周回') : ''}${link('bookmarks','ブックマーク')}${link('records','学習記録')}
           </div>
         </section>
       </aside>
@@ -98,11 +101,12 @@ function volumes(c) {
         ${link('book/' + id,'範囲を選ぶ',{ style:'button' })}
       </div>
     </section>`;
-  }).join('')}</div>${c.taxonomy?.partsOfSpeech?.length ? `<section class="volume"><div class="volume-name"><h2>意味分類</h2><span>全${n(c.catalog.length)}語 · 基礎編・本編を統合</span></div>${link('semantic','品詞・意味で読む',{ style:'volume-open' })}</section>` : ''}`;
+  }).join('')}</div>`;
 }
 
 export function library(c) {
-  return `${title('教材目次')}${volumes(c)}`;
+  const view = c.params.view || c.state.prefs.browse;
+  return view === 'number' ? `${title('単語帳')}${browseSwitch(c,'number')}${volumes(c)}` : semanticView(c);
 }
 
 export function bookRange(book, number) {
@@ -135,7 +139,7 @@ export function bookPage(c, book) {
     return `<a class="range-row" href="${esc(url('words/' + book,{ from,to }))}"><span>${rangeLabel({ from,to })}</span><span>習得 ${count} / ${to-from+1}</span></a>`;
   }).join('');
   const last = lastInBook(c,book);
-  return `<div class="breadcrumb">${link('library','教材目次')}</div>
+  return `<div class="breadcrumb">${link('library','番号順',{ params:{ view:'number' } })}</div>
     ${title(info.label,'',`<p class="title-aside"><strong>${n(info.count)}</strong><span>収録語</span></p>`)}
     <section class="book-index">
       ${sectionTitle('範囲を選ぶ',`${info.unit}語ずつ`)}
@@ -218,14 +222,14 @@ export function wordList(c, book) {
   const currentRange = from + ':' + to;
   if (index === -1) options[currentRange] = '指定範囲 ' + rangeLabel({ from,to });
   const currentPage = at ? Math.max(1,Math.floor(items.findIndex((e) => e.number === Number(at))/books[book].unit)+1) : params.page;
-  return `<div class="breadcrumb">${link('library','教材目次')}<span>›</span>${link('book/' + book,'範囲の目次')}</div>
+  return `<div class="breadcrumb">${link('library','番号順',{ params:{ view:'number' } })}<span>›</span>${link('book/' + book,'範囲の目次')}</div>
     ${title('単語一覧','',link('study','この範囲で暗記',{ params:{ book,from,to },style:'button' }))}
     <nav class="sub-nav list-books" aria-label="教材の切り替え">
       ${['main','basic'].map((id) => {
         const range = bookRange(id,lastInBook(c,id)?.number || 1);
         return `<a href="${esc(url('words/' + id,range))}"${id === book ? ' aria-current="page"' : ''}>${books[id].label}</a>`;
       }).join('')}
-      ${c.taxonomy?.partsOfSpeech?.length ? link('semantic','意味分類') : ''}
+      ${link('semantic','意味分類')}
     </nav>
     <form data-form="list" data-path="${path}" class="filters list-filters">
       <label>範囲${select('range',options,currentRange,'data-submit')}</label>
@@ -233,7 +237,7 @@ export function wordList(c, book) {
       <label>習得状態${select('level',levelOptions,c.params.level || '','data-submit')}</label>
       ${checkbox('hide','日本語を隠す','1',c.params.hide === '1','data-submit')}
     </form>
-    ${paginate({ ...c,params:{ ...params,page:currentPage } },items,path,{ limit:books[book].unit,showBook:false,hideJapanese:c.params.hide === '1',params,mark:true,current:at ? book + ':' + Number(at) : undefined })}
+    ${paginate({ ...c,params:{ ...params,page:currentPage } },items,path,{ limit:books[book].unit,showBook:false,hideJapanese:c.params.hide === '1',params:{ ...params,bounded:'1' },mark:true,current:at ? book + ':' + Number(at) : undefined })}
     ${index !== -1 ? `<nav class="chapter-nav" aria-label="単語範囲">
       ${ranges[index-1] ? link(path,'前の範囲',{ params:{ ...params,...ranges[index-1],page:1 },style:'button' }) : ''}
       ${ranges[index+1] ? link(path,'次の範囲',{ params:{ ...params,...ranges[index+1],page:1 },style:'button' }) : ''}
@@ -308,25 +312,64 @@ function neighbor(entry, params, name) {
     : `<button type="button" disabled>${name === 'prev' ? '前の単語' : '次の単語'}</button>`;
 }
 
+function browseSwitch(c, view = c.state.prefs.browse) {
+  const home = c.name === 'home';
+  const semantic = home ? url('home',{view:'semantic'}) : url('semantic');
+  const number = url(home ? 'home' : 'library',{view:'number'});
+  return `<nav class="sub-nav browse-switch" aria-label="表示方式">
+    <a href="${semantic}"${view !== 'number' ? ' aria-current="page"' : ''}>意味分類</a>
+    <a href="${number}"${view === 'number' ? ' aria-current="page"' : ''}>番号順</a>
+  </nav>`;
+}
+
+function semanticPath(id) {
+  return id && id !== 'all' ? 'semantic/' + id : 'semantic';
+}
+
+function categoryBreadcrumb(node, active) {
+  return `<nav class="breadcrumb" aria-label="現在の分類">
+    ${link('semantic','意味分類')}${categoryTrail(node).map(item =>
+      '<span aria-hidden="true">›</span>' + (active && item === node
+        ? `<span aria-current="page">${esc(item.label)}</span>` : link(semanticPath(item.id),item.label))).join('')}
+  </nav>`;
+}
+
+function classificationBody(c, node) {
+  const category = node?.id || 'all';
+  const path = semanticPath(category);
+  const items = node?.words || c.classification.ordered;
+  const children = (node?.children || c.classification.roots).filter(child => child.words.length);
+  const learned = stats(items,c.state.progress).learned;
+  const rate = items.length ? (learned / items.length * 100).toFixed(1) : '0.0';
+  const showingWords = !children.length || c.params.list === '1';
+  const index = items.findIndex(entry => entry.id === c.params.at);
+  const page = index >= 0 ? Math.floor(index/pageSize)+1 : c.params.page;
+  return `<section class="classification-scope">
+    ${c.name === 'home' ? '' : `<p class="classification-count"><strong>${n(items.length)} 語</strong> · 習得 ${n(learned)} 語（${rate}%） · 未習得 ${n(items.length-learned)} 語</p>
+    ${meter(learned,items.length,'習得率')}`}
+    <div class="actions classification-actions">
+      ${items.length ? `<a class="button primary" href="${esc(detailUrl(items[0],{category}))}">まとめて読む</a>` : ''}
+      ${link('study','暗記・テスト',{params:{category},style:'button'})}
+      ${link('review','復習',{params:{category,kind:'unlearned'},style:'button'})}
+      ${children.length ? link(path,showingWords ? '分類に戻る' : '単語一覧',{params:showingWords ? {} : {list:'1'},style:'button'}) : ''}
+    </div>
+    ${showingWords ? paginate({ ...c,params:{ ...c.params,at:undefined,page } },items,path,{mark:true,params:{category},current:c.params.at})
+      : `<ul class="classification-list">${children.map(child => {
+        const count = stats(child.words,c.state.progress).learned;
+        const percent = (count / child.words.length * 100).toFixed(1);
+        return `<li><a class="range-row" href="${esc(url(semanticPath(child.id)))}"><strong>${esc(child.label)}</strong><span>${n(child.words.length)} 語 · 習得 ${n(count)} 語（${percent}%）</span><i class="chevron" aria-hidden="true"></i></a></li>`;
+      }).join('')}</ul>`}
+  </section>`;
+}
+
 export function semanticView(c) {
-  const nodes = semanticNodes(c.taxonomy);
-  if (!nodes.length) return missing('意味分類は未収録です。');
-  const byNode = new Map(nodes.map(x => [x.id,x]));
-  const id = c.parts[0] || '';
-  const node = byNode.get(id);
-  if (id && !node) return missing('分類が見つかりません。');
-  const ancestors = [];
-  for (let parent = node?.parent; parent; parent = byNode.get(parent)?.parent) ancestors.unshift(byNode.get(parent));
-  const items = id ? semanticEntries(c.catalog,id) : c.catalog;
-  const children = (node ? node.children.map(key=>byNode.get(key)) : nodes.filter(x=>!x.parent))
-    .map(x=>({ ...x,count:semanticEntries(c.catalog,x.id).length })).filter(x=>x.count);
-  const trail = [link('library','教材目次'),link('semantic','意味分類'),...ancestors.map(x=>link('semantic/'+x.id,x.label))].join('<span>›</span>');
-  return '<div class="breadcrumb">' + trail + '</div>' +
-    title(node?.label || '意味分類','',link('library','番号順の教材',{style:'button'})) +
-    '<p class="notice">基礎編・本編の原番号を維持し、主分類と制作済みの配列順で表示します。</p>' +
-    (children.length ? '<section class="book-index">' + sectionTitle('分類を選ぶ',n(items.length)+'語') +
-      children.map(x=>'<a class="range-row" href="'+esc(url('semantic/'+x.id))+'"><span>'+esc(x.label)+'</span><span>'+n(x.count)+' 語</span></a>').join('')+'</section>'
-      : paginate(c,items,'semantic/'+id,{mark:true,params:{category:id}}));
+  const id = c.parts[0];
+  const node = c.classification.nodes.get(id) || c.classification.display.get(id);
+  if (id && id !== 'all' && !node?.words.length) return missing('分類が見つかりません。');
+  return `${node ? categoryBreadcrumb(node,true) : ''}
+    ${title(node?.label || '意味分類')}
+    ${node ? '' : browseSwitch(c,'semantic')}
+    ${classificationBody(c,node)}`;
 }
 
 export function word(c, entry) {
@@ -338,8 +381,9 @@ export function word(c, entry) {
   const bookId = books[book];
   const range = bookRange(book,number);
   const { from,to,items: numberedItems } = listConditions(c,book,range);
-  const requestedCategory = c.params.category;
-  const classified = requestedCategory ? semanticEntries(c.catalog,requestedCategory) : [];
+  const requestedNode = c.classification.nodes.get(c.params.category) || c.classification.display.get(c.params.category);
+  const requestedCategory = requestedNode?.id || (c.params.category === 'all' ? 'all' : undefined);
+  const classified = requestedCategory === 'all' ? c.classification.ordered : requestedNode?.words || [];
   const semantic = classified.some(e=>e.id===id);
   const items = semantic ? classified : numberedItems;
   const { page,at,...otherFilters } = c.params;
@@ -347,7 +391,7 @@ export function word(c, entry) {
   const outOfRange = number < from || number > to;
   const list = { ...readingFilters,...(outOfRange ? range : { from,to }),at:number };
   const index = items.findIndex((item) => item.id === id);
-  const natural = !semantic && !readingFilters.level && readingFilters.order !== 'alpha' && from === range.from && to === range.to;
+  const natural = !semantic && !readingFilters.level && readingFilters.order !== 'alpha' && from === range.from && to === range.to && readingFilters.bounded !== '1';
   const adj = index >= 0 && !natural ? [items[index-1],items[index+1]] :
     [c.byId.get(book + ':' + (number-1)),c.byId.get(book + ':' + (number+1))];
   const neighborParams = (entry) => {
@@ -359,11 +403,15 @@ export function word(c, entry) {
   const blocks = lesson ? lessonSections(lesson,prefs,c.speech) : [];
   const saved = state.progress[id]?.bookmarked;
   const headerFields = lesson && prefs.sheet ? prefs.sheetFields : [];
-  const category = displayCategory(c.taxonomy,entry.semanticCategory);
-  const categoryNode = semanticNodes(c.taxonomy).find(x=>x.id===category);
-  const backPath = semantic ? 'semantic/'+requestedCategory : 'words/'+book;
-  const backParams = semantic ? {page:Math.floor(Math.max(index,0)/60)+1} : list;
-  return `<div class="breadcrumb">${semantic ? link('semantic','意味分類') : link('book/' + book,bookId.label)}<span>›</span>${link(backPath,'単語一覧',{ params:backParams })}</div>
+  const primary = c.classification.display.get(entry.semanticCategory);
+  const secondary = [...new Set(entry.secondaryCategories)].filter(id => id !== entry.semanticCategory);
+  const categoryLink = id => {
+    const node = c.classification.display.get(id);
+    return node ? link(semanticPath(node.id),c.classification.labels.get(id)) : '';
+  };
+  const backPath = semantic ? semanticPath(requestedCategory) : 'words/'+book;
+  const backParams = semantic ? {list:'1',at:id} : list;
+  return `${semantic ? categoryBreadcrumb(requestedNode,false) : `<nav class="breadcrumb" aria-label="現在の範囲">${link('book/' + book,bookId.label)}<span aria-hidden="true">›</span>${link(backPath,'単語一覧',{params:backParams})}</nav>`}
   <div class="detail-layout">
     <aside class="detail-side">
       <div class="side-title"><h2>単語一覧</h2>${link(backPath,'範囲の一覧',{ params:backParams })}</div>
@@ -371,11 +419,12 @@ export function word(c, entry) {
     </aside>
     <article class="word-article" data-word="${id}" id="word-article">
       <div class="entry-head">
-        <div><p class="eyebrow">${bookId.label} <span>${num(number)}</span></p><h1 lang="en">${headwordText(headword,headerFields)}</h1>${categoryNode ? link('semantic/'+category,categoryNode.label) : ''}</div>
+        <div><p class="eyebrow">${bookId.label} <span>${num(number)}</span></p><h1 lang="en">${headwordText(headword,headerFields)}</h1></div>
         <div class="entry-actions">${spoken(headword,c.speech)}
           ${button('bookmark', saved ? '★ 保存済み' : '☆ 保存', '', `data-id="${id}" ${press(saved)}`)}
         </div>
       </div>
+      ${primary ? `<dl class="word-categories"><div><dt>主分類</dt><dd>${categoryLink(entry.semanticCategory)}</dd></div>${secondary.length ? `<div><dt>副分類</dt><dd>${secondary.map(categoryLink).join('')}</dd></div>` : ''}</dl>` : ''}
       <div class="entry-meta">
         <div>${lesson?.pronunciations?.length ? `<p lang="en">${lesson.pronunciations.map(esc).join(' / ')}</p>` : ''}
         ${lesson?.forms?.length ? `<p>${lesson.forms.map(esc).join(' ・ ')}</p>` : ''}</div>
@@ -383,7 +432,7 @@ export function word(c, entry) {
       </div>
       <div class="entry-tools">
         <div class="entry-step">${neighbor(adj[0],neighborParams(adj[0]),'prev')}${neighbor(adj[1],neighborParams(adj[1]),'next')}</div>
-        <form data-form="jump" data-book="${book}"><label><span class="visually-hidden">単語番号</span><input name="number" type="number" inputmode="numeric" min="1" max="${bookId.count}" placeholder="番号" required></label><button type="submit">移動</button></form>
+        ${semantic ? `<span class="muted">${n(index+1)} / ${n(items.length)} 語</span>` : `<form data-form="jump" data-book="${book}"><label><span class="visually-hidden">単語番号</span><input name="number" type="number" inputmode="numeric" min="1" max="${bookId.count}" placeholder="番号" required></label><button type="submit">移動</button></form>`}
       </div>
       ${lesson ? `<div class="lesson-tools">
         ${blocks.length ? `<label>セクション ${select('jump-section',{ '':'移動先を選択', ...Object.fromEntries(blocks.map(([key]) => [key,sectionLabels[key][1]])) },'')}</label>` : ''}
@@ -428,32 +477,56 @@ export function bookmarks(c) {
       : empty(query || c.params.book ? '条件に合う保存語がありません。' : '単語の詳細や一覧からブックマークできます。')}`;
 }
 
-export function studySetup(c) {
-  const { state, params, catalog, lessons } = c;
-  const prefs = state.prefs;
-  const book = Object.hasOwn(books,params.book) ? params.book : '';
+function scopeParams(c) {
+  const node = c.classification.nodes.get(c.params.category);
+  const book = Object.hasOwn(books,c.params.book) && !node ? c.params.book : '';
+  const category = book ? undefined : node?.id || 'all';
   const maximum = books[book]?.count || books.main.count;
-  const from = Math.max(1,Math.min(maximum,Number(params.from) || 1));
-  const to = Math.min(maximum,Math.max(from,Number(params.to) || maximum));
+  const from = book ? Math.max(1,Math.min(maximum,Math.floor(Number(c.params.from)) || 1)) : 1;
+  const to = book ? Math.min(maximum,Math.max(from,Math.floor(Number(c.params.to)) || maximum)) : maximum;
+  return { category, book, maximum, from, to };
+}
+
+function scopeSelect(c, scope, submit = false) {
+  const chosen = scope.book || scope.category;
+  const option = (id,label) => `<option value="${esc(id)}"${selected(chosen === id)}>${esc(label)}</option>`;
+  const branch = node => node.words.length ? option(node.id,categoryTrail(node).slice(1).map(item => item.label).join(' › ') || node.label + '（全体）')
+    + node.children.map(branch).join('') : '';
+  return `<select name="scope"${submit ? ' data-submit' : ''}>${option('all',`全${n(c.catalog.length)}語`)}
+    ${c.classification.roots.filter(node => node.words.length).map(node => `<optgroup label="${esc(node.label)}">${branch(node)}</optgroup>`).join('')}
+    <optgroup label="番号範囲">${Object.entries(books).map(([id,book]) => option(id,book.label)).join('')}</optgroup></select>`;
+}
+
+function scopeLabel(c, conditions) {
+  if (conditions.book) return books[conditions.book].label + ' ' + rangeLabel(conditions);
+  return categoryTrail(c.classification.nodes.get(conditions.category)).map(node => node.label).join(' › ') || `全${n(c.catalog.length)}語`;
+}
+
+export function studySetup(c) {
+  const { state, params, lessons } = c;
+  const prefs = state.prefs;
+  const scope = scopeParams(c);
+  const {book,from,to,maximum} = scope;
+  const order = Object.hasOwn(studyOrders,params.order) ? params.order : prefs.order || (book || (!params.category && prefs.browse === 'number') ? 'number' : 'semantic');
   const current = state.session;
   return `${title('学習条件','STUDY')}
     ${current && !current.finished ? `<div class="notice row-notice"><span>中断した学習があります（${current.round}周目・残り${current.queue.length-current.ratings.length}語）</span>${link('session','学習を再開',{ style:'primary' })}</div>` : ''}
     <form class="study-form measure" data-form="study">
       <fieldset><legend>出題範囲</legend>
-        <label class="stacked">教材${select('book',bookOptions,book)}</label>
-        ${rangeInputs(from,to,maximum)}
+        <label class="stacked">範囲${scopeSelect(c,scope)}</label>
+        <div data-number-range${book ? '' : ' hidden'}><fieldset class="scope-range"${book ? '' : ' disabled'}>${rangeInputs(from,to,maximum)}</fieldset></div>
         <div class="filters"><label>習得状態${select('level',{ ...levelOptions, weak:'曖昧・未習得', notLearned:'覚えた以外' },params.level || '')}</label>${checkbox('saved','ブックマークのみ','1',params.saved === '1')}</div>
       </fieldset>
       <fieldset><legend>出題形式</legend>
         <div class="mode-grid">${Object.entries(modes).map(([key,label]) => `<label class="mode"><input type="radio" name="mode" value="${key}"${checked((params.mode || (lessons.size && [...lessons.values()].every(w=>w.stage === 'core-only') ? 'core' : prefs.mode)) === key)}>${label}</label>`).join('')}</div>
-        <label class="stacked">出題順${select('order',{ number:'番号順',random:'ランダム' },prefs.order)}</label>
+        <label class="stacked">出題順${select('order',studyOrders,order)}</label>
       </fieldset>
       <fieldset><legend>赤シートの出題対象</legend><div class="actions">
       ${Object.entries(sheetLabels).map(([key,label]) => checkbox('sheetFields',label,key,prefs.sheetFields.includes(key))).join('')}
       </div>${checkbox('narrow','次の周回は曖昧・未習得に絞る','1',prefs.narrowRounds)}</fieldset>
-      <p class="notice" id="eligible">${lessons.size ? '条件を確認しています…' : `教材制作中 · 全${n(catalog.length)}語の見出し語を閲覧できます。出題は解説が追加された語から利用できます。`}</p>
+      <p class="notice" id="eligible" role="status"></p>
       <p class="form-error" aria-live="polite"></p>
-      <button class="primary" type="submit"${lessons.size ? '' : ' disabled'}>学習を開始</button>
+      <button class="primary" type="submit" disabled>学習を開始</button>
     </form>`;
 }
 
@@ -487,6 +560,7 @@ export function sessionView(c) {
   }[mode];
   return `${title('暗記・テスト',modes[mode],link('home','中断して保存',{ style:'button' }))}
     <div class="measure quiz">
+      <p class="quiz-scope muted">${esc(scopeLabel(c,session.conditions))}</p>
       <div class="quiz-progress"><span>${session.round} 周目</span><strong>${session.ratings.length+1} / ${session.queue.length} 語</strong><span>残り ${session.queue.length-session.ratings.length} 語</span></div>
       ${meter(session.ratings.length,session.queue.length,'この周の進捗')}
       ${session.card < questions.length ? `<section class="quiz-question"><h2>${heading}${mode === 'cloze' ? `<small>　例文 ${session.card+1} / ${questions.length}</small>` : ''}</h2>
@@ -515,7 +589,7 @@ export function resultView(c) {
         session.conditions.narrowRounds && !repeat.length ? 'disabled' : '')}
       ${session.conditions.narrowRounds ? button('repeat-all','全単語を再出題') :
         button('repeat-weak','曖昧・未習得だけ再出題','',repeat.length ? '' : 'disabled')}
-      ${link('study','条件を選び直す',{ style:'button' })}
+      ${link('study','条件を選び直す',{ params:{category:session.conditions.category,book:session.conditions.book,from:session.conditions.from,to:session.conditions.to,order:session.conditions.order,mode:session.conditions.mode},style:'button' })}
     </div>
     ${sectionTitle('曖昧・未習得の単語')}${repeat.length ? paginate(c,repeat,'result') : empty('この周回の単語はすべて「覚えた」です。')}`;
 }
@@ -523,22 +597,32 @@ export function resultView(c) {
 export function review(c) {
   const kind = ['weak','unlearned'].includes(c.params.kind) ? c.params.kind : 'weak';
   const { catalog, state } = c;
+  const scope = scopeParams(c);
+  const { category,book,from,to,maximum } = scope;
+  const query = book ? {book,from,to} : {category};
   const values = kind === 'weak' ? ['unsure','missed'] : ['new','unsure','missed'];
-  const items = catalog.filter((entry) => (!c.params.book || c.params.book === entry.book) &&
-    values.includes(state.progress[entry.id]?.level || 'new'));
+  const semantic = !book && (c.params.category || state.prefs.browse !== 'number');
+  const all = studyScope(catalog,c.classification,{...query,order:semantic ? 'semantic' : 'number'});
+  const items = all.filter(entry => values.includes(state.progress[entry.id]?.level || 'new'));
   const active = state.session;
-  return `${title('復習・周回','REVIEW')}
+  const learned = stats(all,state.progress).learned;
+  return `${category !== 'all' && !book ? categoryBreadcrumb(c.classification.nodes.get(category),false) : ''}
+    ${title('復習・周回','REVIEW')}
     <nav class="sub-nav" aria-label="復習対象">
-      <a href="${url('review',{ kind:'weak' })}" aria-current="${kind === 'weak' ? 'page' : 'false'}">苦手語</a>
-      <a href="${url('review',{ kind:'unlearned' })}" aria-current="${kind === 'unlearned' ? 'page' : 'false'}">未習得語</a>${link('bookmarks','ブックマーク')}
+      <a href="${esc(url('review',{ ...query,kind:'weak' }))}" aria-current="${kind === 'weak' ? 'page' : 'false'}">苦手語</a>
+      <a href="${esc(url('review',{ ...query,kind:'unlearned' }))}" aria-current="${kind === 'unlearned' ? 'page' : 'false'}">未習得語</a>${link('bookmarks','ブックマーク')}
     </nav>
     ${active ? `<div class="notice row-notice"><span>${active.round} 周目 · ${active.finished ? '結果を見る' : `残り ${active.queue.length-active.ratings.length} 語`}</span>
     ${link(active.finished ? 'result':'session',active.finished ? '結果・次の周回':'前回の学習を再開',{ style:'primary' })}</div>` : ''}
-    <div class="actions review-actions">
-      <form data-form="review" class="filters"><input type="hidden" name="kind" value="${kind}"><label>教材${select('book',bookOptions,c.params.book || '','data-submit')}</label></form>
-      ${link('study','この条件で学習',{ params:{ book:c.params.book,level:kind === 'weak' ? 'weak' : 'notLearned' },style:'button' })}
+    <div class="review-actions">
+      <form data-form="review" class="filters"><input type="hidden" name="kind" value="${kind}"><input type="hidden" name="previous" value="${book}">
+        <label>範囲${scopeSelect(c,scope,true)}</label>
+        ${book ? rangeInputs(from,to,maximum).replaceAll(' required',' required data-submit') : ''}
+      </form>
+      <p class="classification-count">習得 ${n(learned)} / ${n(all.length)} 語（${(all.length ? learned/all.length*100 : 0).toFixed(1)}%） · 未習得 ${n(all.length-learned)} 語</p>
+      ${link('study','この条件で学習',{ params:{...query,level:kind === 'weak' ? 'weak' : 'notLearned' },style:'button primary' })}
     </div>
-    ${paginate(c,items,'review',{ mark:true })}`;
+    ${paginate(c,items,'review',{ mark:true,params:{category:semantic ? category : undefined,...(book ? {from,to,bounded:'1'} : {})} })}`;
 }
 
 export function records(c) {
@@ -586,7 +670,7 @@ export function settings(c) {
         <fieldset><legend>赤シート</legend>${checkbox('sheet','強調箇所を隠す','1',p.sheet)}
         <div class="actions">${Object.entries(sheetLabels).map(([key,label]) => checkbox('sheet-field',label,key,p.sheetFields.includes(key))).join('')}</div></fieldset>`)}
       ${panel('study',`<div class="filters"><label>標準の出題形式${select('pref-mode',modes,p.mode)}</label>
-        <label>標準の出題順${select('pref-order',{ number:'番号順',random:'ランダム' },p.order)}</label></div>
+        <label>標準の出題順${select('pref-order',{ '':'範囲に合わせる',...studyOrders },p.order)}</label></div>
         ${checkbox('pref-narrow','次の周回は曖昧・未習得に絞る','1',p.narrowRounds)}`)}
       ${panel('speech',c.speech ? `<div class="slider-grid">${slider('speed','読み上げ速度',.5,1.5,.1,p.speed,'×')}
         <label class="stacked">英語音声<span id="voices">${voiceSelect(c.voices,p.voice)}</span></label></div>

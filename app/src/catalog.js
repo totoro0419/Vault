@@ -80,11 +80,11 @@ export function validateContent(pack, catalog) {
     for (const field of ['number','headword','book']) {
       if (item[field] !== source[field]) fail(id, `${field} が元リストと一致しません`);
     }
-    rich(item.core, `${id}.core`);
-    for (const field of ['origin','meaning']) if (own(item, field)) rich(item[field], `${id}.${field}`);
-    if (!Array.isArray(item.senses) || (item.stage === 'core-only' ? item.senses.length !== 0 : !item.senses.length)) fail(id, 'senses が必要です（コアイメージのみの教材では空配列）');
+    for (const field of ['core','origin','meaning']) if (own(item, field)) rich(item[field], `${id}.${field}`);
     if (own(item,'stage') && item.stage !== 'core-only') fail(id, '不明な教材段階です');
-    senses(item.senses, `${id}.senses`);
+    const meanings = array(item,'senses',id);
+    if (item.stage === 'core-only' && (!item.core || meanings.length)) fail(id, 'コアイメージのみの教材形式を確認してください');
+    senses(meanings, `${id}.senses`);
     for (const field of ['pronunciations','forms']) {
       for (const v of array(item, field, id)) if (!nonempty(v)) fail(id, `${field} に空の項目があります`);
     }
