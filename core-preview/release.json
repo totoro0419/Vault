@@ -1,0 +1,7 @@
+{
+  "sourceCommit": "ed31ed4e2456f2f1a7a0676c6ed3f7361ddb7af3",
+  "contentVersion": "core-classification-v1",
+  "words": 3016,
+  "verification": "data and HTML rendering checks; real browser not tested",
+  "preview": true
+}

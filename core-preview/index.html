@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fcfcf9">
+  <meta name="description" content="英単語の意味と使い方を読み、覚え、復習する単語帳。">
+  <title>Vault — 英単語帳</title>
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./assets/ed31ed4e2456f2f1a7a0/styles.css">
+  <script type="module" src="./assets/ed31ed4e2456f2f1a7a0/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <div id="frame">
+    <header class="masthead">
+      <a class="brand" href="#/home" aria-label="Vault ホーム"><span class="brand-mark" aria-hidden="true">V</span><span>VAULT</span></a>
+      <span class="brand-label">英単語帳</span>
+      <div class="mast-actions">
+        <a href="#/search" data-nav="search">検索<kbd>/</kbd></a>
+        <a href="#/settings" data-nav="settings">設定</a>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" aria-busy="true"><p class="notice">単語帳を読み込んでいます…</p></main>
+    <nav class="global-nav" aria-label="メインメニュー">
+      <a href="#/home" data-nav="home">ホーム</a>
+      <a href="#/words/main" data-nav="library">単語帳</a>
+      <a href="#/study" data-nav="study">学習</a>
+      <a href="#/review" data-nav="review">復習</a>
+      <a href="#/records" data-nav="records">記録</a>
+    </nav>
+  </div>
+  <div id="status" role="status" aria-live="polite"></div>
+  <noscript>Vaultを使うにはJavaScriptを有効にしてください。</noscript>
+</body>
+</html>
