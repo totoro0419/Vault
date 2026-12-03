@@ -1,0 +1,1544 @@
+{
+  "schema_version": 2,
+  "provisional": true,
+  "sources": [
+    {
+      "id": "main",
+      "path": "data/wordlist.txt",
+      "id_type": "line_number",
+      "sha256": "9b44009e6ac0c4c700575bc7210a7edf65871ff8d544d2e703f2c677da65ae4b"
+    },
+    {
+      "id": "basic",
+      "path": "data/basic_wordlist.txt",
+      "id_type": "tsv_id",
+      "sha256": "690e8872945f39cb8ab798aa09a9846c8c20150f59cd8678997f6e24d114a99f"
+    }
+  ],
+  "parts_of_speech": [
+    {
+      "id": "verb",
+      "label": "動詞",
+      "groups": [
+        {
+          "id": "verb-01",
+          "label": "存在・時間",
+          "categories": [
+            {
+              "id": "verb-01-01",
+              "label": "存在"
+            },
+            {
+              "id": "verb-01-02",
+              "label": "出現"
+            },
+            {
+              "id": "verb-01-03",
+              "label": "消滅"
+            },
+            {
+              "id": "verb-01-04",
+              "label": "開始"
+            },
+            {
+              "id": "verb-01-05",
+              "label": "継続"
+            },
+            {
+              "id": "verb-01-06",
+              "label": "終了"
+            }
+          ]
+        },
+        {
+          "id": "verb-02",
+          "label": "移動・位置",
+          "categories": [
+            {
+              "id": "verb-02-01",
+              "label": "接近"
+            },
+            {
+              "id": "verb-02-02",
+              "label": "離脱"
+            },
+            {
+              "id": "verb-02-03",
+              "label": "進行"
+            },
+            {
+              "id": "verb-02-04",
+              "label": "到達"
+            },
+            {
+              "id": "verb-02-05",
+              "label": "通過"
+            },
+            {
+              "id": "verb-02-06",
+              "label": "方向転換"
+            },
+            {
+              "id": "verb-02-07",
+              "label": "配置"
+            }
+          ]
+        },
+        {
+          "id": "verb-03",
+          "label": "力・作用",
+          "categories": [
+            {
+              "id": "verb-03-01",
+              "label": "押す"
+            },
+            {
+              "id": "verb-03-02",
+              "label": "引く"
+            },
+            {
+              "id": "verb-03-03",
+              "label": "保持"
+            },
+            {
+              "id": "verb-03-04",
+              "label": "解放"
+            },
+            {
+              "id": "verb-03-05",
+              "label": "接触"
+            },
+            {
+              "id": "verb-03-06",
+              "label": "抵抗"
+            }
+          ]
+        },
+        {
+          "id": "verb-04",
+          "label": "形成・変化",
+          "categories": [
+            {
+              "id": "verb-04-01",
+              "label": "生成"
+            },
+            {
+              "id": "verb-04-02",
+              "label": "破壊"
+            },
+            {
+              "id": "verb-04-03",
+              "label": "変形"
+            },
+            {
+              "id": "verb-04-04",
+              "label": "増減"
+            },
+            {
+              "id": "verb-04-05",
+              "label": "発達"
+            },
+            {
+              "id": "verb-04-06",
+              "label": "改善"
+            },
+            {
+              "id": "verb-04-07",
+              "label": "悪化"
+            }
+          ]
+        },
+        {
+          "id": "verb-05",
+          "label": "構造・関係",
+          "categories": [
+            {
+              "id": "verb-05-01",
+              "label": "結合"
+            },
+            {
+              "id": "verb-05-02",
+              "label": "分離"
+            },
+            {
+              "id": "verb-05-03",
+              "label": "包含"
+            },
+            {
+              "id": "verb-05-04",
+              "label": "構成"
+            },
+            {
+              "id": "verb-05-05",
+              "label": "対応"
+            },
+            {
+              "id": "verb-05-06",
+              "label": "置換"
+            }
+          ]
+        },
+        {
+          "id": "verb-06",
+          "label": "所有・移転",
+          "categories": [
+            {
+              "id": "verb-06-01",
+              "label": "獲得"
+            },
+            {
+              "id": "verb-06-02",
+              "label": "所有"
+            },
+            {
+              "id": "verb-06-03",
+              "label": "喪失"
+            },
+            {
+              "id": "verb-06-04",
+              "label": "授受"
+            },
+            {
+              "id": "verb-06-05",
+              "label": "交換"
+            },
+            {
+              "id": "verb-06-06",
+              "label": "供給"
+            }
+          ]
+        },
+        {
+          "id": "verb-07",
+          "label": "因果・制御",
+          "categories": [
+            {
+              "id": "verb-07-01",
+              "label": "誘発"
+            },
+            {
+              "id": "verb-07-02",
+              "label": "促進"
+            },
+            {
+              "id": "verb-07-03",
+              "label": "抑制"
+            },
+            {
+              "id": "verb-07-04",
+              "label": "許可"
+            },
+            {
+              "id": "verb-07-05",
+              "label": "強制"
+            },
+            {
+              "id": "verb-07-06",
+              "label": "保護"
+            },
+            {
+              "id": "verb-07-07",
+              "label": "管理"
+            }
+          ]
+        },
+        {
+          "id": "verb-08",
+          "label": "認識・思考",
+          "categories": [
+            {
+              "id": "verb-08-01",
+              "label": "知覚"
+            },
+            {
+              "id": "verb-08-02",
+              "label": "認識"
+            },
+            {
+              "id": "verb-08-03",
+              "label": "記憶"
+            },
+            {
+              "id": "verb-08-04",
+              "label": "理解"
+            },
+            {
+              "id": "verb-08-05",
+              "label": "推論"
+            },
+            {
+              "id": "verb-08-06",
+              "label": "判断"
+            },
+            {
+              "id": "verb-08-07",
+              "label": "識別"
+            }
+          ]
+        },
+        {
+          "id": "verb-09",
+          "label": "情報・伝達",
+          "categories": [
+            {
+              "id": "verb-09-01",
+              "label": "表現"
+            },
+            {
+              "id": "verb-09-02",
+              "label": "伝達"
+            },
+            {
+              "id": "verb-09-03",
+              "label": "説明"
+            },
+            {
+              "id": "verb-09-04",
+              "label": "質問"
+            },
+            {
+              "id": "verb-09-05",
+              "label": "要求"
+            },
+            {
+              "id": "verb-09-06",
+              "label": "主張"
+            },
+            {
+              "id": "verb-09-07",
+              "label": "応答"
+            }
+          ]
+        },
+        {
+          "id": "verb-10",
+          "label": "心理・意志",
+          "categories": [
+            {
+              "id": "verb-10-01",
+              "label": "感情"
+            },
+            {
+              "id": "verb-10-02",
+              "label": "欲求"
+            },
+            {
+              "id": "verb-10-03",
+              "label": "好悪"
+            },
+            {
+              "id": "verb-10-04",
+              "label": "意図"
+            },
+            {
+              "id": "verb-10-05",
+              "label": "選択"
+            },
+            {
+              "id": "verb-10-06",
+              "label": "決意"
+            }
+          ]
+        },
+        {
+          "id": "verb-11",
+          "label": "行為・達成",
+          "categories": [
+            {
+              "id": "verb-11-01",
+              "label": "試行"
+            },
+            {
+              "id": "verb-11-02",
+              "label": "実行"
+            },
+            {
+              "id": "verb-11-03",
+              "label": "利用"
+            },
+            {
+              "id": "verb-11-04",
+              "label": "対処"
+            },
+            {
+              "id": "verb-11-05",
+              "label": "努力"
+            },
+            {
+              "id": "verb-11-06",
+              "label": "達成"
+            },
+            {
+              "id": "verb-11-07",
+              "label": "失敗"
+            }
+          ]
+        },
+        {
+          "id": "verb-12",
+          "label": "生命・身体",
+          "categories": [
+            {
+              "id": "verb-12-01",
+              "label": "生命維持"
+            },
+            {
+              "id": "verb-12-02",
+              "label": "生理"
+            },
+            {
+              "id": "verb-12-03",
+              "label": "身体動作"
+            },
+            {
+              "id": "verb-12-04",
+              "label": "摂取"
+            },
+            {
+              "id": "verb-12-05",
+              "label": "回復"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noun",
+      "label": "名詞",
+      "groups": [
+        {
+          "id": "noun-01",
+          "label": "人間・生命",
+          "categories": [
+            {
+              "id": "noun-01-01",
+              "label": "人物"
+            },
+            {
+              "id": "noun-01-02",
+              "label": "集団"
+            },
+            {
+              "id": "noun-01-03",
+              "label": "生物"
+            },
+            {
+              "id": "noun-01-04",
+              "label": "身体"
+            },
+            {
+              "id": "noun-01-05",
+              "label": "器官"
+            },
+            {
+              "id": "noun-01-06",
+              "label": "生命活動"
+            }
+          ]
+        },
+        {
+          "id": "noun-02",
+          "label": "物体・物質",
+          "categories": [
+            {
+              "id": "noun-02-01",
+              "label": "物質"
+            },
+            {
+              "id": "noun-02-02",
+              "label": "材料"
+            },
+            {
+              "id": "noun-02-03",
+              "label": "道具"
+            },
+            {
+              "id": "noun-02-04",
+              "label": "機器"
+            },
+            {
+              "id": "noun-02-05",
+              "label": "人工物"
+            },
+            {
+              "id": "noun-02-06",
+              "label": "容器"
+            }
+          ]
+        },
+        {
+          "id": "noun-03",
+          "label": "自然・環境",
+          "categories": [
+            {
+              "id": "noun-03-01",
+              "label": "地形"
+            },
+            {
+              "id": "noun-03-02",
+              "label": "水域"
+            },
+            {
+              "id": "noun-03-03",
+              "label": "気象"
+            },
+            {
+              "id": "noun-03-04",
+              "label": "宇宙"
+            },
+            {
+              "id": "noun-03-05",
+              "label": "自然現象"
+            }
+          ]
+        },
+        {
+          "id": "noun-04",
+          "label": "時間・空間",
+          "categories": [
+            {
+              "id": "noun-04-01",
+              "label": "時点"
+            },
+            {
+              "id": "noun-04-02",
+              "label": "期間"
+            },
+            {
+              "id": "noun-04-03",
+              "label": "順序"
+            },
+            {
+              "id": "noun-04-04",
+              "label": "場所"
+            },
+            {
+              "id": "noun-04-05",
+              "label": "方向"
+            },
+            {
+              "id": "noun-04-06",
+              "label": "境界"
+            }
+          ]
+        },
+        {
+          "id": "noun-05",
+          "label": "数量・構造",
+          "categories": [
+            {
+              "id": "noun-05-01",
+              "label": "数"
+            },
+            {
+              "id": "noun-05-02",
+              "label": "量"
+            },
+            {
+              "id": "noun-05-03",
+              "label": "尺度"
+            },
+            {
+              "id": "noun-05-04",
+              "label": "部分"
+            },
+            {
+              "id": "noun-05-05",
+              "label": "全体"
+            },
+            {
+              "id": "noun-05-06",
+              "label": "構成"
+            },
+            {
+              "id": "noun-05-07",
+              "label": "種類"
+            }
+          ]
+        },
+        {
+          "id": "noun-06",
+          "label": "性質・状態",
+          "categories": [
+            {
+              "id": "noun-06-01",
+              "label": "特徴"
+            },
+            {
+              "id": "noun-06-02",
+              "label": "能力"
+            },
+            {
+              "id": "noun-06-03",
+              "label": "状態"
+            },
+            {
+              "id": "noun-06-04",
+              "label": "程度"
+            },
+            {
+              "id": "noun-06-05",
+              "label": "差異"
+            }
+          ]
+        },
+        {
+          "id": "noun-07",
+          "label": "関係・仕組み",
+          "categories": [
+            {
+              "id": "noun-07-01",
+              "label": "関係"
+            },
+            {
+              "id": "noun-07-02",
+              "label": "規則"
+            },
+            {
+              "id": "noun-07-03",
+              "label": "体系"
+            },
+            {
+              "id": "noun-07-04",
+              "label": "制度"
+            },
+            {
+              "id": "noun-07-05",
+              "label": "組織"
+            }
+          ]
+        },
+        {
+          "id": "noun-08",
+          "label": "作用・変化",
+          "categories": [
+            {
+              "id": "noun-08-01",
+              "label": "行為"
+            },
+            {
+              "id": "noun-08-02",
+              "label": "過程"
+            },
+            {
+              "id": "noun-08-03",
+              "label": "移動"
+            },
+            {
+              "id": "noun-08-04",
+              "label": "変化"
+            },
+            {
+              "id": "noun-08-05",
+              "label": "発生"
+            },
+            {
+              "id": "noun-08-06",
+              "label": "消滅"
+            }
+          ]
+        },
+        {
+          "id": "noun-09",
+          "label": "因果・目的",
+          "categories": [
+            {
+              "id": "noun-09-01",
+              "label": "原因"
+            },
+            {
+              "id": "noun-09-02",
+              "label": "結果"
+            },
+            {
+              "id": "noun-09-03",
+              "label": "条件"
+            },
+            {
+              "id": "noun-09-04",
+              "label": "目的"
+            },
+            {
+              "id": "noun-09-05",
+              "label": "手段"
+            },
+            {
+              "id": "noun-09-06",
+              "label": "障害"
+            }
+          ]
+        },
+        {
+          "id": "noun-10",
+          "label": "認識・知識",
+          "categories": [
+            {
+              "id": "noun-10-01",
+              "label": "知識"
+            },
+            {
+              "id": "noun-10-02",
+              "label": "概念"
+            },
+            {
+              "id": "noun-10-03",
+              "label": "思想"
+            },
+            {
+              "id": "noun-10-04",
+              "label": "判断"
+            },
+            {
+              "id": "noun-10-05",
+              "label": "根拠"
+            },
+            {
+              "id": "noun-10-06",
+              "label": "理解"
+            }
+          ]
+        },
+        {
+          "id": "noun-11",
+          "label": "情報・表現",
+          "categories": [
+            {
+              "id": "noun-11-01",
+              "label": "言語"
+            },
+            {
+              "id": "noun-11-02",
+              "label": "情報"
+            },
+            {
+              "id": "noun-11-03",
+              "label": "記録"
+            },
+            {
+              "id": "noun-11-04",
+              "label": "伝達"
+            },
+            {
+              "id": "noun-11-05",
+              "label": "作品"
+            }
+          ]
+        },
+        {
+          "id": "noun-12",
+          "label": "心理・価値",
+          "categories": [
+            {
+              "id": "noun-12-01",
+              "label": "感情"
+            },
+            {
+              "id": "noun-12-02",
+              "label": "意志"
+            },
+            {
+              "id": "noun-12-03",
+              "label": "欲求"
+            },
+            {
+              "id": "noun-12-04",
+              "label": "価値"
+            },
+            {
+              "id": "noun-12-05",
+              "label": "評価"
+            }
+          ]
+        },
+        {
+          "id": "noun-13",
+          "label": "社会・生活",
+          "categories": [
+            {
+              "id": "noun-13-01",
+              "label": "文化"
+            },
+            {
+              "id": "noun-13-02",
+              "label": "教育"
+            },
+            {
+              "id": "noun-13-03",
+              "label": "経済"
+            },
+            {
+              "id": "noun-13-04",
+              "label": "政治"
+            },
+            {
+              "id": "noun-13-05",
+              "label": "法律"
+            },
+            {
+              "id": "noun-13-06",
+              "label": "生活"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adjective",
+      "label": "形容詞",
+      "groups": [
+        {
+          "id": "adjective-01",
+          "label": "物理的性質",
+          "categories": [
+            {
+              "id": "adjective-01-01",
+              "label": "形状"
+            },
+            {
+              "id": "adjective-01-02",
+              "label": "大きさ"
+            },
+            {
+              "id": "adjective-01-03",
+              "label": "材質"
+            },
+            {
+              "id": "adjective-01-04",
+              "label": "色"
+            },
+            {
+              "id": "adjective-01-05",
+              "label": "温度"
+            },
+            {
+              "id": "adjective-01-06",
+              "label": "感触"
+            }
+          ]
+        },
+        {
+          "id": "adjective-02",
+          "label": "時間・空間的性質",
+          "categories": [
+            {
+              "id": "adjective-02-01",
+              "label": "新旧"
+            },
+            {
+              "id": "adjective-02-02",
+              "label": "持続"
+            },
+            {
+              "id": "adjective-02-03",
+              "label": "速度"
+            },
+            {
+              "id": "adjective-02-04",
+              "label": "位置"
+            },
+            {
+              "id": "adjective-02-05",
+              "label": "方向"
+            },
+            {
+              "id": "adjective-02-06",
+              "label": "距離"
+            }
+          ]
+        },
+        {
+          "id": "adjective-03",
+          "label": "数量・程度",
+          "categories": [
+            {
+              "id": "adjective-03-01",
+              "label": "多寡"
+            },
+            {
+              "id": "adjective-03-02",
+              "label": "強弱"
+            },
+            {
+              "id": "adjective-03-03",
+              "label": "過不足"
+            },
+            {
+              "id": "adjective-03-04",
+              "label": "完全性"
+            }
+          ]
+        },
+        {
+          "id": "adjective-04",
+          "label": "構造・関係",
+          "categories": [
+            {
+              "id": "adjective-04-01",
+              "label": "同異"
+            },
+            {
+              "id": "adjective-04-02",
+              "label": "類似"
+            },
+            {
+              "id": "adjective-04-03",
+              "label": "独立"
+            },
+            {
+              "id": "adjective-04-04",
+              "label": "依存"
+            },
+            {
+              "id": "adjective-04-05",
+              "label": "包含"
+            },
+            {
+              "id": "adjective-04-06",
+              "label": "対応"
+            }
+          ]
+        },
+        {
+          "id": "adjective-05",
+          "label": "状態・機能",
+          "categories": [
+            {
+              "id": "adjective-05-01",
+              "label": "安定性"
+            },
+            {
+              "id": "adjective-05-02",
+              "label": "活動性"
+            },
+            {
+              "id": "adjective-05-03",
+              "label": "能力"
+            },
+            {
+              "id": "adjective-05-04",
+              "label": "利用可能性"
+            },
+            {
+              "id": "adjective-05-05",
+              "label": "健康"
+            }
+          ]
+        },
+        {
+          "id": "adjective-06",
+          "label": "認識・判断",
+          "categories": [
+            {
+              "id": "adjective-06-01",
+              "label": "真偽"
+            },
+            {
+              "id": "adjective-06-02",
+              "label": "確実性"
+            },
+            {
+              "id": "adjective-06-03",
+              "label": "明確さ"
+            },
+            {
+              "id": "adjective-06-04",
+              "label": "可能性"
+            },
+            {
+              "id": "adjective-06-05",
+              "label": "必然性"
+            }
+          ]
+        },
+        {
+          "id": "adjective-07",
+          "label": "心理・性格",
+          "categories": [
+            {
+              "id": "adjective-07-01",
+              "label": "感情"
+            },
+            {
+              "id": "adjective-07-02",
+              "label": "意欲"
+            },
+            {
+              "id": "adjective-07-03",
+              "label": "態度"
+            },
+            {
+              "id": "adjective-07-04",
+              "label": "性格"
+            },
+            {
+              "id": "adjective-07-05",
+              "label": "知性"
+            }
+          ]
+        },
+        {
+          "id": "adjective-08",
+          "label": "価値・評価",
+          "categories": [
+            {
+              "id": "adjective-08-01",
+              "label": "善悪"
+            },
+            {
+              "id": "adjective-08-02",
+              "label": "重要性"
+            },
+            {
+              "id": "adjective-08-03",
+              "label": "難易度"
+            },
+            {
+              "id": "adjective-08-04",
+              "label": "適切性"
+            },
+            {
+              "id": "adjective-08-05",
+              "label": "魅力"
+            },
+            {
+              "id": "adjective-08-06",
+              "label": "危険性"
+            }
+          ]
+        },
+        {
+          "id": "adjective-09",
+          "label": "属性・所属",
+          "categories": [
+            {
+              "id": "adjective-09-01",
+              "label": "出自"
+            },
+            {
+              "id": "adjective-09-02",
+              "label": "所属"
+            },
+            {
+              "id": "adjective-09-03",
+              "label": "専門領域"
+            },
+            {
+              "id": "adjective-09-04",
+              "label": "社会的属性"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adverb",
+      "label": "副詞",
+      "groups": [
+        {
+          "id": "adverb-01",
+          "label": "時間",
+          "categories": [
+            {
+              "id": "adverb-01-01",
+              "label": "時点"
+            },
+            {
+              "id": "adverb-01-02",
+              "label": "頻度"
+            },
+            {
+              "id": "adverb-01-03",
+              "label": "継続"
+            },
+            {
+              "id": "adverb-01-04",
+              "label": "順序"
+            }
+          ]
+        },
+        {
+          "id": "adverb-02",
+          "label": "空間",
+          "categories": [
+            {
+              "id": "adverb-02-01",
+              "label": "位置"
+            },
+            {
+              "id": "adverb-02-02",
+              "label": "方向"
+            },
+            {
+              "id": "adverb-02-03",
+              "label": "距離"
+            }
+          ]
+        },
+        {
+          "id": "adverb-03",
+          "label": "様態",
+          "categories": [
+            {
+              "id": "adverb-03-01",
+              "label": "方法"
+            },
+            {
+              "id": "adverb-03-02",
+              "label": "速度"
+            },
+            {
+              "id": "adverb-03-03",
+              "label": "態度"
+            }
+          ]
+        },
+        {
+          "id": "adverb-04",
+          "label": "程度・範囲",
+          "categories": [
+            {
+              "id": "adverb-04-01",
+              "label": "強調"
+            },
+            {
+              "id": "adverb-04-02",
+              "label": "弱化"
+            },
+            {
+              "id": "adverb-04-03",
+              "label": "数量"
+            },
+            {
+              "id": "adverb-04-04",
+              "label": "限定"
+            },
+            {
+              "id": "adverb-04-05",
+              "label": "焦点"
+            }
+          ]
+        },
+        {
+          "id": "adverb-05",
+          "label": "判断",
+          "categories": [
+            {
+              "id": "adverb-05-01",
+              "label": "確実性"
+            },
+            {
+              "id": "adverb-05-02",
+              "label": "推量"
+            },
+            {
+              "id": "adverb-05-03",
+              "label": "評価"
+            }
+          ]
+        },
+        {
+          "id": "adverb-06",
+          "label": "論理・談話",
+          "categories": [
+            {
+              "id": "adverb-06-01",
+              "label": "追加"
+            },
+            {
+              "id": "adverb-06-02",
+              "label": "対比"
+            },
+            {
+              "id": "adverb-06-03",
+              "label": "因果"
+            },
+            {
+              "id": "adverb-06-04",
+              "label": "結論"
+            },
+            {
+              "id": "adverb-06-05",
+              "label": "言い換え"
+            }
+          ]
+        },
+        {
+          "id": "adverb-07",
+          "label": "疑問・関係",
+          "categories": [
+            {
+              "id": "adverb-07-01",
+              "label": "疑問"
+            },
+            {
+              "id": "adverb-07-02",
+              "label": "関係"
+            },
+            {
+              "id": "adverb-07-03",
+              "label": "指示"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preposition",
+      "label": "前置詞",
+      "groups": [
+        {
+          "id": "preposition-01",
+          "label": "空間的関係",
+          "categories": [
+            {
+              "id": "preposition-01-01",
+              "label": "位置"
+            },
+            {
+              "id": "preposition-01-02",
+              "label": "接触"
+            },
+            {
+              "id": "preposition-01-03",
+              "label": "包含"
+            },
+            {
+              "id": "preposition-01-04",
+              "label": "起点"
+            },
+            {
+              "id": "preposition-01-05",
+              "label": "経路"
+            },
+            {
+              "id": "preposition-01-06",
+              "label": "到達点"
+            }
+          ]
+        },
+        {
+          "id": "preposition-02",
+          "label": "時間的関係",
+          "categories": [
+            {
+              "id": "preposition-02-01",
+              "label": "時点"
+            },
+            {
+              "id": "preposition-02-02",
+              "label": "期間"
+            },
+            {
+              "id": "preposition-02-03",
+              "label": "前後"
+            }
+          ]
+        },
+        {
+          "id": "preposition-03",
+          "label": "抽象的関係",
+          "categories": [
+            {
+              "id": "preposition-03-01",
+              "label": "対象"
+            },
+            {
+              "id": "preposition-03-02",
+              "label": "手段"
+            },
+            {
+              "id": "preposition-03-03",
+              "label": "原因"
+            },
+            {
+              "id": "preposition-03-04",
+              "label": "目的"
+            },
+            {
+              "id": "preposition-03-05",
+              "label": "比較"
+            },
+            {
+              "id": "preposition-03-06",
+              "label": "付帯"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conjunction",
+      "label": "接続詞",
+      "groups": [
+        {
+          "id": "conjunction-01",
+          "label": "並列関係",
+          "categories": [
+            {
+              "id": "conjunction-01-01",
+              "label": "追加"
+            },
+            {
+              "id": "conjunction-01-02",
+              "label": "選択"
+            },
+            {
+              "id": "conjunction-01-03",
+              "label": "対比"
+            }
+          ]
+        },
+        {
+          "id": "conjunction-02",
+          "label": "従属関係",
+          "categories": [
+            {
+              "id": "conjunction-02-01",
+              "label": "時間"
+            },
+            {
+              "id": "conjunction-02-02",
+              "label": "原因"
+            },
+            {
+              "id": "conjunction-02-03",
+              "label": "結果"
+            },
+            {
+              "id": "conjunction-02-04",
+              "label": "条件"
+            },
+            {
+              "id": "conjunction-02-05",
+              "label": "目的"
+            },
+            {
+              "id": "conjunction-02-06",
+              "label": "譲歩"
+            },
+            {
+              "id": "conjunction-02-07",
+              "label": "比較"
+            }
+          ]
+        },
+        {
+          "id": "conjunction-03",
+          "label": "内容関係",
+          "categories": [
+            {
+              "id": "conjunction-03-01",
+              "label": "命題"
+            },
+            {
+              "id": "conjunction-03-02",
+              "label": "間接疑問"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronoun",
+      "label": "代名詞",
+      "groups": [
+        {
+          "id": "pronoun-01",
+          "label": "指示・参照",
+          "categories": [
+            {
+              "id": "pronoun-01-01",
+              "label": "人称"
+            },
+            {
+              "id": "pronoun-01-02",
+              "label": "再帰"
+            },
+            {
+              "id": "pronoun-01-03",
+              "label": "相互"
+            },
+            {
+              "id": "pronoun-01-04",
+              "label": "指示"
+            },
+            {
+              "id": "pronoun-01-05",
+              "label": "不定"
+            },
+            {
+              "id": "pronoun-01-06",
+              "label": "疑問"
+            },
+            {
+              "id": "pronoun-01-07",
+              "label": "関係"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "determiner",
+      "label": "限定詞",
+      "groups": [
+        {
+          "id": "determiner-01",
+          "label": "特定・数量",
+          "categories": [
+            {
+              "id": "determiner-01-01",
+              "label": "冠詞"
+            },
+            {
+              "id": "determiner-01-02",
+              "label": "指示"
+            },
+            {
+              "id": "determiner-01-03",
+              "label": "所有"
+            },
+            {
+              "id": "determiner-01-04",
+              "label": "数量"
+            },
+            {
+              "id": "determiner-01-05",
+              "label": "範囲"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auxiliary",
+      "label": "助動詞",
+      "groups": [
+        {
+          "id": "auxiliary-01",
+          "label": "文法機能",
+          "categories": [
+            {
+              "id": "auxiliary-01-01",
+              "label": "時制"
+            },
+            {
+              "id": "auxiliary-01-02",
+              "label": "相"
+            },
+            {
+              "id": "auxiliary-01-03",
+              "label": "態"
+            },
+            {
+              "id": "auxiliary-01-04",
+              "label": "疑問"
+            },
+            {
+              "id": "auxiliary-01-05",
+              "label": "否定"
+            }
+          ]
+        },
+        {
+          "id": "auxiliary-02",
+          "label": "意味機能",
+          "categories": [
+            {
+              "id": "auxiliary-02-01",
+              "label": "可能"
+            },
+            {
+              "id": "auxiliary-02-02",
+              "label": "推量"
+            },
+            {
+              "id": "auxiliary-02-03",
+              "label": "義務"
+            },
+            {
+              "id": "auxiliary-02-04",
+              "label": "許可"
+            },
+            {
+              "id": "auxiliary-02-05",
+              "label": "意志"
+            },
+            {
+              "id": "auxiliary-02-06",
+              "label": "仮定"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numeral",
+      "label": "数詞",
+      "groups": [
+        {
+          "id": "numeral-01",
+          "label": "数量・順序",
+          "categories": [
+            {
+              "id": "numeral-01-01",
+              "label": "基数"
+            },
+            {
+              "id": "numeral-01-02",
+              "label": "序数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interjection",
+      "label": "間投詞",
+      "groups": [
+        {
+          "id": "interjection-01",
+          "label": "感情・応答",
+          "categories": [
+            {
+              "id": "interjection-01-01",
+              "label": "感情表出"
+            },
+            {
+              "id": "interjection-01-02",
+              "label": "応答"
+            },
+            {
+              "id": "interjection-01-03",
+              "label": "挨拶"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle",
+      "label": "小辞",
+      "groups": [
+        {
+          "id": "particle-01",
+          "label": "文法機能",
+          "categories": [
+            {
+              "id": "particle-01-01",
+              "label": "不定詞標識"
+            },
+            {
+              "id": "particle-01-02",
+              "label": "否定"
+            },
+            {
+              "id": "particle-01-03",
+              "label": "その他の文法機能"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
