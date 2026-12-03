@@ -1,6 +1,6 @@
-const CACHE = 'ed31ed4e2456f2f1a7a0-core-reset';
+const CACHE = 'b275312b4c55b9225cb5';
 const PREFIX = 'vault:' + self.registration.scope + ':';
-const ASSETS = ["./","./manifest.webmanifest","./assets/ed31ed4e2456f2f1a7a0/catalog.js","./assets/ed31ed4e2456f2f1a7a0/classification.js","./assets/ed31ed4e2456f2f1a7a0/main.js","./assets/ed31ed4e2456f2f1a7a0/store.js","./assets/ed31ed4e2456f2f1a7a0/study.js","./assets/ed31ed4e2456f2f1a7a0/styles.css","./assets/ed31ed4e2456f2f1a7a0/views.js","./icons/icon-192.png","./icons/icon-512.png","./assets/ed31ed4e2456f2f1a7a0/data/taxonomy.json","./assets/ed31ed4e2456f2f1a7a0/data/SOURCES.md","./assets/ed31ed4e2456f2f1a7a0/data/catalog.json","./assets/ed31ed4e2456f2f1a7a0/data/lessons.json"];
+const ASSETS = ["./","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./assets/b275312b4c55b9225cb5/data/catalog.json","./assets/b275312b4c55b9225cb5/data/lessons.json","./assets/b275312b4c55b9225cb5/data/taxonomy.json","./assets/b275312b4c55b9225cb5/data/SOURCES.md","./assets/b275312b4c55b9225cb5/catalog.js","./assets/b275312b4c55b9225cb5/classification.js","./assets/b275312b4c55b9225cb5/main.js","./assets/b275312b4c55b9225cb5/store.js","./assets/b275312b4c55b9225cb5/study.js","./assets/b275312b4c55b9225cb5/styles.css","./assets/b275312b4c55b9225cb5/views.js"];
 const urls = new Set(ASSETS.map((asset) => new URL(asset, self.registration.scope).href));
 
 self.addEventListener('install', (event) => {

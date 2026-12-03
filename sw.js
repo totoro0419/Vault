@@ -1,6 +1,6 @@
-const CACHE = 'fcf6764f0256ce75bc09';
+const CACHE = 'b275312b4c55b9225cb5';
 const PREFIX = 'vault:' + self.registration.scope + ':';
-const ASSETS = ["./","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./assets/fcf6764f0256ce75bc09/data/catalog.json","./assets/fcf6764f0256ce75bc09/data/lessons.json","./assets/fcf6764f0256ce75bc09/data/SOURCES.md","./assets/fcf6764f0256ce75bc09/catalog.js","./assets/fcf6764f0256ce75bc09/main.js","./assets/fcf6764f0256ce75bc09/store.js","./assets/fcf6764f0256ce75bc09/study.js","./assets/fcf6764f0256ce75bc09/styles.css","./assets/fcf6764f0256ce75bc09/views.js"];
+const ASSETS = ["./","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./assets/b275312b4c55b9225cb5/data/catalog.json","./assets/b275312b4c55b9225cb5/data/lessons.json","./assets/b275312b4c55b9225cb5/data/taxonomy.json","./assets/b275312b4c55b9225cb5/data/SOURCES.md","./assets/b275312b4c55b9225cb5/catalog.js","./assets/b275312b4c55b9225cb5/classification.js","./assets/b275312b4c55b9225cb5/main.js","./assets/b275312b4c55b9225cb5/store.js","./assets/b275312b4c55b9225cb5/study.js","./assets/b275312b4c55b9225cb5/styles.css","./assets/b275312b4c55b9225cb5/views.js"];
 const urls = new Set(ASSETS.map((asset) => new URL(asset, self.registration.scope).href));
 
 self.addEventListener('install', (event) => {

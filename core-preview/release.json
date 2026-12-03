@@ -1,8 +1,5 @@
 {
-  "sourceCommit": "ed31ed4e2456f2f1a7a0676c6ed3f7361ddb7af3",
-  "contentVersion": "core-classification-v1",
-  "words": 3016,
-  "verification": "data and HTML rendering checks; real browser not tested",
-  "preview": true,
-  "pagesDeploymentRequested": true
+  "sourceCommit": "064b90f95302e54f1efba902aefc1b6333662b7b",
+  "build": "b275312b4c55b9225cb5",
+  "words": 3016
 }

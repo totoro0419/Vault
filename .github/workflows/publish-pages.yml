@@ -21,14 +21,34 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Prepare site without changing the existing public root
+      - name: Prepare and verify the Vault release
         run: |
           mkdir -p /tmp/vault-pages
           git archive HEAD | tar -x -C /tmp/vault-pages
           rm -rf /tmp/vault-pages/.github
-          test -f /tmp/vault-pages/index.html
-          test -f /tmp/vault-pages/core-preview/index.html
-          node -e 'const fs=require("fs"); const base="/tmp/vault-pages/core-preview/"; const dir=fs.readdirSync(base+"assets")[0]; const p=JSON.parse(fs.readFileSync(base+"assets/"+dir+"/data/lessons.json")); if(p.words.length!==3016) process.exit(1);'
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFileSync } from 'node:fs';
+          for (const folder of ['', 'core-preview/']) {
+            const dir = '/tmp/vault-pages/' + folder;
+            const read = file => readFileSync(dir + file, 'utf8');
+            const { build, sourceCommit } = JSON.parse(read('release.json'));
+            assert.match(build, /^[a-f0-9]{20}$/);
+            assert.match(sourceCommit, /^[a-f0-9]{40}$/);
+            const assets = 'assets/' + build + '/';
+            assert.ok(read('index.html').includes(assets + 'main.js'));
+            assert.ok(read('sw.js').includes(assets + 'data/taxonomy.json'));
+            const catalog = JSON.parse(read(assets + 'data/catalog.json'));
+            const lessons = JSON.parse(read(assets + 'data/lessons.json'));
+            const taxonomy = JSON.parse(read(assets + 'data/taxonomy.json'));
+            const ids = new Set(catalog.map(entry => entry.id));
+            assert.equal(catalog.length, 3016);
+            assert.equal(ids.size, 3016);
+            assert.equal(new Set(catalog.map(entry => entry.semanticOrder)).size, 3016);
+            assert.ok(taxonomy.partsOfSpeech.length);
+            assert.ok(lessons.words.every(word => ids.has(word.id)));
+          }
+          JS
       - uses: actions/upload-pages-artifact@v3
         with:
           path: /tmp/vault-pages
