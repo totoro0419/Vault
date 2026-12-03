@@ -1,0 +1,117 @@
+list	id	word	etymology	status
+basic	601	basic	base（土台）＋ -ic（～に関する）	draft_unverified
+basic	602	hair	hǣr（毛）	draft_unverified
+basic	603	male	masculus（男性の）	draft_unverified
+basic	604	useful	use（使う）＋ -ful（満ちた）	draft_unverified
+basic	605	restaurant	re（再び）＋ staurare（立て直す）	draft_unverified
+basic	606	dark	deorc（暗い）	draft_unverified
+basic	607	okay	oll korrect（all correctの戯書）	draft_unverified
+basic	608	daughter	dohtor（娘）	draft_unverified
+basic	609	post	postis（柱）；positus（置かれた）；post（後に）	draft_unverified
+basic	610	newspaper	news（ニュース）＋ paper（紙）	draft_unverified
+basic	611	conclusion	con（完全に）＋ claudere（閉じる）	draft_unverified
+basic	612	clock	clocca（鐘）	draft_unverified
+basic	613	everybody	every（すべての）＋ body（人）	draft_unverified
+basic	614	weekend	week（週）＋ end（終わり）	draft_unverified
+basic	615	professional	profess（公言する・職業とする）＋ -ion（行為）＋ -al（形容詞化）	draft_unverified
+basic	616	memory	memoria（記憶）	draft_unverified
+basic	617	green	grēne（緑の）	draft_unverified
+basic	618	song	sang（歌）	draft_unverified
+basic	619	ring	hring（輪）；hringan（鳴らす）	draft_unverified
+basic	620	dead	dēad（死んだ）	draft_unverified
+basic	621	afternoon	after（後）＋ noon（正午）	draft_unverified
+basic	622	possibility	possible（可能な）＋ -ity（性質）	draft_unverified
+basic	623	variety	varius（様々な）＋ -tas（性質）	draft_unverified
+basic	624	daily	day（日）＋ -ly（～ごとの）	draft_unverified
+basic	625	screen	escren（仕切り・防御物）	draft_unverified
+basic	626	dance	dancier（踊る；起源に不明点）	draft_unverified
+basic	627	completely	complete（満たされた）＋ -ly（副詞化）	draft_unverified
+basic	628	responsibility	responsible（責任を負う）＋ -ity（性質）	draft_unverified
+basic	629	original	oriri（生じる）＋ -al（形容詞化）	draft_unverified
+basic	630	sister	sweostor（姉妹）	draft_unverified
+basic	631	rock	rocca（岩）；roccian（揺する）	draft_unverified
+basic	632	dream	drēam（喜び・音楽）；夢の意味の由来に諸説	draft_unverified
+basic	633	nor	ne（否定）＋ or（または）	draft_unverified
+basic	634	university	universus（全体の）＋ -itas（集団・状態）	draft_unverified
+basic	635	easily	easy（容易な）＋ -ly（副詞化）	draft_unverified
+basic	636	dollar	Thaler（谷の地名に由来する銀貨）	draft_unverified
+basic	637	garden	gardin（囲い・庭）	draft_unverified
+basic	638	ahead	a（～に）＋ head（頭・先端）	draft_unverified
+basic	639	cross	crux（十字架）	draft_unverified
+basic	640	yeah	yea（はい）	draft_unverified
+basic	641	weight	gewiht（重さ）	draft_unverified
+basic	642	proposal	propose（提案する）＋ -al（行為・結果）	draft_unverified
+basic	643	conversation	con（一緒に）＋ versare（向きを変える・過ごす）＋ -tion（行為）	draft_unverified
+basic	644	somebody	some（ある）＋ body（人）	draft_unverified
+basic	645	pound	pondo（重さ）；pund（重さの単位）	draft_unverified
+basic	646	magazine	makhāzin（倉庫）	draft_unverified
+basic	647	shape	sceap（形）；scieppan（形作る）	draft_unverified
+basic	648	sea	sǣ（海）	draft_unverified
+basic	649	welcome	wil（望み）＋ cuma（来る人）	draft_unverified
+basic	650	smile	smile / smilen（微笑む；北欧語系の可能性）	draft_unverified
+basic	651	communication	communis（共有の）＋ -cation（行為）	draft_unverified
+basic	652	agent	agere（行う）＋ -ent（人・もの）	draft_unverified
+basic	653	traditional	tradition（伝承）＋ -al（形容詞化）	draft_unverified
+basic	654	herself	her（彼女の・を）＋ self（自身）	draft_unverified
+basic	655	suddenly	sudden（突然の）＋ -ly（副詞化）	draft_unverified
+basic	656	favorite	favor（好意）＋ -ite（～されたもの）	draft_unverified
+basic	657	two	twā（二）	draft_unverified
+basic	658	three	þrīe（三）	draft_unverified
+basic	659	five	fīf（五）	draft_unverified
+basic	660	four	fēower（四）	draft_unverified
+basic	661	laughter	hliehhan（笑う）＋ -ter（行為）	draft_unverified
+basic	662	hundred	hund（百）＋ -red（数・計算）	draft_unverified
+basic	663	six	siex（六）	draft_unverified
+basic	664	twenty	twēgen（二）＋ -tig（十のまとまり）	draft_unverified
+basic	665	eight	eahta（八）	draft_unverified
+basic	666	ten	tīen（十）	draft_unverified
+basic	667	seven	seofon（七）	draft_unverified
+basic	668	thousand	þūsend（千）	draft_unverified
+basic	669	nine	nigon（九）	draft_unverified
+basic	670	thirty	three（三）＋ -ty（十のまとまり）	draft_unverified
+basic	671	fifty	five（五）＋ -ty（十のまとまり）	draft_unverified
+basic	672	alright	all（すべて）＋ right（正しい）	draft_unverified
+basic	673	breath	brǣþ（息・蒸気）	draft_unverified
+basic	674	basically	basic（基本の）＋ -ally（副詞化）	draft_unverified
+basic	675	anybody	any（どんな）＋ body（人）	draft_unverified
+basic	676	forty	four（四）＋ -ty（十のまとまり）	draft_unverified
+basic	677	nineteen	nine（九）＋ -teen（十）	draft_unverified
+basic	678	dad	dad（父；幼児語）	draft_unverified
+basic	679	twelve	twā（二）＋ lif（残る）	draft_unverified
+basic	680	funny	fun（楽しみ）＋ -y（性質）	draft_unverified
+basic	681	absolutely	absolute（制約から解放された）＋ -ly（副詞化）	draft_unverified
+basic	682	ninety	nine（九）＋ -ty（十のまとまり）	draft_unverified
+basic	683	tape	tæppe（細長い帯）	draft_unverified
+basic	684	somewhere	some（ある）＋ where（場所）	draft_unverified
+basic	685	eighty	eight（八）＋ -ty（十のまとまり）	draft_unverified
+basic	686	bloody	blood（血）＋ -y（性質）	draft_unverified
+basic	687	sixty	six（六）＋ -ty（十のまとまり）	draft_unverified
+basic	688	fifteen	five（五）＋ -teen（十）	draft_unverified
+basic	689	lovely	love（愛）＋ -ly（性質）	draft_unverified
+basic	690	mathematics	mathēma（学ぶこと・知識）＋ -ics（学問）	draft_unverified
+basic	691	dear	dēore（貴重な・愛しい）	draft_unverified
+basic	692	nobody	no（ない）＋ body（人）	draft_unverified
+basic	693	tonight	to（～に）＋ night（夜）	draft_unverified
+basic	694	till	til（～まで）；tilian（土地を耕す）；till（引き出し；起源不確か）	draft_unverified
+basic	695	million	mille（千）＋ -one（拡大）	draft_unverified
+basic	696	seventy	seven（七）＋ -ty（十のまとまり）	draft_unverified
+basic	697	definitely	definite（境界の定められた）＋ -ly（副詞化）	draft_unverified
+basic	698	straight	streccan（伸ばす）の過去分詞	draft_unverified
+basic	699	ought	āhte（所有していた・義務があった）	draft_unverified
+basic	700	eleven	ān（一）＋ lif（残る）	draft_unverified
+basic	701	unless	on（～に）＋ less（より少なく）	draft_unverified
+basic	702	cool	cōl（涼しい）	draft_unverified
+basic	703	text	texere（織る）	draft_unverified
+basic	704	fairly	fair（公正な・美しい）＋ -ly（副詞化）	draft_unverified
+basic	705	dinner	dis（離れて）＋ jejunare（断食する）	draft_unverified
+basic	706	noise	noise（騒音・争い；起源に諸説）	draft_unverified
+basic	707	tea	tê（茶）	draft_unverified
+basic	708	bag	baggi（袋；起源に不明点）	draft_unverified
+basic	709	wonderful	wonder（驚き）＋ -ful（満ちた）	draft_unverified
+basic	710	plus	plus（より多く）	draft_unverified
+basic	711	quick	cwic（生きている）	draft_unverified
+basic	712	lady	hlāf（パン）＋ dīge（こねる人）	draft_unverified
+basic	713	copy	copia（豊富さ・写し）	draft_unverified
+basic	714	totally	total（全体の）＋ -ly（副詞化）	draft_unverified
+basic	715	cheap	cēap（取引・値段）	draft_unverified
+basic	716	normally	normal（規準に沿った）＋ -ly（副詞化）	draft_unverified
