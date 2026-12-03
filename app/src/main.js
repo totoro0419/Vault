@@ -3,7 +3,7 @@ import { defaults, emptyState, openStore, palettes, readBackup } from './store.j
 import { advance, begin, nextRound, pickStudyWords, prompts, roundRecord } from './study.js';
 import {
   bookmarks, bookPage, bookRange, detailUrl, home, library, missing, records, resultView, review,
-  searchView, sessionView, settings, studySetup, url, voiceSelect, word, wordList,
+  searchView, sessionView, settings, studySetup, url, voiceSelect, word, wordList, semanticView,
 } from './views.js';
 
 const main = document.querySelector('main');
@@ -20,7 +20,7 @@ const isFixture = Boolean(document.body.dataset.fixture);
 const supportsSpeech = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 const broadcast = 'BroadcastChannel' in window ? new BroadcastChannel(`vault:${location.pathname.replace(/index\.html$/, '')}:${isFixture}`) : null;
 const byId = new Map();
-let catalog, lessons, store, state, sources, version, index;
+let catalog, lessons, store, state, sources, version, index, taxonomy;
 let current, readingTimer, statusTimer, formTimer, updateAvailable, worker, installEvent;
 let offline = 'オフライン教材を確認しています…';
 let touch;
@@ -28,14 +28,14 @@ let touch;
 history.scrollRestoration = 'manual';
 
 const routes = {
-  home, library, book: (c) => bookPage(c,c.parts[0]),
+  home, library, semantic: semanticView, book: (c) => bookPage(c,c.parts[0]),
   words: (c) => wordList(c,c.parts[0]), word: (c) => word(c,byId.get(c.wordId)),
   search: searchView, study: studySetup, session: sessionView, result: resultView,
   review, records, bookmarks, settings,
 };
-const navGroup = { book:'library',words:'library',word:'library',session:'study',result:'study',bookmarks:'review' };
+const navGroup = { semantic:'library',book:'library',words:'library',word:'library',session:'study',result:'study',bookmarks:'review' };
 const navTargets = document.querySelectorAll('[data-nav]');
-const routeNames = { home:'英単語帳',library:'教材目次',book:'教材目次',words:'単語一覧',study:'学習条件',
+const routeNames = { semantic:'意味分類',home:'英単語帳',library:'教材目次',book:'教材目次',words:'単語一覧',study:'学習条件',
   session:'暗記・テスト',result:'学習結果',review:'復習・周回',search:'検索',records:'学習記録',bookmarks:'ブックマーク',settings:'設定' };
 
 function readRoute() {
@@ -103,7 +103,7 @@ function voices() {
 }
 
 function context() {
-  return { ...current, catalog, lessons, byId, state, sources, version, speech:supportsSpeech, voices:voices(),
+  return { ...current, catalog, lessons, byId, state, sources, version, taxonomy, speech:supportsSpeech, voices:voices(),
     offline, canUpdate:Boolean(worker), install:Boolean(installEvent), searchIndex:() => index ??= makeSearchIndex(catalog,lessons) };
 }
 
@@ -760,10 +760,11 @@ async function fetchAsset(path, responseType) {
 }
 
 try {
-  const [entries, pack, sourceText, opened] = await Promise.all([
-    fetchAsset('catalog.json','json'), fetchAsset('lessons.json','json'), fetchAsset('SOURCES.md','text'), openStore(),
+  const [entries, pack, sourceText, opened, semanticTaxonomy] = await Promise.all([
+    fetchAsset('catalog.json','json'), fetchAsset('lessons.json','json'), fetchAsset('SOURCES.md','text'), openStore(), fetchAsset('taxonomy.json','json'),
   ]);
   catalog = entries;
+  taxonomy = semanticTaxonomy;
   lessons = adaptContent(pack,catalog);
   version = pack.contentVersion === 'unreleased' ? '制作中' : pack.contentVersion;
   sources = sourceText;

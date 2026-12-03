@@ -2,13 +2,14 @@ import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
 import { books, parseWordlist, adaptContent } from '../app/src/catalog.js';
+import { prepareClassification } from '../app/src/classification.js';
 
 const root = new URL('../', import.meta.url);
 const file = (relative) => new URL(relative, root);
 const read = (relative) => readFile(file(relative), 'utf8');
 const fixture = process.argv.includes('--fixture');
 const out = file(fixture ? '.vault-test/' : 'dist/');
-const catalog = (await Promise.all(Object.entries(books).map(async ([book, info]) =>
+let catalog = (await Promise.all(Object.entries(books).map(async ([book, info]) =>
   parseWordlist(book, await read(`data/${info.file}`))))).flat();
 if (new Set(catalog.map(({ headword }) => headword.trim().toLowerCase())).size !== catalog.length) {
   throw new Error('見出し語が重複しています');
@@ -27,11 +28,23 @@ if (fixture) {
     pack = gettingStarted;
   }
 }
+let taxonomy = { version: 1, partsOfSpeech: [] };
+if (!fixture) {
+  const directory = 'content/semantic-classification-v1/';
+  taxonomy = JSON.parse(await read(directory + 'taxonomy.json'));
+  const semantic = prepareClassification(JSON.parse(await read(directory + 'words.json')), taxonomy, catalog);
+  catalog = semantic.catalog;
+  adaptContent(pack, catalog); // Validate existing complete lessons before filling missing entries.
+  const complete = new Set(pack.words.map(w => w.id));
+  pack = { ...pack, contentVersion: pack.contentVersion === 'unreleased' ? 'core-classification-v1' : pack.contentVersion,
+    words: [...pack.words, ...semantic.words.filter(w => !complete.has(w.id))] };
+}
 adaptContent(pack, catalog);
 
 const assets = {
   'data/catalog.json': JSON.stringify(catalog),
   'data/lessons.json': JSON.stringify(pack),
+  'data/taxonomy.json': JSON.stringify(taxonomy),
   'data/SOURCES.md': await read('data/SOURCES.md'),
 };
 for (const name of await readdir(file('app/src/'))) assets[name] = await read(`app/src/${name}`);

@@ -350,10 +350,17 @@ try {
   assert.equal(await live.locator('.fixture-banner').count(),0);
   await route(live,'word/main/2274',liveUrl);
   await heading(live,'immense');
-  await heading(live,'教材制作中');
+  await live.locator('#section-core').waitFor();
+  await route(live,'semantic',liveUrl);
+  await heading(live,'意味分類');
+  await route(live,'semantic/V01.1',liveUrl);
+  await heading(live,'存在');
+  await live.locator('[data-word-link="basic:2"]').click();
+  await heading(live,'be');
+  await live.locator('#section-core').waitFor();
   await route(live,'study',liveUrl);
   await heading(live,'学習条件');
-  assert.equal(await named(live,'button','学習を開始').isDisabled(),true);
+  assert.equal(await named(live,'button','学習を開始').isDisabled(),false);
   assert.deepEqual(problems,[]);
   console.log('Browser: navigation, 5 modes, round narrowing, resume, backup/restore, offline, 5 viewport sizes, swipe, and live catalog verified.');
 } finally {

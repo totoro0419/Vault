@@ -1,5 +1,6 @@
 import { books, levels, modes, sectionLabels, normalize, plainText, segments, translations, search } from './catalog.js';
 import { prompts } from './study.js';
+import { semanticEntries, semanticNodes, displayCategory } from './classification.js';
 import { palettes } from './store.js';
 
 export const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
@@ -97,7 +98,7 @@ function volumes(c) {
         ${link('book/' + id,'範囲を選ぶ',{ style:'button' })}
       </div>
     </section>`;
-  }).join('')}</div>`;
+  }).join('')}</div>${c.taxonomy?.partsOfSpeech?.length ? `<section class="volume"><div class="volume-name"><h2>意味分類</h2><span>全${n(c.catalog.length)}語 · 基礎編・本編を統合</span></div>${link('semantic','品詞・意味で読む',{ style:'volume-open' })}</section>` : ''}`;
 }
 
 export function library(c) {
@@ -224,6 +225,7 @@ export function wordList(c, book) {
         const range = bookRange(id,lastInBook(c,id)?.number || 1);
         return `<a href="${esc(url('words/' + id,range))}"${id === book ? ' aria-current="page"' : ''}>${books[id].label}</a>`;
       }).join('')}
+      ${c.taxonomy?.partsOfSpeech?.length ? link('semantic','意味分類') : ''}
     </nav>
     <form data-form="list" data-path="${path}" class="filters list-filters">
       <label>範囲${select('range',options,currentRange,'data-submit')}</label>
@@ -306,6 +308,27 @@ function neighbor(entry, params, name) {
     : `<button type="button" disabled>${name === 'prev' ? '前の単語' : '次の単語'}</button>`;
 }
 
+export function semanticView(c) {
+  const nodes = semanticNodes(c.taxonomy);
+  if (!nodes.length) return missing('意味分類は未収録です。');
+  const byNode = new Map(nodes.map(x => [x.id,x]));
+  const id = c.parts[0] || '';
+  const node = byNode.get(id);
+  if (id && !node) return missing('分類が見つかりません。');
+  const ancestors = [];
+  for (let parent = node?.parent; parent; parent = byNode.get(parent)?.parent) ancestors.unshift(byNode.get(parent));
+  const items = id ? semanticEntries(c.catalog,id) : c.catalog;
+  const children = (node ? node.children.map(key=>byNode.get(key)) : nodes.filter(x=>!x.parent))
+    .map(x=>({ ...x,count:semanticEntries(c.catalog,x.id).length })).filter(x=>x.count);
+  const trail = [link('library','教材目次'),link('semantic','意味分類'),...ancestors.map(x=>link('semantic/'+x.id,x.label))].join('<span>›</span>');
+  return '<div class="breadcrumb">' + trail + '</div>' +
+    title(node?.label || '意味分類','',link('library','番号順の教材',{style:'button'})) +
+    '<p class="notice">基礎編・本編の原番号を維持し、主分類と制作済みの配列順で表示します。</p>' +
+    (children.length ? '<section class="book-index">' + sectionTitle('分類を選ぶ',n(items.length)+'語') +
+      children.map(x=>'<a class="range-row" href="'+esc(url('semantic/'+x.id))+'"><span>'+esc(x.label)+'</span><span>'+n(x.count)+' 語</span></a>').join('')+'</section>'
+      : paginate(c,items,'semantic/'+id,{mark:true,params:{category:id}}));
+}
+
 export function word(c, entry) {
   if (!entry) return missing('その番号の単語は見つかりません。');
   const { book, number, headword, id } = entry;
@@ -314,15 +337,21 @@ export function word(c, entry) {
   const lesson = lessons.get(id);
   const bookId = books[book];
   const range = bookRange(book,number);
-  const { from,to,items } = listConditions(c,book,range);
-  const { page,at,...readingFilters } = c.params;
+  const { from,to,items: numberedItems } = listConditions(c,book,range);
+  const requestedCategory = c.params.category;
+  const classified = requestedCategory ? semanticEntries(c.catalog,requestedCategory) : [];
+  const semantic = classified.some(e=>e.id===id);
+  const items = semantic ? classified : numberedItems;
+  const { page,at,...otherFilters } = c.params;
+  const readingFilters = semantic ? {category:requestedCategory} : Object.fromEntries(Object.entries(otherFilters).filter(([k])=>k !== 'category'));
   const outOfRange = number < from || number > to;
   const list = { ...readingFilters,...(outOfRange ? range : { from,to }),at:number };
   const index = items.findIndex((item) => item.id === id);
-  const natural = !readingFilters.level && readingFilters.order !== 'alpha' && from === range.from && to === range.to;
+  const natural = !semantic && !readingFilters.level && readingFilters.order !== 'alpha' && from === range.from && to === range.to;
   const adj = index >= 0 && !natural ? [items[index-1],items[index+1]] :
     [c.byId.get(book + ':' + (number-1)),c.byId.get(book + ':' + (number+1))];
   const neighborParams = (entry) => {
+    if (semantic) return readingFilters;
     if (!entry || (!natural && !outOfRange) || (!readingFilters.from && !readingFilters.to)) return readingFilters;
     return { ...readingFilters,...bookRange(book,entry.number) };
   };
@@ -330,15 +359,19 @@ export function word(c, entry) {
   const blocks = lesson ? lessonSections(lesson,prefs,c.speech) : [];
   const saved = state.progress[id]?.bookmarked;
   const headerFields = lesson && prefs.sheet ? prefs.sheetFields : [];
-  return `<div class="breadcrumb">${link('book/' + book,bookId.label)}<span>›</span>${link('words/' + book,'単語一覧',{ params:list })}</div>
+  const category = displayCategory(c.taxonomy,entry.semanticCategory);
+  const categoryNode = semanticNodes(c.taxonomy).find(x=>x.id===category);
+  const backPath = semantic ? 'semantic/'+requestedCategory : 'words/'+book;
+  const backParams = semantic ? {page:Math.floor(Math.max(index,0)/60)+1} : list;
+  return `<div class="breadcrumb">${semantic ? link('semantic','意味分類') : link('book/' + book,bookId.label)}<span>›</span>${link(backPath,'単語一覧',{ params:backParams })}</div>
   <div class="detail-layout">
     <aside class="detail-side">
-      <div class="side-title"><h2>単語一覧</h2>${link('words/' + book,'範囲の一覧',{ params:list })}</div>
-      <ul class="word-list">${rows(c,items.slice(side,side+bookId.unit),{ showBook:false, hideJapanese:true, params:readingFilters, current:id })}</ul>
+      <div class="side-title"><h2>単語一覧</h2>${link(backPath,'範囲の一覧',{ params:backParams })}</div>
+      <ul class="word-list">${rows(c,items.slice(side,side+bookId.unit),{ showBook:semantic, hideJapanese:true, params:readingFilters, current:id })}</ul>
     </aside>
     <article class="word-article" data-word="${id}" id="word-article">
       <div class="entry-head">
-        <div><p class="eyebrow">${bookId.label} <span>${num(number)}</span></p><h1 lang="en">${headwordText(headword,headerFields)}</h1></div>
+        <div><p class="eyebrow">${bookId.label} <span>${num(number)}</span></p><h1 lang="en">${headwordText(headword,headerFields)}</h1>${categoryNode ? link('semantic/'+category,categoryNode.label) : ''}</div>
         <div class="entry-actions">${spoken(headword,c.speech)}
           ${button('bookmark', saved ? '★ 保存済み' : '☆ 保存', '', `data-id="${id}" ${press(saved)}`)}
         </div>
@@ -358,9 +391,10 @@ export function word(c, entry) {
         ${link('settings','表示項目',{ params:{ section:'content' },style:'button' })}
       </div>${blocks.map(([key,body]) => section(key,body)).join('') || empty('教材表示の設定で、読みたい項目を選んでください。')}`
         : `<section class="unreleased"><h2>教材制作中</h2><p>解説と例文は教材の追加後に表示されます。</p></section>`}
+      ${lesson?.stage === 'core-only' ? '<p class="notice">コアイメージ収録済み。語源・意味の広がり・例文などは制作中です。</p>' : ''}
       <nav class="reading-controls bottom-controls" aria-label="単語の移動">
         ${neighbor(adj[0],neighborParams(adj[0]),'prev')}
-        ${link('words/' + book,'一覧に戻る',{ params:list,style:'button' })}
+        ${link(backPath,'一覧に戻る',{ params:backParams,style:'button' })}
         ${neighbor(adj[1],neighborParams(adj[1]),'next')}
       </nav>
     </article>
@@ -411,7 +445,7 @@ export function studySetup(c) {
         <div class="filters"><label>習得状態${select('level',{ ...levelOptions, weak:'曖昧・未習得', notLearned:'覚えた以外' },params.level || '')}</label>${checkbox('saved','ブックマークのみ','1',params.saved === '1')}</div>
       </fieldset>
       <fieldset><legend>出題形式</legend>
-        <div class="mode-grid">${Object.entries(modes).map(([key,label]) => `<label class="mode"><input type="radio" name="mode" value="${key}"${checked((params.mode || prefs.mode) === key)}>${label}</label>`).join('')}</div>
+        <div class="mode-grid">${Object.entries(modes).map(([key,label]) => `<label class="mode"><input type="radio" name="mode" value="${key}"${checked((params.mode || (lessons.size && [...lessons.values()].every(w=>w.stage === 'core-only') ? 'core' : prefs.mode)) === key)}>${label}</label>`).join('')}</div>
         <label class="stacked">出題順${select('order',{ number:'番号順',random:'ランダム' },prefs.order)}</label>
       </fieldset>
       <fieldset><legend>赤シートの出題対象</legend><div class="actions">
