@@ -1,0 +1,36 @@
+name: Publish Vault Pages
+on:
+  push:
+    branches: [gh-pages]
+    paths-ignore: ['.github/ISSUE_TEMPLATE/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: vault-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare site without changing the existing public root
+        run: |
+          mkdir -p /tmp/vault-pages
+          git archive HEAD | tar -x -C /tmp/vault-pages
+          rm -rf /tmp/vault-pages/.github
+          test -f /tmp/vault-pages/index.html
+          test -f /tmp/vault-pages/core-preview/index.html
+          node -e 'const fs=require("fs"); const base="/tmp/vault-pages/core-preview/"; const dir=fs.readdirSync(base+"assets")[0]; const p=JSON.parse(fs.readFileSync(base+"assets/"+dir+"/data/lessons.json")); if(p.words.length!==3016) process.exit(1);'
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/vault-pages
+      - id: deployment
+        uses: actions/deploy-pages@v4
