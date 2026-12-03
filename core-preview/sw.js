@@ -1,4 +1,4 @@
-const CACHE = 'ed31ed4e2456f2f1a7a0';
+const CACHE = 'ed31ed4e2456f2f1a7a0-core-reset';
 const PREFIX = 'vault:' + self.registration.scope + ':';
 const ASSETS = ["./","./manifest.webmanifest","./assets/ed31ed4e2456f2f1a7a0/catalog.js","./assets/ed31ed4e2456f2f1a7a0/classification.js","./assets/ed31ed4e2456f2f1a7a0/main.js","./assets/ed31ed4e2456f2f1a7a0/store.js","./assets/ed31ed4e2456f2f1a7a0/study.js","./assets/ed31ed4e2456f2f1a7a0/styles.css","./assets/ed31ed4e2456f2f1a7a0/views.js","./icons/icon-192.png","./icons/icon-512.png","./assets/ed31ed4e2456f2f1a7a0/data/taxonomy.json","./assets/ed31ed4e2456f2f1a7a0/data/SOURCES.md","./assets/ed31ed4e2456f2f1a7a0/data/catalog.json","./assets/ed31ed4e2456f2f1a7a0/data/lessons.json"];
 const urls = new Set(ASSETS.map((asset) => new URL(asset, self.registration.scope).href));
