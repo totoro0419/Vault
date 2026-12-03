@@ -1,0 +1,201 @@
+list	id	word	etymology	status
+basic	1	the	þe（その・あの）；þy（その分だけ）	etymonline_checked
+basic	2	be	bēon（存在する・なる）；eom（存在する）；wesan（とどまる）	etymonline_checked
+basic	3	and	and / ond（それから・次に）	etymonline_checked
+basic	4	of	æf（離れて）	etymonline_checked
+basic	5	to	tō（～へ・～まで）	etymonline_checked
+basic	6	a	ān（一つ）	etymonline_checked
+basic	7	in	in（中へ・中で）；inne（内部に）	etymonline_checked
+basic	8	have	habban（持つ・経験する）	etymonline_checked
+basic	9	it	hit（それ）	etymonline_checked
+basic	10	you	ēow（あなたたちを・に）	etymonline_checked
+basic	11	he	hē（彼）	etymonline_checked
+basic	12	for	for（前に・～のために）	etymonline_checked
+basic	13	they	þeir（それら・彼ら）	etymonline_checked
+basic	14	not	noht（少しも～ない）	etymonline_checked
+basic	15	that	þæt（それ・あれ）	etymonline_checked
+basic	16	we	wē（私たち）	etymonline_checked
+basic	17	on	an / on（上に・中に）	etymonline_checked
+basic	18	with	wið（対して・近くに）	etymonline_checked
+basic	19	this	þis（これ）	draft_unverified
+basic	20	I	ic（私）	etymonline_checked
+basic	21	do	dōn（行う・置く）	draft_unverified
+basic	22	as	eal（すっかり）＋ swā（そのように）	etymonline_checked
+basic	23	at	æt（～のところに）	etymonline_checked
+basic	24	she	中英語 schē（彼女；起源には諸説）	draft_unverified
+basic	25	but	be（そばに）＋ ūtan（外に）	draft_unverified
+basic	26	from	fram（離れて・前へ）	etymonline_checked
+basic	27	by	bi（そばに・周りに）	etymonline_checked
+basic	28	or	oþþe（または）	draft_unverified
+basic	29	say	secgan（言う・伝える）	etymonline_checked
+basic	30	go	gān（進む・去る）；went ← wendan（向きを変える）	etymonline_checked
+basic	31	so	swā（そのように）	draft_unverified
+basic	32	all	eall（すべて）	draft_unverified
+basic	33	if	gif（もし）	draft_unverified
+basic	34	one	ān（一つ）	etymonline_checked
+basic	35	would	wolde（望んだ・willの過去）	draft_unverified
+basic	36	about	a（～に）＋ be（周りに）＋ ūtan（外に）	draft_unverified
+basic	37	can	cunnan（知る・できる）	draft_unverified
+basic	38	which	hwilc（どんなもの）	draft_unverified
+basic	39	there	þǣr（そこ）	draft_unverified
+basic	40	know	cnāwan（知る・認識する）	draft_unverified
+basic	41	more	māra（より大きい・多い）	draft_unverified
+basic	42	get	geta（得る・到達する・できる）	etymonline_checked
+basic	43	who	hwā（誰）	draft_unverified
+basic	44	like	līcian（喜ばせる）；gelīc（似た）	draft_unverified
+basic	45	when	hwænne（いつ）	draft_unverified
+basic	46	think	þencan（考える）；þyncan（～と思われる）	draft_unverified
+basic	47	make	macian（作る）	draft_unverified
+basic	48	see	sēon（見る）	draft_unverified
+basic	49	what	hwæt（何）	draft_unverified
+basic	50	up	upp（上へ）	draft_unverified
+basic	51	some	sum（ある・いくらか）	draft_unverified
+basic	52	other	ōþer（もう一方）	draft_unverified
+basic	53	out	ūt（外へ）	draft_unverified
+basic	54	people	populus（民衆）	draft_unverified
+basic	55	year	gēar（年）	draft_unverified
+basic	56	take	taka（取る）	draft_unverified
+basic	57	no	ne（否定）＋ ā（いつでも）；nān（何もない）	draft_unverified
+basic	58	well	wel（よく）；wella（泉）	draft_unverified
+basic	59	because	by（～によって）＋ cause（原因）	draft_unverified
+basic	60	very	verus（真実の）	draft_unverified
+basic	61	just	iustus（正しい・公正な）	draft_unverified
+basic	62	come	cuman（来る）	draft_unverified
+basic	63	could	cūþe（知っていた・できた）	draft_unverified
+basic	64	work	weorc（仕事）；wyrcan（働く・作る）	draft_unverified
+basic	65	use	ūsus（使用）	draft_unverified
+basic	66	than	þanne（その時・比較）	draft_unverified
+basic	67	now	nū（今）	draft_unverified
+basic	68	then	þanne（その時）	draft_unverified
+basic	69	also	eal（すっかり）＋ swā（そのように）	draft_unverified
+basic	70	into	in（中）＋ to（～へ）	draft_unverified
+basic	71	only	one（一つ）＋ -ly（～のような）	draft_unverified
+basic	72	look	lōcian（見る）	draft_unverified
+basic	73	want	vanta（欠ける）	draft_unverified
+basic	74	give	giefan（与える）；gefa（与える）	draft_unverified
+basic	75	new	nīwe（新しい）	draft_unverified
+basic	76	find	findan（見つける）	draft_unverified
+basic	77	over	ofer（上に・越えて）	draft_unverified
+basic	78	any	ān（一つ）＋ -ig（形容詞化）	draft_unverified
+basic	79	after	æfter（後に）	draft_unverified
+basic	80	day	dæg（日）	draft_unverified
+basic	81	where	hwǣr（どこ）	draft_unverified
+basic	82	thing	þing（集会・事柄）	draft_unverified
+basic	83	most	mǣst（最大の）	draft_unverified
+basic	84	should	sceolde（義務があった）	draft_unverified
+basic	85	need	nēad（必要・困窮）	draft_unverified
+basic	86	much	micel（大きい・多い）	draft_unverified
+basic	87	how	hū（どのように）	draft_unverified
+basic	88	back	bæc（背）	draft_unverified
+basic	89	may	magan（できる・力がある）	draft_unverified
+basic	90	here	hēr（ここ）	draft_unverified
+basic	91	many	manig（多くの）	draft_unverified
+basic	92	such	swā（そのように）＋ līc（形・姿）	draft_unverified
+basic	93	child	cild（子供）	draft_unverified
+basic	94	tell	tellan（数える・語る）	draft_unverified
+basic	95	really	real（実在する）＋ -ly（副詞化）	draft_unverified
+basic	96	call	kalla（呼ぶ）	draft_unverified
+basic	97	before	be（そばに）＋ fore（前に）	draft_unverified
+basic	98	through	þurh（通って）	draft_unverified
+basic	99	down	of（～から）＋ dūne（丘）	draft_unverified
+basic	100	show	scēawian（見る・示す）	draft_unverified
+basic	101	life	līf（生命）	draft_unverified
+basic	102	man	mann（人）	draft_unverified
+basic	103	change	cambiare（交換する）	draft_unverified
+basic	104	place	plateia（広い通り）	draft_unverified
+basic	105	between	be（～の間に）＋ twēonum（二つ）	draft_unverified
+basic	106	feel	fēlan（感じる）	draft_unverified
+basic	107	too	tō（～へ・さらに）	draft_unverified
+basic	108	still	stille（静かな）	draft_unverified
+basic	109	problem	pro（前へ）＋ ballein（投げる）	draft_unverified
+basic	110	write	wrītan（刻む・書く）	draft_unverified
+basic	111	same	samr（同じ）	draft_unverified
+basic	112	great	grēat（大きい・粗い）	draft_unverified
+basic	113	try	trier（選別する・試す）	draft_unverified
+basic	114	leave	lǣfan（残す）；lēaf（許可）	draft_unverified
+basic	115	number	numerus（数）	draft_unverified
+basic	116	both	báðir（両方）	draft_unverified
+basic	117	part	pars（部分）	draft_unverified
+basic	118	point	pungere（刺す）	draft_unverified
+basic	119	little	lȳtel（小さい）	draft_unverified
+basic	120	help	helpan（助ける）	draft_unverified
+basic	121	ask	āscian（尋ねる）	draft_unverified
+basic	122	meet	mētan（出会う）	draft_unverified
+basic	123	start	styrtan（跳ね上がる）	draft_unverified
+basic	124	talk	talken（話す）	draft_unverified
+basic	125	something	some（ある）＋ thing（もの）	draft_unverified
+basic	126	put	putten（押す・置く；起源に不明点）	draft_unverified
+basic	127	another	an（一つ）＋ other（他の）	draft_unverified
+basic	128	become	be（強意・変化）＋ come（来る）	draft_unverified
+basic	129	country	contra（向かい側に）	draft_unverified
+basic	130	old	eald（古い）	draft_unverified
+basic	131	each	ā（いつも）＋ gelīc（似た）	draft_unverified
+basic	132	school	scholē（余暇・学問）	draft_unverified
+basic	133	late	læt（遅い）	draft_unverified
+basic	134	high	hēah（高い）	draft_unverified
+basic	135	different	dif（離れて）＋ fer（運ぶ）＋ -ent（～する）	draft_unverified
+basic	136	off	of（離れて）	draft_unverified
+basic	137	next	nēah（近い）の最上級	draft_unverified
+basic	138	live	libban（生きる）；līf（生命）	draft_unverified
+basic	139	why	hwȳ（何によって）	draft_unverified
+basic	140	while	hwīl（時間・ひととき）	draft_unverified
+basic	141	world	wer（人）＋ eald（時代）	draft_unverified
+basic	142	week	wice（週）	draft_unverified
+basic	143	play	plegian（遊ぶ・動く）	draft_unverified
+basic	144	might	meahte（できた）；miht（力）	draft_unverified
+basic	145	must	mōste（許された・～せざるを得なかった）	draft_unverified
+basic	146	home	hām（住まい）	draft_unverified
+basic	147	never	ne（否定）＋ ever（いつでも）	draft_unverified
+basic	148	course	currere（走る）	draft_unverified
+basic	149	house	hūs（家）	draft_unverified
+basic	150	report	re（戻って）＋ port（運ぶ）	draft_unverified
+basic	151	group	gruppo（結び目・集まり）	draft_unverified
+basic	152	woman	wīf（女性）＋ mann（人）	draft_unverified
+basic	153	around	a（～に）＋ round（丸い）	draft_unverified
+basic	154	book	bōc（本）	draft_unverified
+basic	155	family	familia（家の構成員）	draft_unverified
+basic	156	let	lǣtan（許す・放す）；lettan（妨げる）	draft_unverified
+basic	157	again	ongean（向かい合って・戻って）	draft_unverified
+basic	158	kind	gecynd（生まれつき・種類）	draft_unverified
+basic	159	keep	cēpan（見張る・保つ）	draft_unverified
+basic	160	hear	hīeran（聞く）	draft_unverified
+basic	161	every	æfre（いつも）＋ ælc（各々）	draft_unverified
+basic	162	question	quaerere（尋ねる）	draft_unverified
+basic	163	during	durare（持続する）＋ -ing（進行）	draft_unverified
+basic	164	always	all（すべて）＋ ways（道・方法）	draft_unverified
+basic	165	big	big（力強い・大きい；起源に不明点）	draft_unverified
+basic	166	set	settan（座らせる・置く）	draft_unverified
+basic	167	small	smæl（細い・小さい）	draft_unverified
+basic	168	study	studium（熱意・学習）	draft_unverified
+basic	169	begin	beginnan（始める）	draft_unverified
+basic	170	important	im（中へ）＋ port（運ぶ）＋ -ant（～する）	draft_unverified
+basic	171	since	siþþan（その後）	draft_unverified
+basic	172	run	rinnan / irnan（走る・流れる）	draft_unverified
+basic	173	under	under（下に・間に）	draft_unverified
+basic	174	turn	tornare（ろくろで回す）	draft_unverified
+basic	175	few	fēawe（少数の）	draft_unverified
+basic	176	bring	bringan（持ってくる）	draft_unverified
+basic	177	hand	hand（手）	draft_unverified
+basic	178	move	movere（動かす）	draft_unverified
+basic	179	money	moneta（造幣所・貨幣）	draft_unverified
+basic	180	fact	facere（作る・行う）	draft_unverified
+basic	181	however	how（どのように）＋ ever（いつでも）	draft_unverified
+basic	182	area	area（空き地・平らな場所）	draft_unverified
+basic	183	name	nama（名前）	draft_unverified
+basic	184	read	rǣdan（助言する・解釈する）	draft_unverified
+basic	185	friend	frēond（愛する者）	draft_unverified
+basic	186	month	mōna（月）＋ 時間を表す語尾	draft_unverified
+basic	187	large	largus（豊富な・惜しみない）	draft_unverified
+basic	188	business	busy（忙しい）＋ -ness（状態）	draft_unverified
+basic	189	without	with（～に対して）＋ out（外）	draft_unverified
+basic	190	open	open（開いた）	draft_unverified
+basic	191	word	word（言葉）	etymonline_checked
+basic	192	market	mercatus（商取引・市場）	draft_unverified
+basic	193	build	byldan（建てる）	draft_unverified
+basic	194	hold	healdan（保つ）	draft_unverified
+basic	195	against	again（向かって）＋ -st（付加された語尾）	draft_unverified
+basic	196	believe	be（強意）＋ līefan（信じる）	draft_unverified
+basic	197	second	sequi（続く）	draft_unverified
+basic	198	though	þēah（たとえ～でも）；þó（しかし）	draft_unverified
+basic	199	yes	gē（はい）＋ sīe（そうであれ）	draft_unverified
+basic	200	love	lufu（愛）；lufian（愛する）	draft_unverified
