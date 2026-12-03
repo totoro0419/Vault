@@ -7,7 +7,7 @@ export function prepareClassification(source, taxonomy, catalog) {
   const records = source.words.map(row => {
     const id = row.section + ':' + row.id;
     const entry = original.get(id);
-    if (!entry || seen.has(id) || entry.headword !== row.word || !Array.isArray(row.cores) || !row.cores.length ||
+    if (!entry || seen.has(id) || entry.headword !== row.word || !Array.isArray(row.cores) ||
         row.cores.some(c => typeof c !== 'string' || !c.trim()) || !categories.has(row.primaryCategory) ||
         !Array.isArray(row.secondaryCategories) || row.secondaryCategories.some(c => !categories.has(c)) ||
         !Number.isInteger(row.order) || row.order < 1 || row.order > catalog.length || orders.has(row.order)) {
@@ -20,7 +20,7 @@ export function prepareClassification(source, taxonomy, catalog) {
   const lookup = new Map(records.map(({entry,row}) => [entry.id,row]));
   return {
     catalog: catalog.map(e => ({ ...e, semanticCategory: lookup.get(e.id).primaryCategory, semanticOrder: lookup.get(e.id).order, secondaryCategories: lookup.get(e.id).secondaryCategories })),
-    words: records.map(({entry,row}) => ({ ...entry, core: row.cores.join(' ／ '), senses: [], stage: 'core-only' })),
+    words: records.filter(({row}) => row.cores.length).map(({entry,row}) => ({ ...entry, core: row.cores.join(' ／ '), senses: [], stage: 'core-only' })),
   };
 }
 export function semanticEntries(catalog, id) {
