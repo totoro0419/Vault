@@ -384,7 +384,7 @@ try {
   await heading(classified,'学習条件');
   assert.equal(await named(classified,'combobox','範囲').inputValue(),'V');
   assert.equal(await named(classified,'combobox','出題順').inputValue(),'semantic');
-  await textIncludes(classified,'#eligible','出題可能 3 語');
+  await textIncludes(classified,'#eligible','出題可能 4 語');
   await click(classified,'button','学習を開始');
   await heading(classified,'暗記・テスト');
   await textIncludes(classified,'.quiz-scope','動詞');
@@ -392,7 +392,7 @@ try {
   await click(classified,'link','中断して保存');
   await classified.reload();
   await click(classified,'link','再開する');
-  await textIncludes(classified,'.quiz-progress','2 / 3 語');
+  await textIncludes(classified,'.quiz-progress','2 / 4 語');
   await route(classified,'semantic/V');
   await textIncludes(classified,'.classification-count','習得 1 語');
   await classified.locator('.classification-actions').getByRole('link',{name:'復習',exact:true}).click();
