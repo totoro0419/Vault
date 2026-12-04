@@ -82,7 +82,8 @@ export function validateContent(pack, catalog) {
     }
     rich(item.core, `${id}.core`);
     for (const field of ['origin','meaning']) if (own(item, field)) rich(item[field], `${id}.${field}`);
-    if (!Array.isArray(item.senses) || !item.senses.length) fail(id, 'senses が必要です');
+    if (!Array.isArray(item.senses) || (item.stage === 'core-only' ? item.senses.length !== 0 : !item.senses.length)) fail(id, 'senses が必要です（コアイメージのみの教材では空配列）');
+    if (own(item,'stage') && item.stage !== 'core-only') fail(id, '不明な教材段階です');
     senses(item.senses, `${id}.senses`);
     for (const field of ['pronunciations','forms']) {
       for (const v of array(item, field, id)) if (!nonempty(v)) fail(id, `${field} に空の項目があります`);
